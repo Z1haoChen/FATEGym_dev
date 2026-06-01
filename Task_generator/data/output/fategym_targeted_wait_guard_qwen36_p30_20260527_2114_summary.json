@@ -1,0 +1,80 @@
+{
+  "asset_source": "pre1200_targeted_wait_guard_global_queue",
+  "by_domain": {
+    "fategym-airline": {
+      "failed": 1,
+      "passed_reward1": 1,
+      "reward1_rate": 0.5,
+      "total": 2
+    },
+    "fategym-retail": {
+      "failed": 1,
+      "passed_reward1": 2,
+      "reward1_rate": 0.667,
+      "total": 3
+    }
+  },
+  "failed": 2,
+  "failed_rows": [
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_search_onestop_then_update",
+      "failure_type": "model_error",
+      "family": "airline_onestop_change",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=update_reservation_flights"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_profile_then_items",
+      "failure_type": "user_sim_prompt_issue",
+      "family": "retail_hw_profile_then_items",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "task_id": "fg_retail_evo0_hw_retail_profile_then_items",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=modify_user_address",
+        "user_stopped_or_lacked_business_fact"
+      ]
+    }
+  ],
+  "failure_by_family": {
+    "airline_onestop_change": {
+      "model_error": 1
+    },
+    "retail_hw_profile_then_items": {
+      "user_sim_prompt_issue": 1
+    }
+  },
+  "failure_reasons": {
+    "reward_below_threshold": 2
+  },
+  "failure_types": {
+    "model_error": 1,
+    "user_sim_prompt_issue": 1
+  },
+  "manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_internal_manifest_1200_evo0.jsonl",
+  "passed_reward1": 3,
+  "predefined_manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "prefix": "fategym_targeted_wait_guard_qwen36_p30_20260527_2114",
+  "reward1_rate": 0.6,
+  "total_rows": 5
+}

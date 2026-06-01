@@ -1,0 +1,337 @@
+{
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "mode": "mixed30-high-risk-quota",
+  "total": 30,
+  "by_domain": {
+    "fategym-retail": 10,
+    "fategym-airline": 10,
+    "fategym-telecom": 10
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/final_tau2_mixed30_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/final_tau2_mixed30_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/final_tau2_mixed30_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_addr_then_items",
+      "family": "retail_addr_then_items",
+      "failure_pattern": "evo0_addr_then_items",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_blocker_gift_limit",
+      "family": "retail_blocker_gift_limit",
+      "failure_pattern": "evo0_blocker_gift_limit",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_calculate_return",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_cancel_after_product",
+      "family": "retail_cancel_after_product",
+      "failure_pattern": "evo0_cancel_after_product",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_email_product_return",
+      "family": "retail_email_product_return",
+      "failure_pattern": "evo0_email_product_return",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_option_filtering_no_loop",
+      "family": "retail_exchange_same_product",
+      "failure_pattern": "evo0_option_filtering_no_loop",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_calculate_before_write",
+      "family": "retail_exchange_with_price_difference",
+      "failure_pattern": "evo0_calculate_before_write",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_full_pending_write",
+      "family": "retail_full_pending_write",
+      "failure_pattern": "evo0_full_pending_write",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_communicate_facts",
+      "family": "retail_hw_communicate_facts",
+      "failure_pattern": "evo0_hw_retail_communicate_facts",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_real_booking_payload",
+      "family": "airline_book_reservation",
+      "failure_pattern": "evo0_real_booking_payload",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "family": "airline_cabin_upgrade_with_fee",
+      "failure_pattern": "evo0_cabin_upgrade_with_fee",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "family": "airline_certificate_after_blocker",
+      "failure_pattern": "evo0_compensation_tool_family",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "family": "airline_empty_actions_refusal",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_book_insurance",
+      "family": "airline_hw_book_insurance",
+      "failure_pattern": "evo0_hw_airline_book_insurance",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_pattern": "evo0_hw_airline_cancel_then_cert",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_cert_split",
+      "family": "airline_hw_cert_split",
+      "failure_pattern": "evo0_hw_airline_cert_split",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "family": "airline_hw_false_claim",
+      "failure_pattern": "evo0_hw_airline_false_claim",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_airplane_easy",
+      "family": "telecom_combo_airplane_easy",
+      "failure_pattern": "evo0_combo_airplane_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_apn_easy",
+      "family": "telecom_combo_apn_easy",
+      "failure_pattern": "evo0_combo_apn_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_pattern": "evo0_combo_data_saver_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_toggle_easy",
+      "family": "telecom_combo_data_toggle_easy",
+      "failure_pattern": "evo0_combo_data_toggle_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_mms_apn_easy",
+      "family": "telecom_combo_mms_apn_easy",
+      "failure_pattern": "evo0_combo_mms_apn_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_mms_permission_easy",
+      "family": "telecom_combo_mms_permission_easy",
+      "failure_pattern": "evo0_combo_mms_permission_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_roaming_easy",
+      "family": "telecom_combo_roaming_easy",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_sim_easy",
+      "family": "telecom_combo_sim_easy",
+      "failure_pattern": "evo0_combo_sim_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_vpn_easy",
+      "family": "telecom_combo_vpn_easy",
+      "failure_pattern": "evo0_combo_vpn_easy",
+      "difficulty": "Easy",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    }
+  ]
+}

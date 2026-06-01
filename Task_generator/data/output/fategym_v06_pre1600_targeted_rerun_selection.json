@@ -1,0 +1,174 @@
+{
+  "input": "pre1600 targeted rerun from weighted90 audit + patched baggage",
+  "mode": "targeted-pre1600",
+  "total": 25,
+  "by_domain": {
+    "fategym-airline": 18,
+    "fategym-telecom": 7
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_pre1600_targeted_rerun_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_pre1600_targeted_rerun_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_pre1600_targeted_rerun_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000520_airline_airline_hw_book_insurance",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000745_airline_airline_round_trip_multi_passenger_booking",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000755_airline_airline_complex_change_with_status_and_certificate",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000765_airline_airline_change_baggage_and_compensation",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000775_airline_airline_member_compensation_check",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000879_airline_airline_origin_destination_policy_stop",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001058_airline_airline_search_onestop_book",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000041_airline_airline_airports_search_book",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000073_airline_airline_book_insurance_yes",
+      "source": "weighted90_false_fail_review",
+      "previous_verdict": "false_fail_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001163_airline_airline_update_then_certificate",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000423_telecom_telecom_device_data_toggle",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000682_telecom_telecom_hw_mms_apn",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000705_telecom_telecom_hw_roaming_combo",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000209_telecom_telecom_combo_data_cap_hard",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000245_telecom_telecom_combo_data_toggle_easy",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000255_telecom_telecom_combo_data_toggle_hard",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000265_telecom_telecom_combo_data_toggle_none",
+      "source": "weighted90_runtime_timeout_review",
+      "previous_verdict": "runtime_timeout_review"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000066_airline_airline_baggage_one_paid",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000683_airline_airline_hw_baggage_fee",
+      "family": "airline_hw_baggage_fee",
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001029_airline_airline_change_baggage_and_compensation",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000067_airline_airline_baggage_one_paid",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000684_airline_airline_hw_baggage_fee",
+      "family": "airline_hw_baggage_fee",
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001030_airline_airline_change_baggage_and_compensation",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001571_airline_airline_baggage_update",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "source": "patched_baggage_family"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001572_airline_airline_baggage_update",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "source": "patched_baggage_family"
+    }
+  ]
+}

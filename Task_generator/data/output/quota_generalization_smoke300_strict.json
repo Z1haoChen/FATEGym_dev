@@ -1,0 +1,1272 @@
+{
+  "by_domain": {
+    "airline": 60,
+    "retail": 90,
+    "telecom": 150
+  },
+  "checked_failure_patterns": 137,
+  "findings": [
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_baggage_update",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_book_reservation",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_cancel_reservation",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_change_baggage_and_compensation",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_hw_false_claim",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_hw_false_claim_v2",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_passenger_update",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_refusal_basic_economy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_round_trip_multi_passenger_booking",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "airline",
+      "failure_pattern": "airline_short_change",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_calculate_return",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_cancel_pending_order",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_email_product_return",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_exchange_calculate_alt",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_exchange_no_calculate",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_exchange_with_price_difference",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 5,
+      "domain": "retail",
+      "failure_pattern": "retail_find_name_zip_auth",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 5,
+      "domain": "retail",
+      "failure_pattern": "retail_find_name_zip_cancel",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_exchange_reason_v1",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_exchange_reason_v2",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_list_then_return",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_multi_pending",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_pending_pay_reason",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_profile_then_items",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_return_reason_v1",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_hw_transfer_policy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_list_products_exchange",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_modify_pending_address",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_modify_pending_items",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_modify_pending_payment",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_modify_profile_address",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_multi_item_exchange_same_product",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_multi_read_cancel",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 5,
+      "domain": "retail",
+      "failure_pattern": "retail_name_zip_pending_pay",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_partial_return_and_exchange",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_pending_item_and_address_update",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_pending_payment_alt",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_return_gift_card",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_return_with_payment",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_transfer_delivered_exception",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_transfer_pending_exception",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 2,
+      "domain": "retail",
+      "failure_pattern": "retail_transfer_policy_blocker",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 2,
+      "unique_surfaces": 2
+    },
+    {
+      "count": 5,
+      "domain": "retail",
+      "failure_pattern": "retail_zip_exchange",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 5,
+      "domain": "retail",
+      "failure_pattern": "retail_zip_return",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_airplane_mode_recovery",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 5,
+      "domain": "telecom",
+      "failure_pattern": "telecom_apn_vpn_network_recovery",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_apn_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_apn_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_apn_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_data_saver_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_data_saver_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_data_saver_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_data_toggle_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_apn_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_apn_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_apn_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_permission_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_permission_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_mms_permission_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_network_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_network_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_network_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_roaming_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_roaming_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_roaming_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_sim_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_sim_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_sim_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_vpn_easy",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_vpn_hard",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_combo_vpn_none",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 4,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_data_apn",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 4,
+      "unique_surfaces": 4
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_data_saver",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_data_toggle",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_mms_apn",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_network_mode",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_sim_no_service",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 4,
+      "domain": "telecom",
+      "failure_pattern": "telecom_device_vpn_slow_data",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 4,
+      "unique_surfaces": 4
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_apn_reset",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_data_saver",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_mms_apn",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_refuel_overuse",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_roaming_combo",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_sim_reseat",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 5,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_t2_transfer",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_hw_vpn_speed",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 5,
+      "domain": "telecom",
+      "failure_pattern": "telecom_multifault_vpn_data_saver_recovery",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 5,
+      "domain": "telecom",
+      "failure_pattern": "telecom_refuel_data_usage_exceeded",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    },
+    {
+      "count": 3,
+      "domain": "telecom",
+      "failure_pattern": "telecom_roaming_abroad_enable",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 3,
+      "unique_surfaces": 3
+    },
+    {
+      "count": 5,
+      "domain": "telecom",
+      "failure_pattern": "telecom_wifi_calling_toggle",
+      "identical_action_ratio": 1.0,
+      "reasons": [
+        "action_chain_repetition_high"
+      ],
+      "state_ratio": 1.0,
+      "surface_ratio": 1.0,
+      "unique_action_chains": 1,
+      "unique_initial_states": 5,
+      "unique_surfaces": 5
+    }
+  ],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v05_smoke_tasks_300.jsonl",
+  "total_tasks": 300
+}

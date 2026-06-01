@@ -1,0 +1,38 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Vendored benchmarks (clone separately, see README) ----
+# These upstream repos are NOT tracked here. Clone them next to the repo.
+/tau2-bench/
+/tau3-bench/
+/terminal-bench/
+/terminal-bench-2/
+/WebShop/
+/harbor/
+
+# ---- Large SFT / rollout datasets (kept out of git) ----
+/data/sft/
+/data/tau2/
+*.sft.jsonl
+
+# ---- Local / scratch ----
+_inspect_tmp.py
+*.log
+.DS_Store
+.env
+*.tmp
+
+# ---- IDE ----
+.idea/
+.vscode/

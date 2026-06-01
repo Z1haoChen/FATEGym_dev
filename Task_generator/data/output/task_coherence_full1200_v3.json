@@ -1,0 +1,13 @@
+{
+  "by_domain": {
+    "airline": 360,
+    "retail": 420,
+    "telecom": 420
+  },
+  "by_reason": {},
+  "error_count": 0,
+  "finding_count": 0,
+  "findings": [],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_native_tasks_1200_evo0.jsonl",
+  "total_tasks": 1200
+}

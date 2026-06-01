@@ -1,0 +1,9 @@
+{
+  "run_prefix": "fategym_tiny_smoke_qwen36_20260527_0208",
+  "parallel_tasks": 20,
+  "status": "unstable_incomplete_diagnostic_only",
+  "classification": "provider_runtime/infra",
+  "reason": "runner stopped after partial retail outputs; no full domain summary or clean export summary was produced",
+  "effect_on_task_quality": "excluded_from_task_reward_verifier_adjustments",
+  "next_parallel_tasks": 10
+}

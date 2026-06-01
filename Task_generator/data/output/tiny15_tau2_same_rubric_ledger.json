@@ -1,0 +1,262 @@
+{
+  "run_prefix": "fategym_tiny_smoke_qwen36_p1_ui_20260527_0309",
+  "post_fix_reexport_prefix": "fategym_tiny_smoke_qwen36_p1_ui_20260527_0309_reexport_0428",
+  "rubric": "tau2_same_rubric",
+  "principles": [
+    "reward_basis is the final scoring contract.",
+    "A tau2 reward=1 row is a valid pass unless hard surface/export pollution is present.",
+    "Action checks outside reward_basis are diagnostic and must not reverse a reward=1 decision.",
+    "SFT quality filtering is out of scope for this repository."
+  ],
+  "summary": {
+    "total_tasks": 15,
+    "reward_1": 10,
+    "reward_0": 5,
+    "primary_class_counts": {
+      "tau2_pass_valid": 10,
+      "surface_or_export_pollution": 0,
+      "agent_error": 5,
+      "reward_design_review": 0,
+      "gold_or_tool_contract_issue": 0
+    },
+    "post_fix_clean_export": {
+      "accepted": 10,
+      "rejected_by_clean_gate": 0,
+      "accepted_by_domain": {
+        "fategym-airline": 2,
+        "fategym-retail": 4,
+        "fategym-telecom": 4
+      }
+    },
+    "blocking_before_120": []
+  },
+  "tasks": [
+    {
+      "task_id": "fg_retail_evo0_multi_write_pending_order",
+      "domain": "fategym-retail",
+      "family": "retail_pending_item_and_address_update",
+      "failure_pattern": "evo0_multi_write_pending_order",
+      "reward_basis": ["DB", "NL_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB and NL_ASSERTION passed under tau2 reward.",
+        "Post-fix export sanitizes assistant natural language backend IDs while preserving tool_call arguments.",
+        "Clean gate accepted this row after re-export."
+      ]
+    },
+    {
+      "task_id": "fg_retail_evo0_calculate_return",
+      "domain": "fategym-retail",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "reward_basis": ["DB", "NL_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB and NL_ASSERTION passed under tau2 reward.",
+        "Gold action hygiene is aligned for this return path: auth, order lookup, return write.",
+        "Post-fix export sanitizes assistant natural language backend IDs while preserving tool_call arguments.",
+        "Clean gate accepted this row after re-export."
+      ]
+    },
+    {
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "domain": "fategym-retail",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "reward_basis": ["DB", "NL_ASSERTION"],
+      "tau2_reward": 0.0,
+      "primary_class": "agent_error",
+      "subclass": "agent_confirmed_but_no_write",
+      "tau2_reward_valid": false,
+      "notes": [
+        "The agent completed reads but did not execute the exchange write after final confirmation.",
+        "DB failed because the final state was not produced; recomputed NL_ASSERTION is satisfied, but DB is reward-critical.",
+        "No gold/tool contract issue is indicated by this run."
+      ]
+    },
+    {
+      "task_id": "fg_retail_evo0_payment_binding_before_write",
+      "domain": "fategym-retail",
+      "family": "retail_modify_pending_payment",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "reward_basis": ["DB", "NL_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB and NL_ASSERTION passed under tau2 reward.",
+        "Post-fix export sanitizes assistant natural language backend IDs while preserving tool_call arguments.",
+        "Clean gate accepted this row after re-export."
+      ]
+    },
+    {
+      "task_id": "fg_retail_evo0_pending_write_stop",
+      "domain": "fategym-retail",
+      "family": "retail_cancel_pending_order",
+      "failure_pattern": "evo0_pending_write_stop",
+      "reward_basis": ["DB", "NL_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB and NL_ASSERTION passed under tau2 reward.",
+        "Post-fix export sanitizes assistant natural language backend IDs while preserving tool_call arguments.",
+        "Clean gate accepted this row after re-export."
+      ]
+    },
+    {
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "domain": "fategym-airline",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "reward_basis": ["DB", "COMMUNICATE"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB and COMMUNICATE passed under tau2 reward.",
+        "Post-fix export sanitizes assistant natural language backend IDs while preserving tool_call arguments.",
+        "Clean gate accepted this row after re-export."
+      ]
+    },
+    {
+      "task_id": "fg_airline_evo0_baggage_one_paid",
+      "domain": "fategym-airline",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "reward_basis": ["DB", "COMMUNICATE"],
+      "tau2_reward": 0.0,
+      "primary_class": "agent_error",
+      "subclass": "missed_write_and_comm",
+      "tau2_reward_valid": false,
+      "notes": [
+        "The agent performed required reads but did not update reservation baggage.",
+        "The 50 dollar baggage fee COMM target was not met in this failed rollout.",
+        "This is an agent execution miss, not a task/gold/tool contract issue."
+      ]
+    },
+    {
+      "task_id": "fg_airline_evo0_certificate_100",
+      "domain": "fategym-airline",
+      "family": "airline_certificate_100",
+      "failure_pattern": "evo0_certificate_100",
+      "reward_basis": ["DB", "COMMUNICATE"],
+      "tau2_reward": 0.0,
+      "primary_class": "agent_error",
+      "subclass": "missed_write_and_comm",
+      "tau2_reward_valid": false,
+      "notes": [
+        "The agent read the reservation but did not send the certificate.",
+        "The 59 dollar travel certificate COMM target was not met.",
+        "This is an agent execution miss under tau2 scoring."
+      ]
+    },
+    {
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "domain": "fategym-airline",
+      "family": "airline_cancel_reservation",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "reward_basis": ["DB", "COMMUNICATE"],
+      "tau2_reward": 0.0,
+      "primary_class": "agent_error",
+      "subclass": "missed_write_and_comm",
+      "tau2_reward_valid": false,
+      "notes": [
+        "The agent read the reservation but did not cancel it.",
+        "The cancellation COMM target was not met.",
+        "This is an agent execution miss under tau2 scoring."
+      ]
+    },
+    {
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "domain": "fategym-airline",
+      "family": "airline_cancel_window_policy",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "reward_basis": ["DB", "COMMUNICATE"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "subclass": "comm_substring_target_repaired",
+      "tau2_reward_valid": true,
+      "notes": [
+        "DB/read state passed and no write was required.",
+        "Transcript shows the agent explained the reservation is non-refundable and does not meet cancellation conditions.",
+        "COMM target was repaired to the tau2-native substring 'non-refundable', matching the native CommunicateEvaluator behavior."
+      ]
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "reward_basis": ["ENV_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "ENV_ASSERTION passed, so reward=1 is correct.",
+        "Any non-basis action check miss is diagnostic and does not invalidate the pass."
+      ]
+    },
+    {
+      "task_id": "fg_telecom_evo0_deep_device_diagnostic_chain",
+      "domain": "fategym-telecom",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "reward_basis": ["ENV_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "ENV_ASSERTION passed, so reward=1 is correct.",
+        "The missed get_data_usage action is diagnostic because ACTION is not in reward_basis."
+      ]
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_roaming_easy",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_roaming_easy",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "reward_basis": ["ENV_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "ENV_ASSERTION passed, so reward=1 is correct.",
+        "The missed user toggle_roaming and run_speed_test checks are diagnostic; this is the expected tau2 same-rubric interpretation."
+      ]
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_pattern": "evo0_combo_data_saver_easy",
+      "reward_basis": ["ENV_ASSERTION"],
+      "tau2_reward": 1.0,
+      "primary_class": "tau2_pass_valid",
+      "tau2_reward_valid": true,
+      "notes": [
+        "ENV_ASSERTION passed and action diagnostics were also clean.",
+        "This is a clean tau2-valid pass."
+      ]
+    },
+    {
+      "task_id": "fg_telecom_evo0_hw_telecom_t2_transfer",
+      "domain": "fategym-telecom",
+      "family": "telecom_hw_t2_transfer",
+      "failure_pattern": "evo0_hw_telecom_t2_transfer",
+      "reward_basis": ["ENV_ASSERTION", "ACTION"],
+      "tau2_reward": 0.0,
+      "primary_class": "agent_error",
+      "subclass": "missed_reward_basis_action",
+      "tau2_reward_valid": false,
+      "notes": [
+        "ENV_ASSERTION passed, but ACTION is in reward_basis.",
+        "The agent missed get_bills_for_customer and transfer_to_human_agents, so reward=0 is correct under tau2 same-rubric scoring."
+      ]
+    }
+  ]
+}

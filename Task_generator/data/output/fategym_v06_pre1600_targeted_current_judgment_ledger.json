@@ -1,0 +1,846 @@
+{
+  "by_domain": {
+    "fategym-airline": 18,
+    "fategym-telecom": 7
+  },
+  "by_verdict": {
+    "aligned_pass": 13,
+    "benchmark_signal": 8,
+    "runtime_timeout_review": 4
+  },
+  "patch_required": 0,
+  "prefix": "fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101",
+  "rows": [
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [
+        "list_all_airports"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_airports_search_book",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_airports_search_book",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "list_all_airports"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task008/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000050_airline_airline_airports_search_book",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_book_insurance_yes",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_book_insurance_yes",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task009/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000090_airline_airline_book_insurance_yes",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_write_after_evidence",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_baggage_update",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task011/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001571_airline_airline_baggage_update",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_write_after_evidence",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_baggage_update",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task012/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001572_airline_airline_baggage_update",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_baggage_one_paid",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_baggage_one_paid",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task013/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000066_airline_airline_baggage_one_paid",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_baggage_one_paid",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_baggage_one_paid",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task014/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000067_airline_airline_baggage_one_paid",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_hw_baggage_fee",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task017/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000683_airline_airline_hw_baggage_fee",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "airline_hw_baggage_fee",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task018/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000684_airline_airline_hw_baggage_fee",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_device_data_toggle_troubleshooting",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_device_data_toggle",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000557_telecom_telecom_device_data_toggle",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [
+        "run_speed_test",
+        "toggle_roaming"
+      ],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_hw_telecom_roaming_combo",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_hw_roaming_combo",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "toggle_roaming",
+        "run_speed_test"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000952_telecom_telecom_hw_roaming_combo",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [
+        "get_data_usage"
+      ],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_combo_data_toggle_easy",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_combo_data_toggle_easy",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_data_usage"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task005/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000321_telecom_telecom_combo_data_toggle_easy",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [
+        "get_data_usage",
+        "run_speed_test"
+      ],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_combo_data_toggle_hard",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_combo_data_toggle_hard",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_data_usage",
+        "run_speed_test"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task006/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000335_telecom_telecom_combo_data_toggle_hard",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [
+        "run_speed_test"
+      ],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_combo_data_toggle_none",
+      "failure_type": null,
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_combo_data_toggle_none",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "run_speed_test"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Reward=1 and DB/ACTION/COMM/ENV/NL plus trajectory protocol match tau2-style semantics.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task007/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000349_telecom_telecom_combo_data_toggle_none",
+      "tau2_style_verdict": "aligned_pass",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "book_reservation"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_hw_airline_book_insurance",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_hw_book_insurance",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "book_reservation"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool name appeared, but business-critical arguments/state target differed; tau2-style evaluator should fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task001/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_000694_airline_airline_hw_book_insurance",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 6,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_long_booking_payload_multi_passenger",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "has_stop": false,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Infrastructure/runtime issue; rerun or lower parallelism before judging task quality.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task002/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {},
+      "route_ok": true,
+      "task_id": "fgiso_v06_001007_airline_airline_round_trip_multi_passenger_booking",
+      "tau2_style_verdict": "runtime_timeout_review",
+      "termination_reason": "timeout"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool name appeared, but business-critical arguments/state target differed; tau2-style evaluator should fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task003/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001018_airline_airline_complex_change_with_status_and_certificate",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 3,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate",
+        "update_reservation_flights"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_change_baggage_and_compensation",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool/action/component was not completed; a tau2-style agent would also fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task004/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001029_airline_airline_change_baggage_and_compensation",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "get_flight_status",
+        "send_certificate"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "COMMUNICATE",
+        "DB"
+      ],
+      "failure_pattern": "evo0_member_compensation_check",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_member_compensation_check",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_flight_status",
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool/action/component was not completed; a tau2-style agent would also fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task005/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 0.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001040_airline_airline_member_compensation_check",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 39,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-airline",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_origin_destination_policy_stop",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_origin_destination_policy_stop",
+      "has_stop": false,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Infrastructure/runtime issue; rerun or lower parallelism before judging task quality.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task006/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {},
+      "route_ok": true,
+      "task_id": "fgiso_v06_001169_airline_airline_origin_destination_policy_stop",
+      "tau2_style_verdict": "runtime_timeout_review",
+      "termination_reason": "timeout"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "book_reservation"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_search_onestop_book",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_search_onestop_book",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "book_reservation"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool name appeared, but business-critical arguments/state target differed; tau2-style evaluator should fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task007/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001420_airline_airline_search_onestop_book",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "send_certificate"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_update_then_certificate",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_update_then_certificate",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool/action/component was not completed; a tau2-style agent would also fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task010/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001549_airline_airline_update_then_certificate",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 3,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate",
+        "update_reservation_flights"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_change_baggage_and_compensation",
+      "has_stop": false,
+      "has_transfer": true,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool/action/component was not completed; a tau2-style agent would also fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task015/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001030_airline_airline_change_baggage_and_compensation",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 3,
+      "benchmark_signal_class": "benchmark_signal",
+      "diagnostic_action_mismatches": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate",
+        "update_reservation_flights"
+      ],
+      "domain": "fategym-airline",
+      "failed_reward_components": [
+        "DB"
+      ],
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "airline_change_baggage_and_compensation",
+      "has_stop": true,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "send_certificate"
+      ],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Required tool/action/component was not completed; a tau2-style agent would also fail.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-airline_task016/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {
+        "COMMUNICATE": 1.0,
+        "DB": 0.0
+      },
+      "route_ok": true,
+      "task_id": "fgiso_v06_001031_airline_airline_change_baggage_and_compensation",
+      "tau2_style_verdict": "benchmark_signal",
+      "termination_reason": "user_stop"
+    },
+    {
+      "assistant_tool_content_rows": 4,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_hw_telecom_mms_apn",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_hw_mms_apn",
+      "has_stop": false,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Infrastructure/runtime issue; rerun or lower parallelism before judging task quality.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task002/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {},
+      "route_ok": true,
+      "task_id": "fgiso_v06_000923_telecom_telecom_hw_mms_apn",
+      "tau2_style_verdict": "runtime_timeout_review",
+      "termination_reason": "timeout"
+    },
+    {
+      "assistant_tool_content_rows": 0,
+      "benchmark_signal_class": null,
+      "diagnostic_action_mismatches": [],
+      "domain": "fategym-telecom",
+      "failed_reward_components": [],
+      "failure_pattern": "evo0_combo_data_cap_hard",
+      "failure_type": "model_error",
+      "false_fail_or_false_pass": "none",
+      "family": "telecom_combo_data_cap_hard",
+      "has_stop": false,
+      "has_transfer": false,
+      "hidden_marker_rows": 0,
+      "matching_missed_actions": [],
+      "missed_actions": [],
+      "multi_tool_rows": 0,
+      "patch_required": false,
+      "rationale": "Abnormal runtime termination: infrastructure_error.",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_pre1600_targeted_current_localqwen35_agent_qwen36_userjudge_p6_20260528_0101_fategym-telecom_task004/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "reward_breakdown": {},
+      "route_ok": true,
+      "task_id": "fgiso_v06_000271_telecom_telecom_combo_data_cap_hard",
+      "tau2_style_verdict": "runtime_timeout_review",
+      "termination_reason": "infrastructure_error"
+    }
+  ],
+  "total": 25
+}

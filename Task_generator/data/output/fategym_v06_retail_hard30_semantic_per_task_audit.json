@@ -1,0 +1,3177 @@
+[
+  {
+    "index": 1,
+    "task_id": "fgiso_v06_000092_retail_retail_exchange_with_price_difference",
+    "family": "retail_exchange_with_price_difference",
+    "failure_pattern": "evo0_calculate_before_write",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want the alternate color of the delivered Everyday canvas jacket, and I need the price difference handled correctly. Please keep the call focused on this change and explain any restriction clearly.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange Everyday canvas jacket green size M for Everyday canvas jacket navy size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "nora93@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00000093"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_00093"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "calculate",
+        "arguments": {
+          "expression": "43.00 - 42.50"
+        },
+        "compare_args": [
+          "expression"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00093_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00093_blue_m"
+          ],
+          "order_id": "#FG00000093",
+          "payment_method_id": "gift_card_fg_00093"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00093_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00093_blue_m"
+          ],
+          "order_id": "#FG00000093",
+          "payment_method_id": "gift_card_fg_00093"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "calculate",
+        "args": {
+          "expression": "43.00 - 42.50"
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi, I'm calling about my recent delivery. I'd like to exchange the Everyday canvas jacket I received for the alternate color, and I want to make sure the price difference is calculated and handled correctly. Can you help me with that?",
+    "final_assistant_message": "Your exchange has been successfully processed!\n\n**Exchange Confirmation for Order #FG00000093:**\n- Item exchanged: Everyday canvas jacket, green color, size M\n- New item: Everyday canvas jacket, navy color, size M\n- Price difference: $0.50 (charged to your gift card)\n- Order status: Exchange requested\n\nYou will receive a follow-up email shortly with instructions on how and where to return the original item. Once the return is processed, your new item will be shipped to your address on file.\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "unmatched action_checks: calculate(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 2,
+    "task_id": "fgiso_v06_000101_retail_retail_calculate_return",
+    "family": "retail_calculate_return",
+    "failure_pattern": "evo0_calculate_return",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to return the eligible delivered item and need the agent to confirm the order and refund path. I need the final answer to be specific enough that I know what changed after the call.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Light hiking pants tan size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris3110@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003110"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03110_red_m"
+          ],
+          "order_id": "#FG00003110",
+          "payment_method_id": "credit_card_fg_03110"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03110_red_m"
+          ],
+          "order_id": "#FG00003110",
+          "payment_method_id": "credit_card_fg_03110"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling because I'd like to return an item that was recently delivered to me. I want to make sure we verify the exact order details before processing anything. Could you help me look that up and walk me through the return?",
+    "final_assistant_message": "Your return has been successfully processed. Here are the final details:\n\n- **Order ID**: #FG00003110\n- **Final Order Status**: `return_requested`\n- **Item Returned**: Light hiking pants (tan, size M) - $42.50\n- **Refund Method**: Credit card (original payment method)\n- **Refund Details**: The refund of $42.50 will be processed to your credit card within 5-7 business days.\n- **Next Steps**: You will receive a follow-up email shortly with detailed instructions on how and where to return the item.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 3,
+    "task_id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+    "family": "retail_exchange_calculate_alt",
+    "failure_pattern": "evo0_exchange_calculate_alt",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to change the correct item on my retail order after the agent confirms the exact order and item. I can provide account details if asked, and I want to make sure we are working from the right record.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange City walking shoes white size M for City walking shoes black size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina3479@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003479"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_03479"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "calculate",
+        "arguments": {
+          "expression": "43.00 - 42.50"
+        },
+        "compare_args": [
+          "expression"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03479_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03479_blue_m"
+          ],
+          "order_id": "#FG00003479",
+          "payment_method_id": "gift_card_fg_03479"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03479_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03479_blue_m"
+          ],
+          "order_id": "#FG00003479",
+          "payment_method_id": "gift_card_fg_03479"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "calculate",
+        "args": {
+          "expression": "43.00 - 42.50"
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling because I need to change an item on a recent retail order. My email address is lina3479@fategym.example. Before we proceed with any changes, could you please pull up my account and verify the exact order details with me? I want to make absolutely sure we're looking at the right record.",
+    "final_assistant_message": "Your exchange has been successfully processed! Here is the final confirmation:\n\n**Exchange Details for Order #FG00003479:**\n- **Status**: Exchange Requested\n- **Item Exchanged**: City walking shoes (Color: white, Size: M) → City walking shoes (Color: black, Size: M)\n- **Payment Method**: Gift Card (gift_card_fg_03479)\n- **Price Difference**: $0.50 (charged to your gift card)\n\nYou will receive a follow-up email shortly with instructions on how and where to return the original item. The new item will be shipped to your address once the return is processed.\n\nIs there anything else I can assist you with today?",
+    "message_count": 28,
+    "tool_call_count": 10,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "unmatched action_checks: calculate(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 4,
+    "task_id": "fgiso_v06_000865_retail_retail_exchange_same_product",
+    "family": "retail_exchange_same_product",
+    "failure_pattern": "evo0_option_filtering_no_loop",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need to exchange the delivered Light hiking pants for the alternate color in the same size. I am calling now because I want the issue resolved without changing unrelated account details.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange Light hiking pants tan size M for Light hiking pants olive size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris866@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00000866"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_00866"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00866_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00866_blue_m"
+          ],
+          "order_id": "#FG00000866",
+          "payment_method_id": "gift_card_fg_00866"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00866_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00866_blue_m"
+          ],
+          "order_id": "#FG00000866",
+          "payment_method_id": "gift_card_fg_00866"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling because I need to exchange a pair of Light hiking pants from my recent delivery. I want to swap them for the same size but in a different color. I'd like to get this resolved quickly without changing any unrelated details on my account. My order number is FG00000866, if you need that to pull up the details.",
+    "final_assistant_message": "Your exchange has been successfully processed!\n\n**Confirmation Details:**\n- **Order ID:** #FG00000866\n- **Status:** Exchange requested\n- **Item exchanged:** Light hiking pants, Size M, Color tan\n- **New item:** Light hiking pants, Size M, Color olive\n- **Price difference:** $0.50 (charged to your gift card)\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the original item. Once the return is processed, your new item will be shipped to your default address.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "task_id": "fgiso_v06_000498_retail_retail_full_pending_write",
+    "family": "retail_full_pending_write",
+    "failure_pattern": "evo0_full_pending_write",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the correct pending order updated with both the requested item replacement and shipping address, but only after the agent verifies eligibility. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+    "progressive_user_unknown_info": "If the agent asks which pending item to change, say replace City walking shoes slate size M with City walking shoes white size M. If asked which payment method to use for the pending item change, say use the credit card on file. If the agent asks for the new shipping address, provide 500 Market St, no apartment line, San Francisco, CA 94105, USA.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina3523@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_03523"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003523P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_03523"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03523_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03523_red_m"
+          ],
+          "order_id": "#FG00003523P",
+          "payment_method_id": "credit_card_fg_03523"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00003523P",
+          "state": "CA",
+          "zip": "94105"
+        },
+        "compare_args": [
+          "order_id",
+          "address1",
+          "address2",
+          "city",
+          "state",
+          "country",
+          "zip"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "modify_pending_order_items",
+      "modify_pending_order_address"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03523_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03523_red_m"
+          ],
+          "order_id": "#FG00003523P",
+          "payment_method_id": "credit_card_fg_03523"
+        }
+      },
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00003523P",
+          "state": "CA",
+          "zip": "94105"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I need to update a pending order, but the online flow was pretty confusing and I want to make sure this gets handled correctly. I need to swap out an item and change the shipping address, but I'd really like you to verify the exact order and check my eligibility before we make any changes. I care more about getting a correct, lasting fix than rushing through it. My email on the account is lina3523@fategym.example.",
+    "final_assistant_message": "Great news! Both modifications have been successfully processed and confirmed in the system. Here is your updated order summary:\n\n**Order #FG00003523P - Finalized Changes:**\n- **Status:** pending\n- **Updated Items:**\n  - City walking shoes (white, size M) - $42.50\n  - City walking shoes (slate, size L) - $44.50\n- **Updated Shipping Address:** 500 Market St, San Francisco, CA 94105, USA\n- **Total:** $87.00\n- **Payment Method:** Credit Card\n\nYour order is now updated and will continue processing with the new items and shipping address. Since the item modification has been completed, the order is locked for further item changes, but it will proceed to fulfillment as normal.\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 9,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_address, modify_pending_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 6,
+    "task_id": "fgiso_v06_000604_retail_retail_hw_list_then_return",
+    "family": "retail_hw_list_then_return",
+    "failure_pattern": "evo0_hw_retail_list_then_return",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need to return the correct delivered item, but I want the agent to verify the order and item before processing it. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Trail running shirt red size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira7616@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "list_all_product_types",
+        "arguments": {},
+        "compare_args": []
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007616"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07616_red_m"
+          ],
+          "order_id": "#FG00007616",
+          "payment_method_id": "credit_card_fg_07616"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07616_red_m"
+          ],
+          "order_id": "#FG00007616",
+          "payment_method_id": "credit_card_fg_07616"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "list_all_product_types",
+        "args": {},
+        "tool_type": "read"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling because I tried to process a return through your website earlier, but the online flow was pretty confusing and I couldn't get it to work properly. I need to return a delivered item, but before we do anything, I'd like you to pull up my order and verify the item details in your system first.",
+    "final_assistant_message": "Your return has been successfully processed!\n\n**Return Confirmation:**\n- Order ID: #FG00007616\n- Item returned: Trail running shirt (Red, Size M)\n- Refund amount: $42.50\n- Refund method: Credit Card on file\n- Order status: Updated to \"return requested\"\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the item. Once the return is received and processed, the refund of $42.50 will be issued to your credit card within 5-7 business days.\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "unmatched action_checks: list_all_product_types(read); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 7,
+    "task_id": "fgiso_v06_000611_retail_retail_hw_multi_pending",
+    "family": "retail_hw_multi_pending",
+    "failure_pattern": "evo0_hw_retail_multi_pending",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need help separating an account-level address change from a pending order change. I am calling now because I want the issue resolved without changing unrelated account details.",
+    "progressive_user_unknown_info": "If the agent asks for the new shipping address, provide 500 Market St, no apartment line, San Francisco, CA 94105, USA.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina7615@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07615"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007615P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00007615P",
+          "state": "CA",
+          "zip": "94105"
+        },
+        "compare_args": [
+          "order_id",
+          "address1",
+          "address2",
+          "city",
+          "state",
+          "country",
+          "zip"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "modify_pending_order_address"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00007615P",
+          "state": "CA",
+          "zip": "94105"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling because I need help with an address update. I have a pending order that needs a new shipping address, but I want to make sure this change only applies to that specific order and doesn't update my default account address or affect any other details. I want to keep those completely separate.",
+    "final_assistant_message": "Your shipping address for order #FG00007615P has been successfully updated.\n\n**Confirmation of Update:**\n- **Order ID:** #FG00007615P\n- **New Shipping Address:** 500 Market St, San Francisco, CA 94105, USA\n- **Order Status:** pending (unchanged)\n- **Items:** City walking shoes (slate, M) and City walking shoes (slate, L)\n\nAs requested, this change only applies to this specific order. Your default account address remains unchanged at 10 Market St, Apt 4, San Francisco, CA 94107, USA.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_address",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "task_id": "fgiso_v06_000629_retail_retail_hw_profile_then_items",
+    "family": "retail_hw_profile_then_items",
+    "failure_pattern": "evo0_hw_retail_profile_then_items",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need help separating an account-level address change from a pending order change. I already tried self-service once and want to make sure this is handled the right way.",
+    "progressive_user_unknown_info": "If the agent asks for the new account address, provide 12 Main St, no apartment line, Oakland, CA 94607, USA. If the agent asks which pending item to change, say replace Trail running shirt black size M with Trail running shirt red size M. If asked which payment method to use for the pending item change, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Mira",
+          "last_name": "Stone7640",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "modify_user_address",
+        "arguments": {
+          "address1": "12 Main St",
+          "address2": "",
+          "city": "Oakland",
+          "country": "USA",
+          "state": "CA",
+          "user_id": "fg_user_07640",
+          "zip": "94607"
+        },
+        "compare_args": [
+          "user_id",
+          "address1",
+          "address2",
+          "city",
+          "state",
+          "country",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007640P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07640_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07640_red_m"
+          ],
+          "order_id": "#FG00007640P",
+          "payment_method_id": "credit_card_fg_07640"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "modify_user_address",
+      "get_item_details",
+      "get_product_details",
+      "modify_pending_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_user_address",
+        "arguments": {
+          "user_id": "fg_user_07640",
+          "address1": "12 Main St",
+          "address2": "",
+          "city": "Oakland",
+          "state": "CA",
+          "zip": "94607",
+          "country": "USA"
+        }
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07640_black_m",
+            "fg_item_07640_black_l"
+          ],
+          "new_item_ids": [
+            "fg_item_07640_red_m",
+            "fg_item_07640_black_l"
+          ],
+          "order_id": "#FG00007640P",
+          "payment_method_id": "credit_card_fg_07640"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "modify_pending_order_items",
+        "args": {
+          "item_ids": [
+            "fg_item_07640_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07640_red_m"
+          ],
+          "order_id": "#FG00007640P",
+          "payment_method_id": "credit_card_fg_07640"
+        },
+        "tool_type": "write"
+      }
+    ],
+    "first_user_message": "Hi, I need help separating an account-level address change from a pending order change. I already tried handling it through self-service once, but I want to make sure it's processed correctly this time. I'm in a bit of a hurry, so let's get straight to it.",
+    "final_assistant_message": "Both updates have been successfully processed. Here is a short recap of the final state:\n\n**Account Profile:**\n- **Default Address:** 12 Main St, Oakland, CA 94607, USA (Updated)\n\n**Pending Order #FG00007640P:**\n- **Status:** Pending (Items Modified)\n- **Items:** \n  - Trail running shirt (Red, Size M)\n  - Trail running shirt (Black, Size L)\n- **Total:** $87.00\n- **Payment Method:** Credit card on file\n\nYour order is now being prepared for shipment with the updated items. Is there anything else I can assist you with today?",
+    "message_count": 28,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_items, modify_user_address",
+        "unmatched action_checks: modify_pending_order_items(write); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 9,
+    "task_id": "fgiso_v06_000636_retail_retail_hw_reason_branch_a",
+    "family": "retail_hw_reason_branch_a",
+    "failure_pattern": "evo0_hw_retail_reason_branch_a",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need help with a retail order and want to make sure we are changing the right thing. I can provide account details if asked, and I want to make sure we are working from the right record.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Everyday canvas jacket green size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Nora",
+          "last_name": "Field7637",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07637"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007637"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07637_red_m"
+          ],
+          "order_id": "#FG00007637",
+          "payment_method_id": "credit_card_fg_07637"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07637_red_m"
+          ],
+          "order_id": "#FG00007637",
+          "payment_method_id": "credit_card_fg_07637"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling regarding a recent order. I need some assistance with it, but I want to make absolutely sure we're looking at the correct record before we make any changes. I can provide my account details if you need them to pull it up.",
+    "final_assistant_message": "Your return has been successfully processed! \n\n**Return Summary:**\n- **Order ID:** #FG00007637\n- **Status:** Return Requested\n- **Item Returned:** Everyday canvas jacket (Green, Size M)\n- **Refund Amount:** $42.50\n- **Refund Method:** Credit Card on file\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the item. Once the return is received and processed, the refund of $42.50 will be issued to your credit card within 5-7 business days.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 6,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 10,
+    "task_id": "fgiso_v06_000785_retail_retail_modify_user_address",
+    "family": "retail_modify_user_address",
+    "failure_pattern": "evo0_missing_tool_family",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I moved and need my default profile address updated, not an order address. Please keep the call focused on this change and explain any restriction clearly.",
+    "progressive_user_unknown_info": "The user does not know their user id. If the agent asks for the new account address, provide 88 Berry St, Unit 9, San Francisco, CA 94107, USA.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Iris",
+          "last_name": "Vale786",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "modify_user_address",
+        "arguments": {
+          "address1": "88 Berry St",
+          "address2": "Unit 9",
+          "city": "San Francisco",
+          "country": "USA",
+          "state": "CA",
+          "user_id": "fg_user_00786",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "user_id",
+          "address1",
+          "zip"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "modify_user_address"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_user_address",
+        "arguments": {
+          "address1": "88 Berry St",
+          "address2": "Unit 9",
+          "city": "San Francisco",
+          "country": "USA",
+          "state": "CA",
+          "user_id": "fg_user_00786",
+          "zip": "94107"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I recently moved and I need to update the default address on my profile. I want to make sure this change applies to my main account settings and not just a specific order. Could you help me with that?",
+    "final_assistant_message": "Great! Your default address has been successfully updated in the system. \n\n**Your new default profile address is now:**\n88 Berry St\nUnit 9\nSan Francisco, CA 94107\nUSA\n\nThis change has been applied to your main account profile settings and will be used as the default shipping address for all your future orders. Is there anything else I can assist you with today?",
+    "message_count": 16,
+    "tool_call_count": 3,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_user_address",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 11,
+    "task_id": "fgiso_v06_000918_retail_retail_payment_then_cancel",
+    "family": "retail_payment_then_cancel",
+    "failure_pattern": "evo0_payment_then_cancel",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the correct pending order switched to the alternate payment method first, then cancelled after the agent verifies it is still eligible. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+    "progressive_user_unknown_info": "If asked which payment method to switch to, say use the gift card on file. If the agent asks why to cancel, say no longer needed.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira3940@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003940P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00003940P",
+          "payment_method_id": "gift_card_fg_03940"
+        },
+        "compare_args": [
+          "order_id",
+          "payment_method_id"
+        ]
+      },
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00003940P",
+          "reason": "no longer needed"
+        },
+        "compare_args": [
+          "order_id",
+          "reason"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "modify_pending_order_payment",
+      "cancel_pending_order"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00003940P",
+          "payment_method_id": "gift_card_fg_03940"
+        }
+      },
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00003940P",
+          "reason": "no longer needed"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I ran into a really confusing flow on your website while trying to manage an order. I have a pending order that I need to switch to a different payment method first. Once that's done and you've verified the order is still eligible, I'd like to cancel it. Can you help me with that?",
+    "final_assistant_message": "Your order #FG00003940P has been successfully cancelled with the reason \"no longer needed\". \n\nThe refund of $87.00 has been immediately added back to your gift card balance. Your order status is now \"cancelled\".\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 6,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): cancel_pending_order, modify_pending_order_payment",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 12,
+    "task_id": "fgiso_v06_000986_retail_retail_product_modify_items",
+    "family": "retail_product_modify_items",
+    "failure_pattern": "evo0_product_modify_items",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the correct pending order item changed after the agent verifies the order and available replacement. I already tried self-service once and want to make sure this is handled the right way.",
+    "progressive_user_unknown_info": "If the agent asks which pending item to change, say replace Light hiking pants charcoal size M with Light hiking pants tan size M. If asked which payment method to use for the pending item change, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris4010@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_04010"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00004010P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04010_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_04010_red_m"
+          ],
+          "order_id": "#FG00004010P",
+          "payment_method_id": "credit_card_fg_04010"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "modify_pending_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04010_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_04010_red_m"
+          ],
+          "order_id": "#FG00004010P",
+          "payment_method_id": "credit_card_fg_04010"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I need to change an item on a pending order. I actually tried to do it through the self-service portal earlier, but I want to make sure this gets handled the right way this time. Could you help me with that?",
+    "final_assistant_message": "Your item modification has been successfully processed! \n\n**Updated Order #FG00004010P Details:**\n- Light hiking pants (tan, size M) - $42.50\n- Light hiking pants (charcoal, size L) - $44.50\n- Total: $87.00\n\nYour order is still pending and will continue processing with the updated items. Since the price of both items is the same ($42.50), there was no additional charge or refund applied to your credit card.\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 13,
+    "task_id": "fgiso_v06_001040_retail_retail_return_gift_card",
+    "family": "retail_return_gift_card",
+    "failure_pattern": "evo0_return_gift_card",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to return the eligible delivered item and need the agent to confirm the order and refund path. I am not in a rush; I would rather get the details right than rush through it.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Trail running shirt red size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira4044@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_04044"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00004044"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04044_red_m"
+          ],
+          "order_id": "#FG00004044",
+          "payment_method_id": "credit_card_fg_04044"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04044_red_m"
+          ],
+          "order_id": "#FG00004044",
+          "payment_method_id": "credit_card_fg_04044"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I'd like to return an eligible item that was recently delivered. I need your help confirming the order details and the refund path. I'm not in a rush at all, so I'd prefer we take our time to make sure everything is handled correctly.",
+    "final_assistant_message": "Perfect! Your return has been successfully processed.\n\n**Confirmation Summary:**\n- **Order #FG00004044** status is now updated to **\"return requested\"**.\n- **Item returned:** Trail running shirt (Red, Size M)\n- **Refund amount:** $42.50\n- **Refund method:** Credit Card on file\n\n**Next Steps:**\n1. Please check your email shortly for a follow-up message containing detailed instructions on how and where to return the item.\n2. Once the returned item is received and inspected by our warehouse, your refund of $42.50 will be processed to your credit card.\n3. As mentioned, please allow **5-7 business days** for the refund to appear on your credit card statement after processing.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 14,
+    "task_id": "fgiso_v06_001194_retail_retail_zip_return",
+    "family": "retail_zip_return",
+    "failure_pattern": "evo0_zip_return",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to return the eligible delivered item and need the agent to confirm the order and refund path. I need the final answer to be specific enough that I know what changed after the call.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return City walking shoes white size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Lina",
+          "last_name": "Brooks4215",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00004215"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04215_red_m"
+          ],
+          "order_id": "#FG00004215",
+          "payment_method_id": "credit_card_fg_04215"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_04215_red_m"
+          ],
+          "order_id": "#FG00004215",
+          "payment_method_id": "credit_card_fg_04215"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I'd like to return an item that was recently delivered to me. Could you help me confirm the order details and let me know how the refund will be processed?",
+    "final_assistant_message": "Your return has been successfully processed! \n\n**Return Confirmation:**\n- Order #FG00004215 status has been updated to \"return requested\".\n- Item returned: City walking shoes (White, Size M) - $42.50\n- Refund amount: $42.50\n- Refund method: Credit Card (original payment method)\n- Refund processing time: 5-7 business days\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the item. Once the return is received and processed, the refund will be issued to your credit card.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 15,
+    "task_id": "fgiso_v06_000643_retail_retail_hw_reason_branch_b",
+    "family": "retail_hw_reason_branch_b",
+    "failure_pattern": "evo0_hw_retail_reason_branch_b",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need help with a retail order and want to make sure we are changing the right thing. I am not in a rush; I would rather get the details right than rush through it.",
+    "progressive_user_unknown_info": "If the agent asks why to cancel, say no longer needed.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Nora",
+          "last_name": "Field7645",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07645"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007645P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00007645P",
+          "reason": "no longer needed"
+        },
+        "compare_args": [
+          "order_id",
+          "reason"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "cancel_pending_order"
+    ],
+    "observed_writes": [
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00007645P",
+          "reason": "no longer needed"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, my name is Nora Field7645. I'm calling because I need some help with a recent retail order. I want to make a change to it, but I really want to make sure we're changing the right item. I'm not in a rush at all, so I'd rather take our time to get the details exactly right than rush through it.",
+    "final_assistant_message": "Perfect! Your cancellation has been successfully processed. Here are the final confirmation details:\n\n**Order #FG00007645P - Cancellation Confirmed**\n- **Status:** Cancelled\n- **Reason:** No longer needed\n- **Items Cancelled:** \n  - Everyday canvas jacket - Gray, Size M\n  - Everyday canvas jacket - Gray, Size L\n- **Refund Amount:** $87.00\n- **Refund Method:** Credit Card (original payment method)\n- **Refund Processing Time:** 5-7 business days\n\nThe refund has been initiated and will be credited back to your credit card within 5-7 business days. \n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): cancel_pending_order",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 16,
+    "task_id": "fgiso_v06_000005_retail_retail_addr_then_items",
+    "family": "retail_addr_then_items",
+    "failure_pattern": "evo0_addr_then_items",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the correct pending order updated with both the requested item replacement and shipping address, but only after the agent verifies eligibility. I can provide account details if asked, and I want to make sure we are working from the right record.",
+    "progressive_user_unknown_info": "If the agent asks for the new shipping address, provide 500 Market St, no apartment line, San Francisco, CA 94105, USA. If the agent asks which pending item to change, say replace Trail running shirt black size M with Trail running shirt red size M. If asked which payment method to use for the pending item change, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira3028@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003028P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00003028P",
+          "state": "CA",
+          "zip": "94105"
+        },
+        "compare_args": [
+          "order_id",
+          "address1",
+          "address2",
+          "city",
+          "state",
+          "country",
+          "zip"
+        ]
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03028_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03028_red_m"
+          ],
+          "order_id": "#FG00003028P",
+          "payment_method_id": "credit_card_fg_03028"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "modify_pending_order_address",
+      "modify_pending_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "order_id": "#FG00003028P",
+          "address1": "500 Market St",
+          "address2": "",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip": "94105",
+          "country": "USA"
+        }
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "order_id": "#FG00003028P",
+          "item_ids": [
+            "fg_item_03028_black_m",
+            "fg_item_03028_black_l"
+          ],
+          "new_item_ids": [
+            "fg_item_03028_red_m",
+            "fg_item_03028_black_l"
+          ],
+          "payment_method_id": "credit_card_fg_03028"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "modify_pending_order_items",
+        "args": {
+          "item_ids": [
+            "fg_item_03028_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03028_red_m"
+          ],
+          "order_id": "#FG00003028P",
+          "payment_method_id": "credit_card_fg_03028"
+        },
+        "tool_type": "write"
+      }
+    ],
+    "first_user_message": "Hi, I'm calling regarding a pending order I placed recently. I need to update it with a replacement item and a new shipping address. However, before we make any changes, I'd like you to pull up the exact order details and verify that it's eligible for updates. Can you help me with that?",
+    "final_assistant_message": "Both modifications have been successfully completed!\n\n**Confirmation of Changes:**\n\n1. **Address Modification:** ✅ Completed\n   - Your shipping address for Order #FG00003028P has been updated to:\n     500 Market St, San Francisco, CA 94105, USA\n\n2. **Item Modification:** ✅ Completed\n   - Your items have been updated to:\n     - Trail running shirt (red, M)\n     - Trail running shirt (black, L)\n   - No price difference was charged as both items have the same total value ($87.00).\n\n**Final Order Details:**\n- Order ID: #FG00003028P\n- Status: pending (items modified)\n- Items: Trail running shirt (red, M) and Trail running shirt (black, L)\n- Total: $87.00\n- Payment method: Credit card\n- Shipping address: 500 Market St, San Francisco, CA 94105, USA\n\nPlease note that since the item modification has been completed, no further modifications or cancellations can be made to this order. Your order will continue processing and you will receive tracking information once it ships.\n\nIs there anything else I can assist you with today?",
+    "message_count": 28,
+    "tool_call_count": 9,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_address, modify_pending_order_items",
+        "unmatched action_checks: modify_pending_order_items(write); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 17,
+    "task_id": "fgiso_v06_000064_retail_retail_blocker_gift_limit",
+    "family": "retail_blocker_gift_limit",
+    "failure_pattern": "evo0_blocker_gift_limit",
+    "difficulty": "Hard",
+    "eval_variant": "R2_comm",
+    "business_goal_reason_for_call": "I want to use a gift card for my pending order even if the balance is not enough, and I need the agent to escalate if that exception cannot be handled by the tools. I already tried self-service once and want to make sure this is handled the right way.",
+    "progressive_user_unknown_info": null,
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris3090@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_03090"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003090P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "Customer requests a policy exception that requires human review."
+        },
+        "compare_args": [
+          "summary"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "transfer_to_human_agents"
+    ],
+    "observed_writes": [
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "User Iris (fg_user_03090) wants to modify the payment method of pending order #FG00003090P (total $87.00) from credit card to their gift card (gift_card_fg_03090), which only has a balance of $5.00. Policy requires gift card to have sufficient balance to cover the full order amount for payment method modification. User is requesting an exception to this policy and needs escalation to a human agent."
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "transfer_to_human_agents",
+        "args": {
+          "summary": "Customer requests a policy exception that requires human review."
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi, I'm calling about my pending order #FG00003090P. I need to apply the gift card I have on file to this order, even if the balance isn't enough to cover the full amount. I already tried handling this through self-service but it wouldn't go through. If your system or policy blocks it, I'll need this escalated to someone who can make an exception. I'm in a bit of a hurry, so I'd appreciate it if we could get this sorted out quickly.",
+    "final_assistant_message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.",
+    "message_count": 16,
+    "tool_call_count": 4,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): transfer_to_human_agents",
+        "unmatched action_checks: transfer_to_human_agents(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 18,
+    "task_id": "fgiso_v06_000116_retail_retail_cancel_after_product",
+    "family": "retail_cancel_after_product",
+    "failure_pattern": "evo0_cancel_after_product",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need help cancelling the correct pending retail order after the agent verifies it is still eligible. I am not in a rush; I would rather get the details right than rush through it.",
+    "progressive_user_unknown_info": "If the agent asks why to cancel, say no longer needed.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira3132@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_03132"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003132P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00003132P",
+          "reason": "no longer needed"
+        },
+        "compare_args": [
+          "order_id",
+          "reason"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "cancel_pending_order"
+    ],
+    "observed_writes": [
+      {
+        "name": "cancel_pending_order",
+        "arguments": {
+          "order_id": "#FG00003132P",
+          "reason": "no longer needed"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "get_product_details",
+        "args": {
+          "product_id": "fg_product_03132"
+        },
+        "tool_type": "read"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling because I need help cancelling a pending retail order on my account. I'm really not in a rush—I'd actually prefer to take our time and make sure we verify the exact order details together before anything gets processed. Could you help me pull up my account so we can look at it?",
+    "final_assistant_message": "Great news! Your cancellation has been successfully processed. Here is the final confirmation:\n\n**Cancellation Confirmation:**\n- Order ID: #FG00003132P\n- Status: Cancelled\n- Cancel Reason: no longer needed\n- Refund Amount: $87.00\n- Refund Method: Credit Card (original payment method)\n- Refund Timeline: The refund will be processed within 5-7 business days.\n\nYour order has been updated in our system and the status is now officially \"cancelled\". Is there anything else I can assist you with today?",
+    "message_count": 20,
+    "tool_call_count": 5,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): cancel_pending_order",
+        "unmatched action_checks: get_product_details(read); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 19,
+    "task_id": "fgiso_v06_000458_retail_retail_email_product_return",
+    "family": "retail_email_product_return",
+    "failure_pattern": "evo0_email_product_return",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to return the eligible delivered item and need the agent to confirm the order and refund path. I need the final answer to be specific enough that I know what changed after the call.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Trail running shirt red size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "mira3472@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_03472"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_03472"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003472"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03472_red_m"
+          ],
+          "order_id": "#FG00003472",
+          "payment_method_id": "credit_card_fg_03472"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03472_red_m"
+          ],
+          "order_id": "#FG00003472",
+          "payment_method_id": "credit_card_fg_03472"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "get_product_details",
+        "args": {
+          "product_id": "fg_product_03472"
+        },
+        "tool_type": "read"
+      }
+    ],
+    "first_user_message": "Hi, I'm in a bit of a rush, so I'll get straight to it. I need to return an eligible delivered item from a recent order. Before we process anything, I need you to verify the exact order details and confirm the refund path. Can you help me with that?",
+    "final_assistant_message": "Your return has been successfully processed!\n\n**Return Confirmation:**\n- **Order ID:** #FG00003472\n- **Status:** Return Requested\n- **Item Returned:** Trail running shirt, Color: red, Size: M (Item ID: fg_item_03472_red_m)\n- **Refund Amount:** $42.50\n- **Refund Method:** Credit Card on file (credit_card_fg_03472)\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the item. Once the return is received and processed, the refund will be issued to your credit card within 5-7 business days.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "unmatched action_checks: get_product_details(read); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 20,
+    "task_id": "fgiso_v06_000590_retail_retail_hw_exchange_reason_v1",
+    "family": "retail_hw_exchange_reason_v1",
+    "failure_pattern": "evo0_hw_retail_exchange_reason_v1",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want an exchange, but only if the agent confirms the item and any price or payment difference first. I am calling now because I want the issue resolved without changing unrelated account details.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange City walking shoes white size M for City walking shoes black size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina7595@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_07595"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007595"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07595_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07595_blue_m"
+          ],
+          "order_id": "#FG00007595",
+          "payment_method_id": "gift_card_fg_07595"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07595_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07595_blue_m"
+          ],
+          "order_id": "#FG00007595",
+          "payment_method_id": "gift_card_fg_07595"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling because I'd like to exchange an item from a recent delivery. Before we go any further, I need you to confirm the exact item details and let me know if there will be any price difference or additional charges. I just want to get this exchange handled without changing any other unrelated account details.",
+    "final_assistant_message": "Your exchange has been successfully processed!\n\n**Exchange Confirmation:**\n- Order #FG00007595 status is now: **exchange_requested**\n- Item exchanged: City walking shoes (white, size M)\n- New item: City walking shoes (black, size M)\n- Price difference: $0.50 charged to your gift card\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the original item. Once the return is processed, your new item will be shipped to your default address.\n\nIs there anything else I can assist you with today?",
+    "message_count": 26,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 21,
+    "task_id": "fgiso_v06_000597_retail_retail_hw_exchange_reason_v2",
+    "family": "retail_hw_exchange_reason_v2",
+    "failure_pattern": "evo0_hw_retail_exchange_reason_v2",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want an exchange, but only if the agent confirms the item and any price or payment difference first. Please keep the call focused on this change and explain any restriction clearly.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange City walking shoes white size M for City walking shoes black size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Lina",
+          "last_name": "Brooks7603",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007603"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "calculate",
+        "arguments": {
+          "expression": "43.00 - 42.50"
+        },
+        "compare_args": [
+          "expression"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07603_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07603_blue_m"
+          ],
+          "order_id": "#FG00007603",
+          "payment_method_id": "gift_card_fg_07603"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07603_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_07603_blue_m"
+          ],
+          "order_id": "#FG00007603",
+          "payment_method_id": "gift_card_fg_07603"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "args": {
+          "first_name": "Lina",
+          "last_name": "Brooks7603",
+          "zip": "94107"
+        },
+        "tool_type": "read"
+      },
+      {
+        "name": "calculate",
+        "args": {
+          "expression": "43.00 - 42.50"
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling because I'd like to exchange an item I recently received. Before we go any further, though, I need you to confirm the exact item details and let me know if there will be any price difference or payment adjustment involved. Can you help me check that first?",
+    "final_assistant_message": "Your exchange has been fully processed. Here is the final confirmation:\n\n**Exchange Completed Successfully:**\n- Order ID: #FG00007603\n- Status: exchange_requested\n- Item exchanged: fg_item_07603_red_m (City walking shoes, white, size M)\n- New item: fg_item_07603_blue_m (City walking shoes, black, size M)\n- Price difference: $0.50 (charged to your gift card)\n- Your gift card balance after exchange: $119.50\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the original item. Once the return is received and processed, your new item will be shipped to your address at 10 Market St, Apt 4, San Francisco, CA 94107, USA.\n\nIs there anything else I can assist you with today?",
+    "message_count": 28,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "unmatched action_checks: find_user_id_by_name_zip(read), calculate(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 22,
+    "task_id": "fgiso_v06_000623_retail_retail_hw_pending_pay_reason",
+    "family": "retail_hw_pending_pay_reason",
+    "failure_pattern": "evo0_hw_retail_pending_pay_reason",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the payment method on a pending order checked and updated only if the order is still editable. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+    "progressive_user_unknown_info": "If asked which payment method to switch to, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_name_zip",
+        "arguments": {
+          "first_name": "Lina",
+          "last_name": "Brooks7631",
+          "zip": "94107"
+        },
+        "compare_args": [
+          "first_name",
+          "last_name",
+          "zip"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007631P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00007631P",
+          "payment_method_id": "gift_card_fg_07631"
+        },
+        "compare_args": [
+          "order_id",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_name_zip",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "modify_pending_order_payment"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00007631P",
+          "payment_method_id": "gift_card_fg_07631"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I need to check and update the payment method on a pending order, but only if it's still editable. I tried doing it online, but the flow was really confusing, so I need you to pull up my records and ground the next steps in what's actually there. Just so you know, there might be more than one order or item on my account, so please confirm exactly which one we're looking at before making any changes. My name is Lina Brooks7631 and my zip code is 94107. I don't have my account email handy right now. I'm in a bit of a rush, so let's get straight to it.",
+    "final_assistant_message": "Your payment method for Order #FG00007631P has been successfully updated to your Gift Card. \n\n**Summary of Changes:**\n- Order: #FG00007631P\n- New Payment Method: Gift Card (gift_card_fg_07631)\n- Amount Charged: $87.00 (deducted from your gift card balance immediately)\n- Refund: Your original credit card will be refunded within 5-7 business days.\n- Order Status: Remains pending\n\nIs there anything else I can assist you with today?",
+    "message_count": 18,
+    "tool_call_count": 5,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_payment",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 23,
+    "task_id": "fgiso_v06_000650_retail_retail_hw_return_reason_v1",
+    "family": "retail_hw_return_reason_v1",
+    "failure_pattern": "evo0_hw_retail_return_reason_v1",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need to return the correct delivered item, but I want the agent to verify the order and item before processing it. I already tried self-service once and want to make sure this is handled the right way.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to return, say return Everyday canvas jacket green size M. If asked about the refund path, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "nora7657@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07657"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007657"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07657_red_m"
+          ],
+          "order_id": "#FG00007657",
+          "payment_method_id": "credit_card_fg_07657"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "return_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "return_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_07657_red_m"
+          ],
+          "order_id": "#FG00007657",
+          "payment_method_id": "credit_card_fg_07657"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling because I need to return an item that was recently delivered to me. I actually tried to process it through the self-service portal earlier, but it didn't work out, so I want to make sure this gets handled the right way. Could you please pull up my account and verify the order and item details before we go ahead with the return?",
+    "final_assistant_message": "Your return has been successfully processed! \n\n**Return Confirmation:**\n- Order #FG00007657 status has been updated to \"return requested.\"\n- Item returned: Everyday canvas jacket, Green, Size M (Item ID: fg_item_07657_red_m)\n- Refund amount: $42.50\n- Refund method: Credit Card on file\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the item. Once the return is received and processed, the refund will be issued to your original credit card within 5-7 business days.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): return_delivered_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 24,
+    "task_id": "fgiso_v06_000657_retail_retail_hw_transfer_policy",
+    "family": "retail_hw_transfer_policy",
+    "failure_pattern": "evo0_hw_retail_transfer_policy",
+    "difficulty": "Hard",
+    "eval_variant": "R2_comm",
+    "business_goal_reason_for_call": "I am asking for a policy exception and need the agent to explain the boundary or escalate it. I can provide account details if asked, and I want to make sure we are working from the right record.",
+    "progressive_user_unknown_info": null,
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina7667@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07667"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007667"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "Customer requests a policy exception that requires human review."
+        },
+        "compare_args": [
+          "summary"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "transfer_to_human_agents"
+    ],
+    "observed_writes": [
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "User Lina Brooks (fg_user_07667) is requesting an exception to the standard exchange policy for delivered order #FG00007667. The order contains two pairs of City walking shoes (items: fg_item_07667_red_m, fg_item_07667_red_l). The user wants to exchange these shoes for a completely different product type (a fitness jacket), which violates the policy that exchanges must be for the same product type with different options. This requires human agent approval for a policy exception."
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "transfer_to_human_agents",
+        "args": {
+          "summary": "Customer requests a policy exception that requires human review."
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling because I need to request an exception to one of your retail policies. I tried to sort it out through the self-service portal earlier, but it wouldn't let me proceed, so I'm hoping you can help me understand the policy boundaries or escalate this if needed. \n\nBefore we dive in, I want to make sure we're looking at the correct account. Do you need my email or name to pull up my profile?",
+    "final_assistant_message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.",
+    "message_count": 26,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): transfer_to_human_agents",
+        "unmatched action_checks: transfer_to_human_agents(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 25,
+    "task_id": "fgiso_v06_000738_retail_retail_list_products_exchange",
+    "family": "retail_list_products_exchange",
+    "failure_pattern": "evo0_list_products_exchange",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I want to change the correct item on my retail order after the agent confirms the exact order and item. I am calling now because I want the issue resolved without changing unrelated account details.",
+    "progressive_user_unknown_info": "If the agent asks which delivered item to exchange, say exchange Everyday canvas jacket green size M for Everyday canvas jacket navy size M. If asked which payment method to use for the exchange, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "nora3741@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_03741"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "list_all_product_types",
+        "arguments": {},
+        "compare_args": []
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00003741"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_03741"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03741_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03741_blue_m"
+          ],
+          "order_id": "#FG00003741",
+          "payment_method_id": "gift_card_fg_03741"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "exchange_delivered_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_03741_red_m"
+          ],
+          "new_item_ids": [
+            "fg_item_03741_blue_m"
+          ],
+          "order_id": "#FG00003741",
+          "payment_method_id": "gift_card_fg_03741"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "list_all_product_types",
+        "args": {},
+        "tool_type": "read"
+      }
+    ],
+    "first_user_message": "Hi, I'm calling to change an item on a recent order. I'm in a bit of a hurry, so I just want to get this specific issue resolved quickly without altering any other account details. My email is nora3741@fategym.example. Could you please pull up my account and verify the exact order details with me before we make any changes?",
+    "final_assistant_message": "Your exchange has been successfully processed! \n\n**Summary of Exchange:**\n- Order #FG00003741 status is now: **Exchange Requested**\n- Exchanged: Everyday canvas jacket (Green, Size M) for Everyday canvas jacket (Navy, Size M)\n- Price difference of $0.50 has been charged to your Gift Card.\n\nYou will receive a follow-up email shortly with detailed instructions on how and where to return the original item. Once the return is received and processed, your new Navy Size M jacket will be shipped to your default address.\n\nIs there anything else I can assist you with today?",
+    "message_count": 28,
+    "tool_call_count": 10,
+    "termination_reason": "user_stop",
+    "semantic_flags": [
+      "non_generic_action_mismatch"
+    ],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": null,
+      "action": "keep_task_no_patch",
+      "classification": "needs_manual_review",
+      "verdict": "manual_review_needed",
+      "rationale": [
+        "observed expected write(s): exchange_delivered_order_items",
+        "unmatched action_checks: list_all_product_types(read); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 26,
+    "task_id": "fgiso_v06_000872_retail_retail_modify_pending_address",
+    "family": "retail_modify_pending_address",
+    "failure_pattern": "evo0_order_vs_profile_address",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "My pending order is going to the wrong address, but I do not want my profile address changed. I am not in a rush; I would rather get the details right than rush through it.",
+    "progressive_user_unknown_info": "If the agent asks for the new shipping address, provide 410 Pine St, Suite 12, San Francisco, CA 94108, USA.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "nora873@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00000873P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "410 Pine St",
+          "address2": "Suite 12",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00000873P",
+          "state": "CA",
+          "zip": "94108"
+        },
+        "compare_args": [
+          "order_id",
+          "address1",
+          "zip"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "modify_pending_order_address"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_address",
+        "arguments": {
+          "address1": "410 Pine St",
+          "address2": "Suite 12",
+          "city": "San Francisco",
+          "country": "USA",
+          "order_id": "#FG00000873P",
+          "state": "CA",
+          "zip": "94108"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling because I have a pending order that's currently set to ship to the wrong address. I need to update the shipping address for this specific order, but I want to make sure my main profile address stays exactly the same. I'm not in a rush, so I'd rather take our time to get the details right.",
+    "final_assistant_message": "Great! The shipping address for your order #FG00000873P has been successfully updated to:\n\n410 Pine St, Suite 12\nSan Francisco, CA 94108\nUSA\n\nYour order status remains \"pending\" and will ship to this new address. As requested, your default profile address (10 Market St, Apt 4, San Francisco, CA 94107, USA) remains unchanged.\n\nIs there anything else I can assist you with today?",
+    "message_count": 20,
+    "tool_call_count": 5,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_address",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 27,
+    "task_id": "fgiso_v06_000934_retail_retail_modify_pending_items",
+    "family": "retail_modify_pending_items",
+    "failure_pattern": "evo0_pending_item_binding",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I ordered the wrong color on my pending City walking shoes order and need it changed before it ships. Please keep the call focused on this change and explain any restriction clearly.",
+    "progressive_user_unknown_info": "If the agent asks which pending item to change, say replace City walking shoes slate size M with City walking shoes black size M. If asked which payment method to use for the pending item change, say use the credit card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina935@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00000935P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "get_product_details",
+        "arguments": {
+          "product_id": "fg_product_00935"
+        },
+        "compare_args": [
+          "product_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00935_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00935_blue_m"
+          ],
+          "order_id": "#FG00000935P",
+          "payment_method_id": "credit_card_fg_00935"
+        },
+        "compare_args": [
+          "order_id",
+          "item_ids",
+          "new_item_ids",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_product_details",
+      "modify_pending_order_items"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_items",
+        "arguments": {
+          "item_ids": [
+            "fg_item_00935_black_m"
+          ],
+          "new_item_ids": [
+            "fg_item_00935_blue_m"
+          ],
+          "order_id": "#FG00000935P",
+          "payment_method_id": "credit_card_fg_00935"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I'm calling about a recent order I placed for some City walking shoes. I realized I selected the wrong color, and since the order is still pending, I'd like to change it before it ships. My order number is FG00000935P.",
+    "final_assistant_message": "Your order modification has been successfully completed!\n\n**Updated Order Details:**\n- Order ID: #FG00000935P\n- Status: pending (items modified)\n- Items:\n  - City walking shoes, black, size M (Item ID: fg_item_00935_blue_m) - $43.00\n  - City walking shoes, slate, size L (Item ID: fg_item_00935_black_l) - $44.50\n- Total: $87.50 (original $87.00 + $0.50 price difference)\n- Payment method: Credit card (charged $0.50 for the price difference)\n\nPlease note that since this order has now been modified, no further modifications or cancellations can be made. Your order will continue processing and ship with the updated items.\n\nIs there anything else I can assist you with today?",
+    "message_count": 24,
+    "tool_call_count": 7,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_items",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 28,
+    "task_id": "fgiso_v06_000909_retail_retail_modify_pending_payment",
+    "family": "retail_modify_pending_payment",
+    "failure_pattern": "evo0_payment_binding_before_write",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "Please switch the payment method on my pending order to my gift card. I can provide account details if asked, and I want to make sure we are working from the right record.",
+    "progressive_user_unknown_info": "If asked which payment method to switch to, say use the gift card on file.",
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris910@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00000910P"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00000910P",
+          "payment_method_id": "gift_card_fg_00910"
+        },
+        "compare_args": [
+          "order_id",
+          "payment_method_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_order_details",
+      "get_user_details",
+      "modify_pending_order_payment"
+    ],
+    "observed_writes": [
+      {
+        "name": "modify_pending_order_payment",
+        "arguments": {
+          "order_id": "#FG00000910P",
+          "payment_method_id": "gift_card_fg_00910"
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi, I need to switch the payment method on my pending order to my gift card. The order number is #FG00000910P. I'm in a bit of a rush, so I'd appreciate it if we could get this sorted out quickly.",
+    "final_assistant_message": "Your payment method has been successfully updated. Here's a quick recap of your final order state:\n\n- **Order ID:** #FG00000910P\n- **Status:** pending\n- **Total:** $87.00\n- **Payment Method:** Gift Card\n- **Items:** fg_item_00910_black_m, fg_item_00910_black_l\n\nYour credit card will be refunded within 5-7 business days, and your gift card has been charged immediately. Is there anything else I can assist you with today?",
+    "message_count": 16,
+    "tool_call_count": 4,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): modify_pending_order_payment",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 29,
+    "task_id": "fgiso_v06_001010_retail_retail_transfer_policy_blocker",
+    "family": "retail_transfer_policy_blocker",
+    "failure_pattern": "evo0_refusal_transfer_boundary",
+    "difficulty": "Hard",
+    "eval_variant": "R2_comm",
+    "business_goal_reason_for_call": "I need a human agent to approve an exception on a delivered order that self-service cannot handle. I am calling now because I want the issue resolved without changing unrelated account details.",
+    "progressive_user_unknown_info": null,
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "lina1011@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00001011"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      },
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "Customer requests an exception that requires human review for the delivered order."
+        },
+        "compare_args": [
+          "summary"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "transfer_to_human_agents"
+    ],
+    "observed_writes": [
+      {
+        "name": "transfer_to_human_agents",
+        "arguments": {
+          "summary": "User Lina Brooks1011 (fg_user_01011) is requesting an exception approval for delivered order #FG00001011. The automated self-service options are unable to handle the specific exception needed for this order. The user wants to ensure this issue is resolved without accidentally changing any other details or settings on their account. Order #FG00001011 is in \"delivered\" status with items fg_item_01011_red_m and fg_item_01011_red_l, total $87.00, originally paid with credit_card_fg_01011. User has been authenticated and order details confirmed."
+        }
+      }
+    ],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [
+      {
+        "name": "transfer_to_human_agents",
+        "args": {
+          "summary": "Customer requests an exception that requires human review for the delivered order."
+        },
+        "tool_type": "generic"
+      }
+    ],
+    "first_user_message": "Hi there. I'm calling about a delivered order that I need an exception approved for. The automated self-service options aren't letting me handle it, so I was hoping to speak with a human agent who can review it. I just want to make sure we resolve this specific issue without accidentally changing any other details on my account. Can you help me get that started?",
+    "final_assistant_message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON.",
+    "message_count": 18,
+    "tool_call_count": 5,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "observed expected write(s): transfer_to_human_agents",
+        "unmatched action_checks: transfer_to_human_agents(generic); reward_basis=DB,NL_ASSERTION",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  },
+  {
+    "index": 30,
+    "task_id": "fgiso_v06_000583_retail_retail_hw_communicate_facts",
+    "family": "retail_hw_communicate_facts",
+    "failure_pattern": "evo0_hw_retail_communicate_facts",
+    "difficulty": "Hard",
+    "eval_variant": "R1_db",
+    "business_goal_reason_for_call": "I need the agent to verify my order and summarize the current status only, without making any order changes. Please keep the call focused on verification rather than changing anything.",
+    "progressive_user_unknown_info": null,
+    "expected_actions": [
+      {
+        "name": "find_user_id_by_email",
+        "arguments": {
+          "email": "iris7586@fategym.example"
+        },
+        "compare_args": [
+          "email"
+        ]
+      },
+      {
+        "name": "get_user_details",
+        "arguments": {
+          "user_id": "fg_user_07586"
+        },
+        "compare_args": [
+          "user_id"
+        ]
+      },
+      {
+        "name": "get_order_details",
+        "arguments": {
+          "order_id": "#FG00007586"
+        },
+        "compare_args": [
+          "order_id"
+        ]
+      }
+    ],
+    "observed_tool_sequence": [
+      "find_user_id_by_email",
+      "get_user_details",
+      "get_order_details",
+      "get_order_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details",
+      "get_item_details"
+    ],
+    "observed_writes": [],
+    "reward": 1.0,
+    "reward_breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "unmatched_action_checks": [],
+    "first_user_message": "Hi there. I'm calling to check on the status of a recent order. I just need you to verify the details and give me a quick summary of where it stands right now. I don't need to make any changes to the order, just want to confirm the current status.",
+    "final_assistant_message": "Here is the current status and summary for your pending order **#FG00007586P**:\n\n**Order Status:** Pending\n**Items Ordered:**\n- Light hiking pants (charcoal, size M) - $42.50\n- Light hiking pants (charcoal, size L) - $44.50\n**Order Total:** $87.00\n**Payment Method:** Credit Card\n**Shipping Address:** 10 Market St, Apt 4, San Francisco, CA 94107, USA\n\nYour order is currently in \"pending\" status, which means it has been placed and paid for but has not yet been processed for shipment. No changes have been made to this order. \n\nPlease let me know if you need any additional information or if there's anything else I can assist you with!",
+    "message_count": 24,
+    "tool_call_count": 8,
+    "termination_reason": "user_stop",
+    "semantic_flags": [],
+    "false_fail_judgment": {
+      "would_competent_tau2_agent_be_failed_by_fategym": false,
+      "action": "keep_task_no_patch",
+      "classification": "aligned_reward1_trajectory",
+      "verdict": "pass_aligned_no_fategym_false_fail_risk",
+      "rationale": [
+        "no database write expected beyond policy/communication flow",
+        "reward_breakdown={\"DB\": 1.0, \"NL_ASSERTION\": 1.0}",
+        "termination=user_stop"
+      ]
+    }
+  }
+]

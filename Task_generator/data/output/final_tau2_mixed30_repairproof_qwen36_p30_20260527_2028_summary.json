@@ -1,0 +1,248 @@
+{
+  "asset_source": "final_tau2_same_rubric_after_hidden_surface_fix",
+  "by_domain": {
+    "fategym-airline": {
+      "failed": 7,
+      "passed_reward1": 3,
+      "reward1_rate": 0.3,
+      "total": 10
+    },
+    "fategym-retail": {
+      "failed": 1,
+      "passed_reward1": 9,
+      "reward1_rate": 0.9,
+      "total": 10
+    },
+    "fategym-telecom": {
+      "failed": 2,
+      "passed_reward1": 8,
+      "reward1_rate": 0.8,
+      "total": 10
+    }
+  },
+  "failed": 10,
+  "failed_rows": [
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_cabin_upgrade_with_fee",
+      "failure_type": "model_error",
+      "family": "airline_cabin_upgrade_with_fee",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "triage_notes": [
+        "reward=0.0"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "failure_type": "model_error",
+      "family": "airline_change_baggage_and_compensation",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=get_flight_status,search_direct_flight,update_reservation_flights,update_reservation_baggages,send_certificate"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "failure_type": "model_error",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=get_flight_status,search_direct_flight,send_certificate"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "failure_type": "model_error",
+      "family": "airline_empty_actions_refusal",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "triage_notes": [
+        "reward=0.0"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_cancel_then_cert",
+      "failure_type": "model_error",
+      "family": "airline_hw_cancel_then_cert",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=send_certificate"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_cert_split",
+      "failure_type": "model_error",
+      "family": "airline_hw_cert_split",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_hw_airline_cert_split",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=send_certificate"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_false_claim",
+      "failure_type": "model_error",
+      "family": "airline_hw_false_claim",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "triage_notes": [
+        "reward=0.0"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_calculate_before_write",
+      "failure_type": "model_error",
+      "family": "retail_exchange_with_price_difference",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "task_id": "fg_retail_evo0_calculate_before_write",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=calculate,exchange_delivered_order_items"
+      ]
+    },
+    {
+      "difficulty": "Easy",
+      "domain": "fategym-telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "failure_type": "model_error",
+      "family": "telecom_combo_data_cap_easy",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "triage_notes": [
+        "reward=0.0"
+      ]
+    },
+    {
+      "difficulty": "Easy",
+      "domain": "fategym-telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_toggle_easy",
+      "failure_type": "model_error",
+      "family": "telecom_combo_data_toggle_easy",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "task_id": "fg_telecom_evo0_combo_data_toggle_easy",
+      "triage_notes": [
+        "reward=0.0"
+      ]
+    }
+  ],
+  "failure_by_family": {
+    "airline_cabin_upgrade_with_fee": {
+      "model_error": 1
+    },
+    "airline_change_baggage_and_compensation": {
+      "model_error": 1
+    },
+    "airline_complex_change_with_status_and_certificate": {
+      "model_error": 1
+    },
+    "airline_empty_actions_refusal": {
+      "model_error": 1
+    },
+    "airline_hw_cancel_then_cert": {
+      "model_error": 1
+    },
+    "airline_hw_cert_split": {
+      "model_error": 1
+    },
+    "airline_hw_false_claim": {
+      "model_error": 1
+    },
+    "retail_exchange_with_price_difference": {
+      "model_error": 1
+    },
+    "telecom_combo_data_cap_easy": {
+      "model_error": 1
+    },
+    "telecom_combo_data_toggle_easy": {
+      "model_error": 1
+    }
+  },
+  "failure_reasons": {
+    "reward_below_threshold": 10
+  },
+  "failure_types": {
+    "model_error": 10
+  },
+  "manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_internal_manifest_1200_evo0.jsonl",
+  "passed_reward1": 20,
+  "predefined_manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "prefix": "final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028",
+  "reward1_rate": 0.667,
+  "total_rows": 30
+}

@@ -1,0 +1,32 @@
+{
+  "run_20": {
+    "save_prefix": "fategym_tiny_smoke_qwen36_20260527_0208",
+    "nominal_parallel_tasks": 20,
+    "effective_per_domain_concurrency": 5,
+    "observed": "retail tasks 1,2,3,5 wrote ok; task004 log stopped at tau2 simulation start with no status/ledger; subsequent domains did not run",
+    "classification": "provider_runtime/infra",
+    "not_task_quality": "no task/gold/reward/verifier change inferred from this instability"
+  },
+  "run_10": {
+    "save_prefix": "fategym_tiny_smoke_qwen36_p10_20260527_0225",
+    "nominal_parallel_tasks": 10,
+    "effective_per_domain_concurrency": 5,
+    "observed": "all 5 retail tasks completed and exported, but parent runner did not reach airline/telecom or final summary",
+    "classification": "provider_runtime/infra",
+    "not_task_quality": "retail failures inside completed tasks are model_error unless manual review proves user/reward issue"
+  },
+  "root_cause_hypothesis": "on this 0.5 CPU / 2GB host, five concurrent tau2+LiteLLM Python cold starts plus qwen API calls can starve the local execution backend or leave a child process without status output; this is not evidence of model inability or task invalidity",
+  "runner_fixes": [
+    "added per-task external timeout around tau2 run",
+    "write running/status files for all tasks",
+    "record timeout exit codes as provider_runtime",
+    "add launch staggering to avoid simultaneous cold-start/API bursts",
+    "record parallel degradation reason in runtime ledger"
+  ],
+  "next_parallel_strategy": "try nominal 5 after fixes; if unstable, degrade to 2 then 1",
+  "run_5_stale_assets": {
+    "save_prefix": "fategym_tiny_smoke_qwen36_p5_20260527_0241",
+    "classification": "superseded_diagnostic",
+    "reason": "stopped after surface naturalness code changes because compiled task assets had not yet been regenerated; not used for gate or SFT"
+  }
+}

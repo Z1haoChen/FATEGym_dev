@@ -1,0 +1,154 @@
+{
+  "by_domain": {
+    "airline": 360,
+    "retail": 420,
+    "telecom": 420
+  },
+  "by_reason": {
+    "telecom_mobile_data_without_speed_assertion": 23
+  },
+  "error_count": 0,
+  "finding_count": 23,
+  "findings": [
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000022_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000023_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000024_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000025_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000426_telecom_telecom_device_data_toggle"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000442_telecom_telecom_device_sim_no_service"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000666_telecom_telecom_hw_apn_reset"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000026_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000427_telecom_telecom_device_data_toggle"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000443_telecom_telecom_device_sim_no_service"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000667_telecom_telecom_hw_apn_reset"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000027_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000028_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000410_telecom_telecom_device_data_apn"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000029_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000411_telecom_telecom_device_data_apn"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000030_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000378_telecom_telecom_combo_sim_easy"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000031_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000379_telecom_telecom_combo_sim_easy"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000722_telecom_telecom_hw_sim_reseat"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000032_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000723_telecom_telecom_hw_sim_reseat"
+    }
+  ],
+  "input": "converted_tasks",
+  "total_tasks": 1200
+}

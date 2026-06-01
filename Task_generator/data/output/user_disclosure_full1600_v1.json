@@ -1,0 +1,10 @@
+{
+  "by_domain": {},
+  "by_reason": {},
+  "error_count": 0,
+  "finding_count": 0,
+  "findings": [],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_native_tasks_1600_evo0.jsonl",
+  "total_tasks": 1600,
+  "warn_count": 0
+}

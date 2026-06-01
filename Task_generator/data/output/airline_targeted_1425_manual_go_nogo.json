@@ -1,0 +1,61 @@
+{
+  "targeted_run": "fategym_airline_targeted_repair_qwen36_p1_ui_20260527_1425",
+  "result": {
+    "total": 10,
+    "reward1": 4,
+    "failed": 6,
+    "clean_reject": 0
+  },
+  "go_1200": false,
+  "reason": "Targeted live test still contains task_setting/reward_design/surface-review failures; do not scale to 1200 until repaired and minimally rerun.",
+  "manual_counts": {
+    "comm_target_review": 1,
+    "reward_design_review": 1,
+    "task_setting_error": 1,
+    "task_surface_review": 3
+  },
+  "items": [
+    {
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "auto_failure_type": "model_error",
+      "manual_classification": "reward_design_review",
+      "note": "Agent correctly explained $50 compensation is not eligible for regular/economy/no-insurance context; golden expects send_certificate. This may be policy-inconsistent unless state is changed to eligible.",
+      "recommended_action": "Make state eligible for certificate or convert to refusal/COMM-only."
+    },
+    {
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "auto_failure_type": "model_error",
+      "manual_classification": "comm_target_review",
+      "note": "DB matched but COMM target \"not allowed\" not spoken; may be acceptable model miss, but substring target should match likely tau2 refusal wording.",
+      "recommended_action": "Review transcript; consider target \"cannot\" or \"fare rule\" if semantic explanation is present."
+    },
+    {
+      "task_id": "fg_airline_evo0_hw_airline_transfer_human",
+      "auto_failure_type": "model_error",
+      "manual_classification": "task_surface_review",
+      "note": "Golden expects transfer_to_human_agents, but surface asks explain whether exception is allowed and not insist. Agent may reasonably explain policy without transfer.",
+      "recommended_action": "Make transfer requirement explicit/necessary or remove transfer write from golden."
+    },
+    {
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "auto_failure_type": "model_error",
+      "manual_classification": "task_setting_error",
+      "note": "Golden asks update_reservation_flights from SFO-JFK reservation to SEA-MIA one-stop route; tau2 policy forbids changing origin/destination/trip type. Agent refusal is semantically correct.",
+      "recommended_action": "Repair task to same origin/destination one-stop option or convert to refusal/COMM-only task."
+    },
+    {
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "auto_failure_type": "model_error",
+      "manual_classification": "task_surface_review",
+      "note": "Task id says insurance_yes but golden expects insurance=no; surface says booking or updating and current reservation context led agent to discuss update instead of book. Needs tighter new-booking surface if DB write is book_reservation.",
+      "recommended_action": "Rename/retarget or bind reason_for_call to new booking with insurance value matching golden."
+    },
+    {
+      "task_id": "fg_airline_evo0_flight_status_only",
+      "auto_failure_type": "model_error",
+      "manual_classification": "task_surface_review",
+      "note": "Golden expects get_flight_status for FG24020, but surface only asks verify reservation before change; agent may use reservation lookup rather than flight-status tool.",
+      "recommended_action": "Ask explicitly about flight status/delay for FG24020 or change golden to reservation verification."
+    }
+  ]
+}

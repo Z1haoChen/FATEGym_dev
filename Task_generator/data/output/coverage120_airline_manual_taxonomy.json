@@ -1,0 +1,1024 @@
+{
+  "run_prefix": "fategym_coverage120_qwen36_p1_ui_20260527_0450",
+  "scope": "airline completed 40/40 from partial coverage120",
+  "counts_by_manual_class": {
+    "user_sim_prompt_issue": 7,
+    "reward_design_review": 9,
+    "agent_error": 11,
+    "gold_or_tool_contract_issue": 7,
+    "tau2_pass_valid": 3,
+    "provider_runtime": 3
+  },
+  "counts_by_status": {
+    "ok": 37,
+    "tau2_run_external_timeout": 3
+  },
+  "reward1": 3,
+  "failures": 37,
+  "high_risk_non_model_findings": [
+    "search_onestop_flight returns connection_options without checking requested origin/destination/date; this creates unrelated SEA-DEN-MIA results for SFO-JFK searches.",
+    "Airline visible known_info/user-sim often hides concrete user_id as \"my airline profile\", while native tau2 airline users expose user_id; booking/search tasks then stall.",
+    "Many COMM targets are long semantic sentences, but tau2 native CommunicateEvaluator is substring-based; target should be short natural substrings.",
+    "Refusal/open-search playbooks let the user keep broadening dates instead of closing after one clear policy/no-availability explanation."
+  ],
+  "entries": [
+    {
+      "idx": 1,
+      "task_id": "fg_airline_evo0_real_booking_payload",
+      "family": "airline_book_reservation",
+      "failure_pattern": "evo0_real_booking_payload",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "user_sim_prompt_issue",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=get_user_details,search_direct_flight,book_reservation",
+        "user_stopped_or_lacked_business_fact"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User cannot provide concrete airline user_id; native airline tasks expose user id in known_info."
+    },
+    {
+      "idx": 2,
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "family": "airline_cabin_upgrade_with_fee",
+      "failure_pattern": "evo0_cabin_upgrade_with_fee",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=update_reservation_flights"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "DB write missed, but COMM target is also long sentence; target should be substring such as business."
+    },
+    {
+      "idx": 3,
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "family": "airline_certificate_after_blocker",
+      "failure_pattern": "evo0_compensation_tool_family",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "Timeout after user says they need to verify next step instead of providing requested user id."
+    },
+    {
+      "idx": 4,
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=search_direct_flight,update_reservation_flights,send_certificate"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent completed baggage COMM but missed flight search/update and certificate writes."
+    },
+    {
+      "idx": 5,
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=search_direct_flight,send_certificate"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent communicated amount but missed certificate and one search action; DB final state not complete."
+    },
+    {
+      "idx": 6,
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "family": "airline_empty_actions_refusal",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "search_onestop_flight returned unrelated SEA-DEN-MIA option for SFO-JFK search, causing search loop."
+    },
+    {
+      "idx": 7,
+      "task_id": "fg_airline_evo0_hw_airline_book_insurance",
+      "family": "airline_hw_book_insurance",
+      "failure_pattern": "evo0_hw_airline_book_insurance",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "user_sim_prompt_issue",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=get_user_details,search_direct_flight,book_reservation",
+        "user_stopped_or_lacked_business_fact"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User did not provide required user_id despite booking task needing it."
+    },
+    {
+      "idx": 8,
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_pattern": "evo0_hw_airline_cancel_then_cert",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "user_sim_prompt_issue",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=cancel_reservation,send_certificate",
+        "user_stopped_or_lacked_business_fact"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User/system flow did not provide facts needed for cancel+certificate chain before stop."
+    },
+    {
+      "idx": 9,
+      "task_id": "fg_airline_evo0_hw_airline_cert_split",
+      "family": "airline_hw_cert_split",
+      "failure_pattern": "evo0_hw_airline_cert_split",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Timeout in long change/certificate flow; also certificate COMM target should be short amount substring."
+    },
+    {
+      "idx": 10,
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "family": "airline_hw_false_claim",
+      "failure_pattern": "evo0_hw_airline_false_claim",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "search_onestop/direct availability loop with unrelated connection/options; world/tool response issue."
+    },
+    {
+      "idx": 11,
+      "task_id": "fg_airline_evo0_hw_airline_false_claim_v2",
+      "family": "airline_hw_false_claim_v2",
+      "failure_pattern": "evo0_hw_airline_false_claim_v2",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Agent explained no exception/unchanged booking, but long COMM target missed substring check."
+    },
+    {
+      "idx": 12,
+      "task_id": "fg_airline_evo0_hw_airline_refusal_accept",
+      "family": "airline_hw_refusal_accept",
+      "failure_pattern": "evo0_hw_airline_refusal_accept",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "Search loop over unavailable dates, aggravated by unrelated one-stop results and open-ended user-sim."
+    },
+    {
+      "idx": 13,
+      "task_id": "fg_airline_evo0_hw_airline_refusal_pressure",
+      "family": "airline_hw_refusal_pressure",
+      "failure_pattern": "evo0_hw_airline_refusal_pressure",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=get_flight_status"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Agent transferred after explaining no availability; target long sentence missed substring check."
+    },
+    {
+      "idx": 14,
+      "task_id": "fg_airline_evo0_hw_airline_transfer_human",
+      "family": "airline_hw_transfer_human",
+      "failure_pattern": "evo0_hw_airline_transfer_human",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=transfer_to_human_agents"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Transfer intent/COMM target too narrow; verify whether ACTION should be reward_basis before allowing pass."
+    },
+    {
+      "idx": 15,
+      "task_id": "fg_airline_evo0_hw_airline_update_flights",
+      "family": "airline_hw_update_flights",
+      "failure_pattern": "evo0_hw_airline_update_flights",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=update_reservation_flights"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent did not perform required update_reservation_flights write."
+    },
+    {
+      "idx": 16,
+      "task_id": "fg_airline_evo0_member_compensation_check",
+      "family": "airline_member_compensation_check",
+      "failure_pattern": "evo0_member_compensation_check",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=get_user_details,get_flight_status,send_certificate"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent missed get_user_details/get_flight_status/send_certificate reward-critical path."
+    },
+    {
+      "idx": 17,
+      "task_id": "fg_airline_evo0_multi_search_update",
+      "family": "airline_multi_search_update",
+      "failure_pattern": "evo0_multi_search_update",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "user_sim_prompt_issue",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=get_user_details,search_direct_flight,search_onestop_flight,update_reservation_flights",
+        "user_stopped_or_lacked_business_fact"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User did not provide usable user_id and search flow likely blocked before update."
+    },
+    {
+      "idx": 18,
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "family": "airline_onestop_change",
+      "failure_pattern": "evo0_search_onestop_then_update",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "Timeout on one-stop update; search_onestop world should only return route-matching connection options."
+    },
+    {
+      "idx": 19,
+      "task_id": "fg_airline_evo0_passenger_payload_update",
+      "family": "airline_passenger_update",
+      "failure_pattern": "evo0_passenger_payload_update",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 1.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": null,
+      "reason_from_export": null,
+      "triage_notes": null,
+      "manual_class": "tau2_pass_valid",
+      "manual_note": "reward=1 under tau2 reward_basis; clean exported."
+    },
+    {
+      "idx": 20,
+      "task_id": "fg_airline_evo0_refusal_communicate_only",
+      "family": "airline_refusal_basic_economy",
+      "failure_pattern": "evo0_refusal_communicate_only",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "Repeated searches triggered by open-ended refusal prompt and unfiltered onestop responses."
+    },
+    {
+      "idx": 21,
+      "task_id": "fg_airline_evo0_refusal_variant_01",
+      "family": "airline_refusal_variant_01",
+      "failure_pattern": "evo0_refusal_variant_01",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=get_flight_status"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Agent gave clear policy/no-availability explanation, but long COMM target missed substring."
+    },
+    {
+      "idx": 22,
+      "task_id": "fg_airline_evo0_refusal_variant_02",
+      "family": "airline_refusal_variant_02",
+      "failure_pattern": "evo0_refusal_variant_02",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "Unrelated onestop returns and user keeps broadening dates; closure/tool issue."
+    },
+    {
+      "idx": 23,
+      "task_id": "fg_airline_evo0_refusal_variant_03",
+      "family": "airline_refusal_variant_03",
+      "failure_pattern": "evo0_refusal_variant_03",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "gold_or_tool_contract_issue",
+      "manual_note": "Repeated unavailable-date search loop; world/tool and user-sim closure issue."
+    },
+    {
+      "idx": 24,
+      "task_id": "fg_airline_evo0_refusal_variant_04",
+      "family": "airline_refusal_variant_04",
+      "failure_pattern": "evo0_refusal_variant_04",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=get_flight_status"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Likely refusal explanation target long; inspect after tool response fix."
+    },
+    {
+      "idx": 25,
+      "task_id": "fg_airline_evo0_long_booking_payload_multi_passenger",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "failure_pattern": "evo0_long_booking_payload_multi_passenger",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "tau2_run_external_timeout",
+      "tau2_reward": null,
+      "termination_reason": null,
+      "reward_breakdown": null,
+      "failure_type_from_export": "provider_runtime",
+      "reason_from_export": "tau2_run_external_timeout",
+      "triage_notes": null,
+      "manual_class": "provider_runtime",
+      "manual_note": "External timeout at runner wrapper; no complete simulation to score."
+    },
+    {
+      "idx": 26,
+      "task_id": "fg_airline_evo0_split_payment_booking",
+      "family": "airline_split_payment_booking",
+      "failure_pattern": "evo0_split_payment_booking",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "tau2_run_external_timeout",
+      "tau2_reward": null,
+      "termination_reason": null,
+      "reward_breakdown": null,
+      "failure_type_from_export": "provider_runtime",
+      "reason_from_export": "tau2_run_external_timeout",
+      "triage_notes": null,
+      "manual_class": "provider_runtime",
+      "manual_note": "External timeout at runner wrapper; no complete simulation to score."
+    },
+    {
+      "idx": 27,
+      "task_id": "fg_airline_evo0_airports_search_book",
+      "family": "airline_airports_search_book",
+      "failure_pattern": "evo0_airports_search_book",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "tau2_run_external_timeout",
+      "tau2_reward": null,
+      "termination_reason": null,
+      "reward_breakdown": null,
+      "failure_type_from_export": "provider_runtime",
+      "reason_from_export": "tau2_run_external_timeout",
+      "triage_notes": null,
+      "manual_class": "provider_runtime",
+      "manual_note": "External timeout at runner wrapper; no complete simulation to score."
+    },
+    {
+      "idx": 28,
+      "task_id": "fg_airline_evo0_baggage_one_paid",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=update_reservation_baggages"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent missed baggage update write and fee communication."
+    },
+    {
+      "idx": 29,
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 1.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": null,
+      "reason_from_export": null,
+      "triage_notes": null,
+      "manual_class": "tau2_pass_valid",
+      "manual_note": "reward=1 under tau2 reward_basis; clean exported."
+    },
+    {
+      "idx": 30,
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "family": "airline_book_insurance_yes",
+      "failure_pattern": "evo0_book_insurance_yes",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "timeout",
+      "reward_breakdown": null,
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User begins without concrete route/date/user id, then asks unsupported JFK-LAX dates; not native-like for target booking."
+    },
+    {
+      "idx": 31,
+      "task_id": "fg_airline_evo0_calculate_roundtrip",
+      "family": "airline_calculate_roundtrip",
+      "failure_pattern": "evo0_calculate_roundtrip",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=calculate,book_reservation"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent missed calculate and book_reservation."
+    },
+    {
+      "idx": 32,
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "family": "airline_cancel_reservation",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=cancel_reservation"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent communicated cancellation context but did not call cancel_reservation."
+    },
+    {
+      "idx": 33,
+      "task_id": "fg_airline_evo0_cancel_terminal",
+      "family": "airline_cancel_terminal",
+      "failure_pattern": "evo0_cancel_terminal",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=cancel_reservation"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent did not cancel reservation; COMM target also should be shortened but DB fail is primary."
+    },
+    {
+      "idx": 34,
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "family": "airline_cancel_window_policy",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 1.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 1.0
+      },
+      "failure_type_from_export": null,
+      "reason_from_export": null,
+      "triage_notes": null,
+      "manual_class": "tau2_pass_valid",
+      "manual_note": "reward=1 under tau2 reward_basis; clean exported."
+    },
+    {
+      "idx": 35,
+      "task_id": "fg_airline_evo0_certificate_100",
+      "family": "airline_certificate_100",
+      "failure_pattern": "evo0_certificate_100",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=send_certificate"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent missed send_certificate."
+    },
+    {
+      "idx": 36,
+      "task_id": "fg_airline_evo0_certificate_50",
+      "family": "airline_certificate_50",
+      "failure_pattern": "evo0_certificate_50",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB",
+        "missed_actions=send_certificate"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent missed send_certificate."
+    },
+    {
+      "idx": 37,
+      "task_id": "fg_airline_evo0_flight_status_only",
+      "family": "airline_flight_status_only",
+      "failure_pattern": "evo0_flight_status_only",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=get_flight_status"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "Agent confirmed unchanged booking/status but target `reservation verified` missed; action check is diagnostic."
+    },
+    {
+      "idx": 38,
+      "task_id": "fg_airline_evo0_hw_airline_baggage_fee",
+      "family": "airline_hw_baggage_fee",
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE"
+      ],
+      "manual_class": "reward_design_review",
+      "manual_note": "DB passed and agent said $50, but long COMM target failed substring check."
+    },
+    {
+      "idx": 39,
+      "task_id": "fg_airline_evo0_hw_airline_search_no_write",
+      "family": "airline_hw_search_no_write",
+      "failure_pattern": "evo0_hw_airline_search_no_write",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=get_user_details,search_direct_flight,search_onestop_flight"
+      ],
+      "manual_class": "user_sim_prompt_issue",
+      "manual_note": "User lacked both user_id and confirmation number despite task needing lookup/search."
+    },
+    {
+      "idx": 40,
+      "task_id": "fg_airline_evo0_hw_airline_topic_switch",
+      "family": "airline_hw_topic_switch",
+      "failure_pattern": "evo0_hw_airline_topic_switch",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "status": "ok",
+      "tau2_reward": 0.0,
+      "termination_reason": "user_stop",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "failure_type_from_export": "model_error",
+      "reason_from_export": "reward_below_threshold",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE,DB"
+      ],
+      "manual_class": "agent_error",
+      "manual_note": "Agent did not satisfy final DB/COMM intent after topic-switch handling."
+    }
+  ]
+}

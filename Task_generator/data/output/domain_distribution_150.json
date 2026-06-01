@@ -1,0 +1,268 @@
+{
+  "domains": {
+    "airline": {
+      "fategym": {
+        "action_len": {
+          "hist": {
+            "0": 1,
+            "1": 2,
+            "2": 12,
+            "3": 20,
+            "4": 12,
+            "6": 2,
+            "7": 1
+          },
+          "max": 7,
+          "mean": 3.06,
+          "min": 0
+        },
+        "count": 50,
+        "keywords": {
+          "baggage": 18,
+          "cancel": 11,
+          "certificate": 24,
+          "change": 39,
+          "fare": 32,
+          "flight": 19,
+          "passenger": 21,
+          "policy": 38,
+          "refund": 11,
+          "reservation": 49
+        },
+        "known_info_len": {
+          "max": 167,
+          "mean": 109.74
+        },
+        "persona": {
+          "none": 50
+        },
+        "reward_basis": {
+          "DB|COMMUNICATE": 50
+        }
+      },
+      "findings": [],
+      "official": {
+        "action_len": {
+          "hist": {
+            "0": 7,
+            "1": 18,
+            "2": 6,
+            "3": 5,
+            "4": 3,
+            "5": 5,
+            "6": 2,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "19": 1
+          },
+          "max": 19,
+          "mean": 2.84,
+          "min": 0
+        },
+        "count": 50,
+        "keywords": {
+          "baggage": 7,
+          "cancel": 29,
+          "certificate": 5,
+          "change": 26,
+          "fare": 0,
+          "flight": 45,
+          "passenger": 14,
+          "policy": 6,
+          "refund": 18,
+          "reservation": 35
+        },
+        "known_info_len": {
+          "max": 177,
+          "mean": 70.2
+        },
+        "persona": {
+          "none": 50
+        },
+        "reward_basis": {
+          "DB|COMMUNICATE": 50
+        }
+      }
+    },
+    "retail": {
+      "fategym": {
+        "action_len": {
+          "hist": {
+            "2": 3,
+            "3": 15,
+            "4": 23,
+            "5": 4,
+            "6": 4,
+            "8": 1
+          },
+          "max": 8,
+          "mean": 3.9,
+          "min": 2
+        },
+        "count": 50,
+        "keywords": {
+          "delivered": 20,
+          "exchange": 21,
+          "gift": 16,
+          "order": 49,
+          "payment": 27,
+          "pending": 27,
+          "policy": 39,
+          "refund": 16,
+          "return": 16,
+          "zip": 50
+        },
+        "known_info_len": {
+          "max": 254,
+          "mean": 106.48
+        },
+        "persona": {
+          "none": 50
+        },
+        "reward_basis": {
+          "DB|NL_ASSERTION": 50
+        }
+      },
+      "findings": [],
+      "official": {
+        "action_len": {
+          "hist": {
+            "0": 2,
+            "1": 20,
+            "2": 15,
+            "3": 9,
+            "4": 8,
+            "5": 18,
+            "6": 16,
+            "7": 8,
+            "8": 2,
+            "9": 1,
+            "10": 4,
+            "11": 2,
+            "12": 5,
+            "13": 4
+          },
+          "max": 13,
+          "mean": 4.82,
+          "min": 0
+        },
+        "count": 114,
+        "keywords": {
+          "delivered": 5,
+          "exchange": 46,
+          "gift": 11,
+          "order": 78,
+          "payment": 20,
+          "pending": 14,
+          "policy": 0,
+          "refund": 27,
+          "return": 41,
+          "zip": 56
+        },
+        "known_info_len": {
+          "max": 152,
+          "mean": 59.36
+        },
+        "persona": {
+          "none": 114
+        },
+        "reward_basis": {
+          "DB": 2,
+          "DB|NL_ASSERTION": 112
+        }
+      }
+    },
+    "telecom": {
+      "fategym": {
+        "action_len": {
+          "hist": {
+            "3": 8,
+            "4": 35,
+            "5": 5,
+            "7": 1,
+            "9": 1
+          },
+          "max": 9,
+          "mean": 4.1,
+          "min": 3
+        },
+        "count": 50,
+        "keywords": {
+          "apn": 50,
+          "billing": 50,
+          "data": 50,
+          "line": 50,
+          "mms": 50,
+          "mobile": 50,
+          "roaming": 50,
+          "sim": 50,
+          "speed": 50,
+          "vpn": 50
+        },
+        "known_info_len": {
+          "max": 100,
+          "mean": 86.86
+        },
+        "persona": {
+          "custom": 45,
+          "none": 5
+        },
+        "reward_basis": {
+          "ENV_ASSERTION": 48,
+          "ENV_ASSERTION|ACTION": 2
+        }
+      },
+      "findings": [
+        "telecom_persona_difficulty_missing"
+      ],
+      "official": {
+        "action_len": {
+          "hist": {
+            "1": 45,
+            "2": 61,
+            "3": 168,
+            "4": 312,
+            "5": 424,
+            "6": 449,
+            "7": 382,
+            "8": 257,
+            "9": 130,
+            "10": 46,
+            "11": 10,
+            "12": 1
+          },
+          "max": 12,
+          "mean": 5.78,
+          "min": 1
+        },
+        "count": 2285,
+        "keywords": {
+          "apn": 756,
+          "billing": 0,
+          "data": 2238,
+          "line": 0,
+          "mms": 2285,
+          "mobile": 2238,
+          "roaming": 0,
+          "sim": 756,
+          "speed": 254,
+          "vpn": 756
+        },
+        "known_info_len": {
+          "max": 98,
+          "mean": 88.19
+        },
+        "persona": {
+          "custom": 1516,
+          "none": 769
+        },
+        "reward_basis": {
+          "ENV_ASSERTION": 2253,
+          "ENV_ASSERTION|ACTION": 32
+        }
+      }
+    }
+  },
+  "split_findings": {}
+}

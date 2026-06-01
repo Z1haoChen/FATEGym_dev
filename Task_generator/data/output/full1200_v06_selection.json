@@ -1,0 +1,1309 @@
+{
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_native_tasks_1200_evo0.jsonl",
+  "mode": "full1200-stratified",
+  "total": 120,
+  "by_domain": {
+    "fategym-retail": 40,
+    "fategym-airline": 40,
+    "fategym-telecom": 40
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/full1200_v06_check_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/full1200_v06_check_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/full1200_v06_check_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000005_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000006_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000007_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000008_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000009_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000010_retail_retail_addr_then_items",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000064_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000065_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000066_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000067_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000068_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000069_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000070_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000071_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000072_retail_retail_blocker_gift_limit",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000092_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000093_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000094_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000095_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000096_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000097_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000098_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000099_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000100_retail_retail_exchange_with_price_difference",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000101_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000102_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000103_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000104_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000105_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000106_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000107_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000108_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000109_retail_retail_calculate_return",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000116_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000117_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000118_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000119_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000120_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000121_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000122_retail_retail_cancel_after_product",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000041_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000042_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000043_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000044_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000045_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000046_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000047_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000048_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000049_airline_airline_airports_search_book",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000054_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000055_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000056_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000057_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000058_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000059_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000060_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000061_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000062_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000063_airline_airline_baggage_one_paid",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000073_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000074_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000075_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000076_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000077_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000078_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000079_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000080_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000081_airline_airline_book_insurance_yes",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000082_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000083_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000084_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000085_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000086_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000087_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000088_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000089_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000090_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000091_airline_airline_cabin_upgrade_with_fee",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000110_airline_airline_calculate_roundtrip",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000111_airline_airline_calculate_roundtrip",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000724_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000725_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000726_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000727_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000728_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000729_telecom_telecom_hw_t2_transfer",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001139_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001140_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001141_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001142_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001143_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_001144_telecom_telecom_transfer_billing",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000001_telecom_telecom_voluntary_line_suspend",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000002_telecom_telecom_voluntary_line_suspend",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000003_telecom_telecom_voluntary_line_suspend",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000004_telecom_telecom_voluntary_line_suspend",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000011_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000012_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000013_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000014_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000015_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000016_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000017_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000018_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000019_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000020_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000021_telecom_telecom_airplane_mode_recovery",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000022_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000023_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000024_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000025_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000026_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000027_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000028_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000029_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000030_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000031_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000032_telecom_telecom_roaming_abroad_enable",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000033_telecom_telecom_refuel_data_usage_exceeded",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000034_telecom_telecom_refuel_data_usage_exceeded",
+      "family": null,
+      "failure_pattern": null,
+      "difficulty": null,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ]
+    }
+  ]
+}

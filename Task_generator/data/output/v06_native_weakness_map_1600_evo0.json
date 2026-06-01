@@ -1,0 +1,3128 @@
+{
+  "rows": [
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_airports_search_book",
+      "family": "airline_airports_search_book",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_airports_search_book"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "family": "airline_baggage_one_paid",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_baggage_one_paid"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_book_insurance_yes",
+      "family": "airline_book_insurance_yes",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_book_insurance_yes"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_cabin_upgrade_with_fee",
+      "family": "airline_cabin_upgrade_with_fee",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 14,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_cabin_upgrade_with_fee"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_calculate_roundtrip",
+      "family": "airline_calculate_roundtrip",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_calculate_roundtrip"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_cancel_terminal",
+      "family": "airline_cancel_terminal",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_cancel_terminal"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "family": "airline_cancel_window_policy",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 14,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_cancel_window_policy"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_certificate_100",
+      "family": "airline_certificate_100",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_certificate_100"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_certificate_50",
+      "family": "airline_certificate_50",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_certificate_50"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_compensation_tool_family",
+      "family": "airline_certificate_after_blocker",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        6
+      ],
+      "weakness_tag": "evo0_compensation_tool_family"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "family": "airline_empty_actions_refusal",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_empty_actions_refusal"
+    },
+    {
+      "action_count": 1,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_flight_status_only",
+      "family": "airline_flight_status_only",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 5,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_flight_status_only"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_long_booking_payload_multi_passenger",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "mode": "db_write",
+      "pressure_type": "long_tool_chain",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        5,
+        12
+      ],
+      "weakness_tag": "evo0_long_booking_payload_multi_passenger"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "mode": "db_write",
+      "pressure_type": "long_tool_chain",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        5,
+        12
+      ],
+      "weakness_tag": "evo0_long_change_then_compensation"
+    },
+    {
+      "action_count": 7,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "family": "airline_change_baggage_and_compensation",
+      "mode": "db_write",
+      "pressure_type": "long_tool_chain",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        6,
+        14
+      ],
+      "weakness_tag": "evo0_long_post_change_service_chain"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_member_compensation_check",
+      "family": "airline_member_compensation_check",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 14,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_member_compensation_check"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_multi_search_update",
+      "family": "airline_multi_search_update",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_multi_search_update"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_origin_destination_policy_stop",
+      "family": "airline_origin_destination_policy_stop",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 14,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_origin_destination_policy_stop"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_passenger_name_fix",
+      "family": "airline_passenger_name_fix",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_passenger_name_fix"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_passenger_payload_update",
+      "family": "airline_passenger_update",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        7
+      ],
+      "weakness_tag": "evo0_passenger_payload_update"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_real_booking_payload",
+      "family": "airline_book_reservation",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        10
+      ],
+      "weakness_tag": "evo0_real_booking_payload"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_refusal_communicate_only",
+      "family": "airline_refusal_basic_economy",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        1,
+        4
+      ],
+      "weakness_tag": "evo0_refusal_communicate_only"
+    },
+    {
+      "action_count": 1,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_refusal_variant_01",
+      "family": "airline_refusal_variant_01",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_refusal_variant_01"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_refusal_variant_02",
+      "family": "airline_refusal_variant_02",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_refusal_variant_02"
+    },
+    {
+      "action_count": 0,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_refusal_variant_03",
+      "family": "airline_refusal_variant_03",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_refusal_variant_03"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_refusal_variant_04",
+      "family": "airline_refusal_variant_04",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_refusal_variant_04"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_res_read_stop",
+      "family": "airline_res_read_stop",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 5,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_res_read_stop"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_search_direct_update",
+      "family": "airline_search_direct_update",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_search_direct_update"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_search_onestop_book",
+      "family": "airline_search_onestop_book",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_search_onestop_book"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_search_onestop_then_update",
+      "family": "airline_onestop_change",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_search_onestop_then_update"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_short_path_direct_update",
+      "family": "airline_short_change",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        7
+      ],
+      "weakness_tag": "evo0_short_path_direct_update"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_split_payment_booking",
+      "family": "airline_split_payment_booking",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 14,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_split_payment_booking"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_status_then_update",
+      "family": "airline_status_then_update",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_status_then_update"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "family": "airline_cancel_reservation",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        6
+      ],
+      "weakness_tag": "evo0_terminal_write_stop"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_transfer_airline",
+      "family": "airline_transfer_exception",
+      "mode": null,
+      "pressure_type": "policy_communication",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_transfer_airline"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_update_then_certificate",
+      "family": "airline_update_then_certificate",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_update_then_certificate"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_user_res_baggage",
+      "family": "airline_user_res_baggage",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "evo0_user_res_baggage"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_write_after_evidence",
+      "family": "airline_baggage_update",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        8
+      ],
+      "weakness_tag": "evo0_write_after_evidence"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "family": "airline_hw_baggage_fee",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_book_insurance",
+      "family": "airline_hw_book_insurance",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_cancel_then_cert",
+      "family": "airline_hw_cancel_then_cert",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_cert_split",
+      "family": "airline_hw_cert_split",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_false_claim",
+      "family": "airline_hw_false_claim",
+      "mode": "communicate_only",
+      "pressure_type": "db_write_sequence",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_false_claim_v2",
+      "family": "airline_hw_false_claim_v2",
+      "mode": "communicate_only",
+      "pressure_type": "db_write_sequence",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_refusal_accept",
+      "family": "airline_hw_refusal_accept",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_refusal_pressure",
+      "family": "airline_hw_refusal_pressure",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_search_no_write",
+      "family": "airline_hw_search_no_write",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 5,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_topic_switch",
+      "family": "airline_hw_topic_switch",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 8,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_transfer_human",
+      "family": "airline_hw_transfer_human",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 7,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_hw_airline_update_flights",
+      "family": "airline_hw_update_flights",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        2,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_addr_then_items",
+      "family": "retail_addr_then_items",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_addr_then_items"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R2_comm",
+      "failure_pattern": "evo0_blocker_gift_limit",
+      "family": "retail_blocker_gift_limit",
+      "mode": "communicate_only",
+      "pressure_type": "db_write_sequence",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_blocker_gift_limit"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_calculate_before_write",
+      "family": "retail_exchange_with_price_difference",
+      "mode": "db_write",
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        10
+      ],
+      "weakness_tag": "evo0_calculate_before_write"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_calculate_return",
+      "family": "retail_calculate_return",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_calculate_return"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_cancel_after_product",
+      "family": "retail_cancel_after_product",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_cancel_after_product"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_email_product_return",
+      "family": "retail_email_product_return",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_email_product_return"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "family": "retail_exchange_calculate_alt",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_exchange_calculate_alt"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_exchange_no_calculate",
+      "family": "retail_exchange_no_calculate",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_exchange_no_calculate"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_find_name_zip_auth",
+      "family": "retail_find_name_zip_auth",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 3,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_find_name_zip_auth"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_find_name_zip_cancel",
+      "family": "retail_find_name_zip_cancel",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_find_name_zip_cancel"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_full_pending_write",
+      "family": "retail_full_pending_write",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_full_pending_write"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_list_products_exchange",
+      "family": "retail_list_products_exchange",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_list_products_exchange"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_missing_tool_family",
+      "family": "retail_modify_user_address",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        7
+      ],
+      "weakness_tag": "evo0_missing_tool_family"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_modify_profile_address",
+      "family": "retail_modify_profile_address",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_modify_profile_address"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_multi_item_binding_before_write",
+      "family": "retail_multi_item_exchange_same_product",
+      "mode": "db_write",
+      "pressure_type": "entity_binding",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        5,
+        12
+      ],
+      "weakness_tag": "evo0_multi_item_binding_before_write"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_multi_read_cancel",
+      "family": "retail_multi_read_cancel",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_multi_read_cancel"
+    },
+    {
+      "action_count": 6,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_multi_write_pending_order",
+      "family": "retail_pending_item_and_address_update",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        5,
+        12
+      ],
+      "weakness_tag": "evo0_multi_write_pending_order"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_name_zip_pending_pay",
+      "family": "retail_name_zip_pending_pay",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_name_zip_pending_pay"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_option_filtering_no_loop",
+      "family": "retail_exchange_same_product",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        10
+      ],
+      "weakness_tag": "evo0_option_filtering_no_loop"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_order_vs_profile_address",
+      "family": "retail_modify_pending_address",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        8
+      ],
+      "weakness_tag": "evo0_order_vs_profile_address"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "family": "retail_modify_pending_payment",
+      "mode": "db_write",
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        8
+      ],
+      "weakness_tag": "evo0_payment_binding_before_write"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_payment_then_cancel",
+      "family": "retail_payment_then_cancel",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_payment_then_cancel"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_address_auth",
+      "family": "retail_pending_address_auth",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_pending_address_auth"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_item_binding",
+      "family": "retail_modify_pending_items",
+      "mode": "db_write",
+      "pressure_type": "entity_binding",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        9
+      ],
+      "weakness_tag": "evo0_pending_item_binding"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_items_no_product",
+      "family": "retail_pending_items_no_product",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_pending_items_no_product"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_items_single",
+      "family": "retail_pending_items_single",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_pending_items_single"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_payment_alt",
+      "family": "retail_pending_payment_alt",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_pending_payment_alt"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_pending_write_stop",
+      "family": "retail_cancel_pending_order",
+      "mode": "db_write",
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        7
+      ],
+      "weakness_tag": "evo0_pending_write_stop"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_product_modify_items",
+      "family": "retail_product_modify_items",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_product_modify_items"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R2_comm",
+      "failure_pattern": "evo0_refusal_transfer_boundary",
+      "family": "retail_transfer_policy_blocker",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        2,
+        6
+      ],
+      "weakness_tag": "evo0_refusal_transfer_boundary"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_return_after_calculate",
+      "family": "retail_return_after_calculate",
+      "mode": null,
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_return_after_calculate"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_return_gift_card",
+      "family": "retail_return_gift_card",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_return_gift_card"
+    },
+    {
+      "action_count": 8,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_split_delivered_order_writes",
+      "family": "retail_partial_return_and_exchange",
+      "mode": "db_write",
+      "pressure_type": "long_tool_chain",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        6,
+        14
+      ],
+      "weakness_tag": "evo0_split_delivered_order_writes"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_target_binding_then_write",
+      "family": "retail_return_with_payment",
+      "mode": "db_write",
+      "pressure_type": "calculation_or_payment_binding",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        8
+      ],
+      "weakness_tag": "evo0_target_binding_then_write"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R2_comm",
+      "failure_pattern": "evo0_transfer_delivered_exception",
+      "family": "retail_transfer_delivered_exception",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_transfer_delivered_exception"
+    },
+    {
+      "action_count": 2,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R2_comm",
+      "failure_pattern": "evo0_transfer_pending_exception",
+      "family": "retail_transfer_pending_exception",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_transfer_pending_exception"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_zip_exchange",
+      "family": "retail_zip_exchange",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_zip_exchange"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_zip_return",
+      "family": "retail_zip_return",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "evo0_zip_return"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_cancel_reason",
+      "family": "retail_hw_cancel_reason",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_communicate_facts",
+      "family": "retail_hw_communicate_facts",
+      "mode": null,
+      "pressure_type": "policy_communication",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_exchange_reason_v1",
+      "family": "retail_hw_exchange_reason_v1",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_exchange_reason_v2",
+      "family": "retail_hw_exchange_reason_v2",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_list_then_return",
+      "family": "retail_hw_list_then_return",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_multi_pending",
+      "family": "retail_hw_multi_pending",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 15,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_pending_pay_reason",
+      "family": "retail_hw_pending_pay_reason",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_profile_then_items",
+      "family": "retail_hw_profile_then_items",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_reason_branch_a",
+      "family": "retail_hw_reason_branch_a",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_reason_branch_b",
+      "family": "retail_hw_reason_branch_b",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 6,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R1_db",
+      "failure_pattern": "evo0_hw_retail_return_reason_v1",
+      "family": "retail_hw_return_reason_v1",
+      "mode": null,
+      "pressure_type": "db_write_sequence",
+      "quota": 11,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "retail",
+      "eval_variant": "R2_comm",
+      "failure_pattern": "evo0_hw_retail_transfer_policy",
+      "family": "retail_hw_transfer_policy",
+      "mode": "communicate_only",
+      "pressure_type": "policy_communication",
+      "quota": 13,
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        14
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_account_write_with_precondition",
+      "family": "telecom_voluntary_line_suspend",
+      "mode": "db_write",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        9
+      ],
+      "weakness_tag": "evo0_account_write_with_precondition"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_agent_airplane_mode_mixed_flow",
+      "family": "telecom_airplane_mode_recovery",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        11
+      ],
+      "weakness_tag": "evo0_agent_airplane_mode_mixed_flow"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_agent_roaming_abroad_mixed_flow",
+      "family": "telecom_roaming_abroad_enable",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        11
+      ],
+      "weakness_tag": "evo0_agent_roaming_abroad_mixed_flow"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_agent_usage_exceeded_mixed_flow",
+      "family": "telecom_refuel_data_usage_exceeded",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        11
+      ],
+      "weakness_tag": "evo0_agent_usage_exceeded_mixed_flow"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_agent_wifi_calling_mixed_flow",
+      "family": "telecom_wifi_calling_toggle",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        11
+      ],
+      "weakness_tag": "evo0_agent_wifi_calling_mixed_flow"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_app_permission_world_model",
+      "family": "telecom_device_mms_app_permission",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        5,
+        11
+      ],
+      "weakness_tag": "evo0_app_permission_world_model"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_airplane_easy",
+      "family": "telecom_combo_airplane_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_airplane_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_airplane_hard",
+      "family": "telecom_combo_airplane_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_airplane_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_apn_easy",
+      "family": "telecom_combo_apn_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_apn_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_apn_hard",
+      "family": "telecom_combo_apn_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_apn_hard"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "family": "telecom_combo_data_cap_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_cap_easy"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_cap_hard",
+      "family": "telecom_combo_data_cap_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_cap_hard"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "None",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_cap_none",
+      "family": "telecom_combo_data_cap_none",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_cap_none"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_saver_easy",
+      "family": "telecom_combo_data_saver_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_saver_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_saver_hard",
+      "family": "telecom_combo_data_saver_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_saver_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_toggle_easy",
+      "family": "telecom_combo_data_toggle_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_toggle_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_toggle_hard",
+      "family": "telecom_combo_data_toggle_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_toggle_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "None",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_data_toggle_none",
+      "family": "telecom_combo_data_toggle_none",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_data_toggle_none"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_apn_easy",
+      "family": "telecom_combo_mms_apn_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_apn_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_apn_hard",
+      "family": "telecom_combo_mms_apn_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_apn_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "None",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_apn_none",
+      "family": "telecom_combo_mms_apn_none",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_apn_none"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_permission_easy",
+      "family": "telecom_combo_mms_permission_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_permission_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_permission_hard",
+      "family": "telecom_combo_mms_permission_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_permission_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "None",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_mms_permission_none",
+      "family": "telecom_combo_mms_permission_none",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_mms_permission_none"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "family": "telecom_combo_roaming_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_roaming_easy"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_roaming_hard",
+      "family": "telecom_combo_roaming_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_roaming_hard"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "None",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_roaming_none",
+      "family": "telecom_combo_roaming_none",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_roaming_none"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_sim_easy",
+      "family": "telecom_combo_sim_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_sim_easy"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Easy",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_vpn_easy",
+      "family": "telecom_combo_vpn_easy",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_vpn_easy"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_combo_vpn_hard",
+      "family": "telecom_combo_vpn_hard",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_combo_vpn_hard"
+    },
+    {
+      "action_count": 9,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "family": "telecom_apn_vpn_network_recovery",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        7,
+        14
+      ],
+      "weakness_tag": "evo0_deep_device_diagnostic_chain"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_apn_troubleshooting",
+      "family": "telecom_device_data_apn",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_apn_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_data_saver_troubleshooting",
+      "family": "telecom_device_data_saver",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_data_saver_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_data_toggle_troubleshooting",
+      "family": "telecom_device_data_toggle",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 15,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_data_toggle_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_network_mode_troubleshooting",
+      "family": "telecom_device_network_mode",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_network_mode_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_sim_troubleshooting",
+      "family": "telecom_device_sim_no_service",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_sim_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_device_vpn_troubleshooting",
+      "family": "telecom_device_vpn_slow_data",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        3,
+        9
+      ],
+      "weakness_tag": "evo0_device_vpn_troubleshooting"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_mms_user_world_assertion",
+      "family": "telecom_device_mms_apn",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        10
+      ],
+      "weakness_tag": "evo0_mms_user_world_assertion"
+    },
+    {
+      "action_count": 7,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_multifault_user_world_chain",
+      "family": "telecom_multifault_vpn_data_saver_recovery",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        6,
+        12
+      ],
+      "weakness_tag": "evo0_multifault_user_world_chain"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T2_env_action",
+      "failure_pattern": "evo0_transfer_billing",
+      "family": "telecom_transfer_billing",
+      "mode": "device_troubleshooting",
+      "pressure_type": "policy_communication",
+      "quota": 8,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ],
+      "source": "programmatic_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "evo0_transfer_billing"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_apn_reset",
+      "family": "telecom_hw_apn_reset",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 5,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_data_saver",
+      "family": "telecom_hw_data_saver",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_mms_apn",
+      "family": "telecom_hw_mms_apn",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_overdue_bill",
+      "family": "telecom_hw_overdue_bill",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_payment_request",
+      "family": "telecom_hw_payment_request",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_refuel_overuse",
+      "family": "telecom_hw_refuel_overuse",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 5,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_roaming_combo",
+      "family": "telecom_hw_roaming_combo",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 14,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_sim_reseat",
+      "family": "telecom_hw_sim_reseat",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 3,
+      "difficulty": "Hard",
+      "domain": "telecom",
+      "eval_variant": "T2_env_action",
+      "failure_pattern": "evo0_hw_telecom_t2_transfer",
+      "family": "telecom_hw_t2_transfer",
+      "mode": "device_troubleshooting",
+      "pressure_type": "policy_communication",
+      "quota": 8,
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    },
+    {
+      "action_count": 4,
+      "difficulty": "Medium",
+      "domain": "telecom",
+      "eval_variant": "T1_env",
+      "failure_pattern": "evo0_hw_telecom_vpn_speed",
+      "family": "telecom_hw_vpn_speed",
+      "mode": "device_troubleshooting",
+      "pressure_type": "environment_assertion",
+      "quota": 11,
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "source": "handwritten_evo0",
+      "tool_budget": [
+        4,
+        12
+      ],
+      "weakness_tag": "handwritten"
+    }
+  ],
+  "schema_version": "fategym_weakness_map_v1",
+  "summary": {
+    "by_domain": {
+      "airline": 50,
+      "retail": 50,
+      "telecom": 50
+    },
+    "by_pressure_type": {
+      "calculation_or_payment_binding": 11,
+      "db_write_sequence": 68,
+      "entity_binding": 2,
+      "environment_assertion": 48,
+      "long_tool_chain": 4,
+      "policy_communication": 17
+    },
+    "count": 150,
+    "quota_by_domain": {
+      "airline": 480,
+      "retail": 560,
+      "telecom": 560
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "input": "Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "mode": "airline-targeted-repair",
+  "total": 10,
+  "by_domain": {
+    "fategym-retail": 0,
+    "fategym-airline": 10,
+    "fategym-telecom": 0
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/airline_targeted_repair_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/airline_targeted_repair_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/airline_targeted_repair_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_real_booking_payload",
+      "family": "airline_book_reservation",
+      "failure_pattern": "evo0_real_booking_payload",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "family": "airline_cabin_upgrade_with_fee",
+      "failure_pattern": "evo0_cabin_upgrade_with_fee",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "family": "airline_certificate_after_blocker",
+      "failure_pattern": "evo0_compensation_tool_family",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "family": "airline_empty_actions_refusal",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_false_claim_v2",
+      "family": "airline_hw_false_claim_v2",
+      "failure_pattern": "evo0_hw_airline_false_claim_v2",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_transfer_human",
+      "family": "airline_hw_transfer_human",
+      "failure_pattern": "evo0_hw_airline_transfer_human",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "family": "airline_onestop_change",
+      "failure_pattern": "evo0_search_onestop_then_update",
+      "difficulty": "Hard",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "family": "airline_book_insurance_yes",
+      "failure_pattern": "evo0_book_insurance_yes",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_flight_status_only",
+      "family": "airline_flight_status_only",
+      "failure_pattern": "evo0_flight_status_only",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_baggage_fee",
+      "family": "airline_hw_baggage_fee",
+      "failure_pattern": "evo0_hw_airline_baggage_fee",
+      "difficulty": "Medium",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ]
+    }
+  ],
+  "notes": [
+    "Targeted rerun after airline tau2-same-rubric repair: user-id disclosure, COMM substrings, one-stop route filtering."
+  ]
+}

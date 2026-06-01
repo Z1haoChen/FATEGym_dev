@@ -1,0 +1,328 @@
+{
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_native_tasks_1600_evo0.jsonl",
+  "mode": "tiny-smoke",
+  "total": 15,
+  "by_domain": {
+    "fategym-retail": 5,
+    "fategym-airline": 5,
+    "fategym-telecom": 5
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_1600_rollback_tiny_p30_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_1600_rollback_tiny_p30_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_1600_rollback_tiny_p30_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_001126_retail_retail_pending_item_and_address_update",
+      "family": "retail_pending_item_and_address_update",
+      "failure_pattern": "evo0_multi_write_pending_order",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "concise",
+        "urgency": "low"
+      },
+      "tool_budget": [
+        5,
+        12
+      ],
+      "label": "pending_item_address"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000128_retail_retail_calculate_return",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        4,
+        14
+      ],
+      "label": "return"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_000623_retail_retail_exchange_calculate_alt",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        4,
+        14
+      ],
+      "label": "exchange"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_001205_retail_retail_modify_pending_payment",
+      "family": "retail_modify_pending_payment",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        3,
+        8
+      ],
+      "label": "payment_change"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fgiso_v06_001300_retail_retail_cancel_pending_order",
+      "family": "retail_cancel_pending_order",
+      "failure_pattern": "evo0_pending_write_stop",
+      "difficulty": "Medium",
+      "eval_variant": "R1_db",
+      "reward_basis": [
+        "DB",
+        "NL_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "concise",
+        "urgency": "low"
+      },
+      "tool_budget": [
+        2,
+        7
+      ],
+      "label": "transfer_refusal"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001571_airline_airline_baggage_update",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "difficulty": "Medium",
+      "eval_variant": "A1_db_comm",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        2,
+        8
+      ],
+      "label": "booking_update"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000066_airline_airline_baggage_one_paid",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "difficulty": "Medium",
+      "eval_variant": "A1_db_comm",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "quality_inputs": {
+        "known_info_style": "detail_heavy",
+        "urgency": "high"
+      },
+      "tool_budget": [
+        2,
+        12
+      ],
+      "label": "baggage_fee"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000185_airline_airline_certificate_100",
+      "family": "airline_certificate_100",
+      "failure_pattern": "evo0_certificate_100",
+      "difficulty": "Medium",
+      "eval_variant": "A1_db_comm",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        2,
+        12
+      ],
+      "label": "certificate_compensation"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_001499_airline_airline_cancel_reservation",
+      "family": "airline_cancel_reservation",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "difficulty": "Medium",
+      "eval_variant": "A1_db_comm",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        2,
+        6
+      ],
+      "label": "cancel_refund"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fgiso_v06_000171_airline_airline_cancel_window_policy",
+      "family": "airline_cancel_window_policy",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "difficulty": "Medium",
+      "eval_variant": "A1_db_comm",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "quality_inputs": {
+        "known_info_style": "detail_heavy",
+        "urgency": "high"
+      },
+      "tool_budget": [
+        2,
+        12
+      ],
+      "label": "refusal_comm"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000257_telecom_telecom_combo_data_cap_easy",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "difficulty": "Easy",
+      "eval_variant": "T1_env",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        4,
+        12
+      ],
+      "label": "refuel"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000530_telecom_telecom_apn_vpn_network_recovery",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "difficulty": "Hard",
+      "eval_variant": "T1_env",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        7,
+        14
+      ],
+      "label": "mms_apn"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000447_telecom_telecom_combo_roaming_easy",
+      "family": "telecom_combo_roaming_easy",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "difficulty": "Easy",
+      "eval_variant": "T1_env",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "detail_heavy",
+        "urgency": "high"
+      },
+      "tool_budget": [
+        4,
+        12
+      ],
+      "label": "roaming"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000531_telecom_telecom_apn_vpn_network_recovery",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "difficulty": "Hard",
+      "eval_variant": "T1_env",
+      "reward_basis": [
+        "ENV_ASSERTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "detail_heavy",
+        "urgency": "high"
+      },
+      "tool_budget": [
+        7,
+        14
+      ],
+      "label": "vpn_data_saver"
+    },
+    {
+      "domain": "telecom",
+      "task_id": "fgiso_v06_000977_telecom_telecom_hw_t2_transfer",
+      "family": "telecom_hw_t2_transfer",
+      "failure_pattern": "evo0_hw_telecom_t2_transfer",
+      "difficulty": "Hard",
+      "eval_variant": "T2_env_action",
+      "reward_basis": [
+        "ENV_ASSERTION",
+        "ACTION"
+      ],
+      "quality_inputs": {
+        "known_info_style": "natural",
+        "urgency": "normal"
+      },
+      "tool_budget": [
+        4,
+        12
+      ],
+      "label": "t2_transfer_action"
+    }
+  ]
+}

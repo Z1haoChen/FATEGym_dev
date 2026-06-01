@@ -1,0 +1,606 @@
+{
+  "seed": 20260528,
+  "target": 100,
+  "selected": [
+    {
+      "task_id": "0",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "10",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "13",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "15",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "16",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "17",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "19",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "2",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "20",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "22",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "24",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "25",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "26",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "27",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "28",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "3",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "30",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "31",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "34",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "36",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "37",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "38",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "39",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "4",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "40",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "41",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "45",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "46",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "48",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "49",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "5",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "6",
+      "domain": "airline",
+      "run_name": "strict_airline_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_airline_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "0",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "1",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "10",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "100",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "104",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "106",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "108",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "11",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "110",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "12",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "16",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "17",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "18",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "19",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "2",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "22",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "23",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "25",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "27",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "3",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "34",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "35",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "37",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "39",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "40",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "41",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "43",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "46",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "49",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "50",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "51",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "52",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "53",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "54",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "55",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "56",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "59",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "60",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "62",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "65",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "66",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "67",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "69",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "70",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "73",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "74",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "75",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "77",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "81",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "84",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "85",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "87",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "88",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "9",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "91",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "92",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "95",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "96",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "97",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "98",
+      "domain": "retail",
+      "run_name": "strict_retail_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_retail_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]airplane_mode_on|break_apn_settings|contract_end_suspension|lock_sim_card_pin[PERSONA:None]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]airplane_mode_on|break_apn_settings|contract_end_suspension|lock_sim_card_pin|unseat_sim_card[PERSONA:Easy]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]airplane_mode_on|break_apn_settings|contract_end_suspension|unseat_sim_card[PERSONA:Easy]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]airplane_mode_on|contract_end_suspension|lock_sim_card_pin|unseat_sim_card[PERSONA:Hard]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]break_apn_settings|contract_end_suspension|lock_sim_card_pin[PERSONA:Hard]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]break_apn_settings|contract_end_suspension|lock_sim_card_pin|unseat_sim_card[PERSONA:Hard]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]contract_end_suspension|lock_sim_card_pin[PERSONA:Hard]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    },
+    {
+      "task_id": "[service_issue]contract_end_suspension|unseat_sim_card[PERSONA:Hard]",
+      "domain": "telecom",
+      "run_name": "strict_telecom_full_20260423_041039",
+      "results_json": "/root/autodl-tmp/modeleva/qwen3.5-9b-tau2-bench/tau2-bench/data/simulations/strict_telecom_full_20260423_041039/results.json"
+    }
+  ]
+}

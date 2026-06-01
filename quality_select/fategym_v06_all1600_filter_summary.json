@@ -1,0 +1,86 @@
+{
+  "decision": "ready_for_training_candidate",
+  "enhanced_business_pass_total": 1195,
+  "input_reward_sft": "/root/autodl-tmp/FATEGym_v1/data/sft/fategym_v06_all1600_reward1_sft_aggregate.jsonl",
+  "llm_judge": {
+    "blend": "max(rule, llm) for interaction_handling and outcome_closure only",
+    "cache": "/root/autodl-tmp/FATEGym_v1/quality_select/fategym_v06_all1600_llm_judge_cache.jsonl",
+    "config": null,
+    "enabled": true,
+    "min_closure": 0.75,
+    "min_interaction": 0.75,
+    "rejected_by_llm_gate": 198,
+    "scored_rows": 1169
+  },
+  "outputs": {
+    "enhanced_pass_ledger": "/root/autodl-tmp/FATEGym_v1/quality_select/fategym_v06_all1600_enhanced_pass_ledger.json",
+    "quality_ledger": "/root/autodl-tmp/FATEGym_v1/quality_select/fategym_v06_all1600_quality_ledger.json",
+    "review_pool": "/root/autodl-tmp/FATEGym_v1/quality_select/fategym_v06_all1600_train_review_pool.jsonl",
+    "train_high_quality": "/root/autodl-tmp/FATEGym_v1/quality_select/fategym_v06_all1600_train_high_quality.jsonl"
+  },
+  "quality_pass_total": 989,
+  "quality_score": {
+    "max": 1.0,
+    "mean": 0.9954,
+    "min": 0.935
+  },
+  "review_pool_total": 774,
+  "safeguards": {
+    "domain_soft_bands": {
+      "fategym-airline": [
+        120,
+        190
+      ],
+      "fategym-retail": [
+        250,
+        360
+      ],
+      "fategym-telecom": [
+        220,
+        330
+      ]
+    },
+    "llm_judge_can_change_pass": false,
+    "pass_precision_priority": true,
+    "target_size_not_hard_quota": true
+  },
+  "selected_by_difficulty": {
+    "Easy": 52,
+    "Hard": 416,
+    "Medium": 231,
+    "None": 21
+  },
+  "selected_by_domain": {
+    "fategym-airline": 141,
+    "fategym-retail": 371,
+    "fategym-telecom": 208
+  },
+  "selected_by_domain_difficulty": {
+    "fategym-airline": {
+      "Hard": 60,
+      "Medium": 81
+    },
+    "fategym-retail": {
+      "Hard": 281,
+      "Medium": 90
+    },
+    "fategym-telecom": {
+      "Easy": 52,
+      "Hard": 75,
+      "Medium": 60,
+      "None": 21
+    }
+  },
+  "selected_failure_patterns_by_domain": {
+    "fategym-airline": 28,
+    "fategym-retail": 49,
+    "fategym-telecom": 43
+  },
+  "selected_total": 720,
+  "selection": {
+    "eligible_total": 896,
+    "llm_min_for_train": 0.8,
+    "min_score": 0.93,
+    "soft_cap": 720
+  }
+}

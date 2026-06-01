@@ -1,0 +1,159 @@
+{
+  "asset_source": "tau2_same_rubric_minimal_test",
+  "by_domain": {
+    "fategym-airline": {
+      "failed": 6,
+      "passed_reward1": 4,
+      "reward1_rate": 0.4,
+      "total": 10
+    }
+  },
+  "failed": 6,
+  "failed_rows": [
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_compensation_tool_family",
+      "failure_type": "model_error",
+      "family": "airline_certificate_after_blocker",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=send_certificate"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_empty_actions_refusal",
+      "failure_type": "model_error",
+      "family": "airline_empty_actions_refusal",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A2_comm_only",
+      "failure_pattern": "evo0_hw_airline_transfer_human",
+      "failure_type": "model_error",
+      "family": "airline_hw_transfer_human",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_hw_airline_transfer_human",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=transfer_to_human_agents"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_search_onestop_then_update",
+      "failure_type": "model_error",
+      "family": "airline_onestop_change",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=update_reservation_flights"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_book_insurance_yes",
+      "failure_type": "model_error",
+      "family": "airline_book_insurance_yes",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=DB",
+        "missed_actions=book_reservation"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "domain": "fategym-airline",
+      "eval_variant": "A1_db_comm",
+      "failure_pattern": "evo0_flight_status_only",
+      "failure_type": "model_error",
+      "family": "airline_flight_status_only",
+      "reason": "reward_below_threshold",
+      "reward_basis": [
+        "DB",
+        "COMMUNICATE"
+      ],
+      "task_id": "fg_airline_evo0_flight_status_only",
+      "triage_notes": [
+        "reward=0.0",
+        "zero_components=COMMUNICATE",
+        "missed_actions=get_flight_status"
+      ]
+    }
+  ],
+  "failure_by_family": {
+    "airline_book_insurance_yes": {
+      "model_error": 1
+    },
+    "airline_certificate_after_blocker": {
+      "model_error": 1
+    },
+    "airline_empty_actions_refusal": {
+      "model_error": 1
+    },
+    "airline_flight_status_only": {
+      "model_error": 1
+    },
+    "airline_hw_transfer_human": {
+      "model_error": 1
+    },
+    "airline_onestop_change": {
+      "model_error": 1
+    }
+  },
+  "failure_reasons": {
+    "reward_below_threshold": 6
+  },
+  "failure_types": {
+    "model_error": 6
+  },
+  "manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_internal_manifest_1200_evo0.jsonl",
+  "passed_reward1": 4,
+  "predefined_manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "prefix": "fategym_airline_targeted_repair_qwen36_p1_ui_20260527_1425",
+  "reward1_rate": 0.4,
+  "total_rows": 10
+}

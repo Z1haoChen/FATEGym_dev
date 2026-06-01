@@ -1,0 +1,840 @@
+{
+  "summary": {
+    "total_failed": 26,
+    "by_category": {
+      "model_wrong_args_or_wrong_business_action": 6,
+      "model_missed_required_tool_or_component": 9,
+      "model_error": 9,
+      "provider_runtime": 1,
+      "model_comm_failure": 1
+    },
+    "shape_issues": [
+      [
+        "fgiso_v06_000564_airline_airline_hw_transfer_human",
+        "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task029/results.json",
+        8,
+        "Here are the relevant account and reservation details for your review:\n\n**Account Details:**\n- User ID: avery_chen_08576\n- Name: Avery Chen\n- Date of Birth: 1990-01-01\n- Membership Level: Regular\n- Payment Methods: \n  - ",
+        [
+          "transfer_to_human_agents"
+        ]
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "task_id": "fgiso_v06_000765_airline_airline_change_baggage_and_compensation",
+      "domain": "fategym-airline",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "update_reservation_flights"
+      ],
+      "missed_actions": [
+        "search_direct_flight",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "mismatched_tool_names": [
+        "search_direct_flight",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task002/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000755_airline_airline_complex_change_with_status_and_certificate",
+      "domain": "fategym-airline",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "update_reservation_flights"
+      ],
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "assistant_tool_names": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "send_certificate"
+      ],
+      "mismatched_tool_names": [
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task003/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000530_airline_airline_hw_cancel_then_cert",
+      "domain": "fategym-airline",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task005/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000546_airline_airline_hw_false_claim",
+      "domain": "fategym-airline",
+      "family": "airline_hw_false_claim",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "missed_actions": [
+        "list_all_airports"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task006/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000550_airline_airline_hw_refusal_accept",
+      "domain": "fategym-airline",
+      "family": "airline_hw_refusal_accept",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task007/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000775_airline_airline_member_compensation_check",
+      "domain": "fategym-airline",
+      "family": "airline_member_compensation_check",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task009/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000834_airline_airline_multi_search_update",
+      "domain": "fategym-airline",
+      "family": "airline_multi_search_update",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "assistant_tool_names": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task010/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_001008_airline_airline_refusal_basic_economy",
+      "domain": "fategym-airline",
+      "family": "airline_refusal_basic_economy",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "get_flight_status",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task011/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_001023_airline_airline_refusal_variant_03",
+      "domain": "fategym-airline",
+      "family": "airline_refusal_variant_03",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task014/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000745_airline_airline_round_trip_multi_passenger_booking",
+      "domain": "fategym-airline",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "failure_type": "provider_runtime",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [],
+      "mismatched_tool_names": [],
+      "termination": null,
+      "verdict": "benchmark_signal",
+      "category": "provider_runtime",
+      "rationale": "External 360s timeout; no evidence of task/verifier defect.",
+      "raw_path": null
+    },
+    {
+      "task_id": "fgiso_v06_001181_airline_airline_baggage_update",
+      "domain": "fategym-airline",
+      "family": "airline_baggage_update",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "missed_actions": [
+        "update_reservation_baggages"
+      ],
+      "assistant_tool_names": [
+        "get_user_details",
+        "get_reservation_details",
+        "update_reservation_baggages"
+      ],
+      "mismatched_tool_names": [
+        "update_reservation_baggages"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task016/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000110_airline_airline_calculate_roundtrip",
+      "domain": "fategym-airline",
+      "family": "airline_calculate_roundtrip",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "search_direct_flight"
+      ],
+      "missed_actions": [
+        "calculate",
+        "book_reservation"
+      ],
+      "assistant_tool_names": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task018/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000133_airline_airline_cancel_window_policy",
+      "domain": "fategym-airline",
+      "family": "airline_cancel_window_policy",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_comm_failure",
+      "rationale": "DB/action may be acceptable but required tau2 communication substring/assertion was not met.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task019/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000143_airline_airline_certificate_100",
+      "domain": "fategym-airline",
+      "family": "airline_certificate_100",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "send_certificate"
+      ],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "get_flight_status",
+        "send_certificate",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "update_reservation_flights",
+        "get_reservation_details"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task020/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000554_airline_airline_hw_search_no_write",
+      "domain": "fategym-airline",
+      "family": "airline_hw_search_no_write",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task021/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000465_airline_airline_empty_actions_refusal",
+      "domain": "fategym-airline",
+      "family": "airline_empty_actions_refusal",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "missed_actions": [
+        "search_direct_flight"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task025/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000540_airline_airline_hw_cert_split",
+      "domain": "fategym-airline",
+      "family": "airline_hw_cert_split",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task026/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000552_airline_airline_hw_refusal_pressure",
+      "domain": "fategym-airline",
+      "family": "airline_hw_refusal_pressure",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "missed_actions": [
+        "get_flight_status"
+      ],
+      "assistant_tool_names": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task028/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+      "domain": "fategym-retail",
+      "family": "retail_exchange_calculate_alt",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "matched_actions": [
+        "find_user_id_by_email",
+        "get_order_details"
+      ],
+      "missed_actions": [
+        "get_product_details",
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "assistant_tool_names": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_item_details",
+        "get_item_details",
+        "get_item_details",
+        "get_item_details",
+        "exchange_delivered_order_items"
+      ],
+      "mismatched_tool_names": [
+        "exchange_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-retail_task003/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000229_telecom_telecom_combo_data_saver_easy",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "enable_roaming"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task002/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000724_telecom_telecom_hw_t2_transfer",
+      "domain": "fategym-telecom",
+      "family": "telecom_hw_t2_transfer",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "transfer_to_human_agents"
+      ],
+      "mismatched_tool_names": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task003/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_001139_telecom_telecom_transfer_billing",
+      "domain": "fategym-telecom",
+      "family": "telecom_transfer_billing",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_customer_by_id",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "get_data_usage",
+        "transfer_to_human_agents"
+      ],
+      "mismatched_tool_names": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_wrong_args_or_wrong_business_action",
+      "rationale": "Required tool name appeared, but action check failed because arguments/order/business target did not match golden.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task004/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000209_telecom_telecom_combo_data_cap_hard",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_data_cap_hard",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_data_usage",
+        "get_bills_for_customer",
+        "get_customer_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "too_many_errors",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task005/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000033_telecom_telecom_refuel_data_usage_exceeded",
+      "domain": "fategym-telecom",
+      "family": "telecom_refuel_data_usage_exceeded",
+      "failure_type": "model_error",
+      "reward_breakdown": null,
+      "matched_actions": [],
+      "missed_actions": [],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_data_usage",
+        "get_customer_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "send_payment_request"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "timeout",
+      "verdict": "benchmark_signal",
+      "category": "model_error",
+      "rationale": "Agent did not satisfy tau2 reward component under current fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task006/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000403_telecom_telecom_apn_vpn_network_recovery",
+      "domain": "fategym-telecom",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "matched_actions": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "check_status_bar",
+        "check_vpn_status",
+        "disconnect_vpn",
+        "reset_apn_settings"
+      ],
+      "missed_actions": [
+        "get_data_usage",
+        "toggle_data",
+        "run_speed_test"
+      ],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "transfer_to_human_agents"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task013/results.json"
+    },
+    {
+      "task_id": "fgiso_v06_000255_telecom_telecom_combo_data_toggle_hard",
+      "domain": "fategym-telecom",
+      "family": "telecom_combo_data_toggle_hard",
+      "failure_type": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "missed_actions": [
+        "get_data_usage",
+        "toggle_data",
+        "run_speed_test"
+      ],
+      "assistant_tool_names": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "enable_roaming",
+        "transfer_to_human_agents"
+      ],
+      "mismatched_tool_names": [],
+      "termination": "user_stop",
+      "verdict": "benchmark_signal",
+      "category": "model_missed_required_tool_or_component",
+      "rationale": "Required tool/action/component was not completed before stop.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task017/results.json"
+    }
+  ]
+}

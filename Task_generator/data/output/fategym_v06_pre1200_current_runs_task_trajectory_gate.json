@@ -1,0 +1,5453 @@
+{
+  "rows": [
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000054_airline_airline_baggage_one_paid",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1003,
+        "visible_length_ratio": 1.082
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000082_airline_airline_cabin_upgrade_with_fee",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 167,
+        "nearest_official_id": "44",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1117,
+        "visible_length_ratio": 1.148
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000123_airline_airline_cancel_terminal",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "42",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 983,
+        "visible_length_ratio": 0.765
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 15,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task004/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000133_airline_airline_cancel_window_policy",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 2,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "2",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 817,
+        "visible_length_ratio": 0.618
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 3,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 12,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "zero reward component without false-fail evidence",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task005/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000143_airline_airline_certificate_100",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1119,
+        "visible_length_ratio": 1.201
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task006/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000153_airline_airline_certificate_50",
+      "task_index": 6,
+      "task_similarity": {
+        "action_len": 2,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "27",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1104,
+        "visible_length_ratio": 1.923
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task007/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000510_airline_airline_hw_baggage_fee",
+      "task_index": 7,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 82,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1028,
+        "visible_length_ratio": 1.113
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task008/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000520_airline_airline_hw_book_insurance",
+      "task_index": 8,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1513,
+        "visible_length_ratio": 1.115
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 20,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task009/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000530_airline_airline_hw_cancel_then_cert",
+      "task_index": 9,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 87,
+        "nearest_official_id": "42",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1131,
+        "visible_length_ratio": 0.791
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 3,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 14,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "send_certificate"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task010/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000566_airline_airline_hw_update_flights",
+      "task_index": 10,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 104,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1097,
+        "visible_length_ratio": 1.195
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task011/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000745_airline_airline_round_trip_multi_passenger_booking",
+      "task_index": 11,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 84,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1550,
+        "visible_length_ratio": 1.079
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 20,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "list_all_airports",
+          "calculate",
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task012/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000755_airline_airline_complex_change_with_status_and_certificate",
+      "task_index": 12,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 69,
+        "nearest_official_id": "44",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1225,
+        "visible_length_ratio": 1.04
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 5,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 22,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task013/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000765_airline_airline_change_baggage_and_compensation",
+      "task_index": 13,
+      "task_similarity": {
+        "action_len": 7,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 69,
+        "nearest_official_id": "33",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1332,
+        "visible_length_ratio": 0.727
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 20,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "search_direct_flight",
+          "update_reservation_flights",
+          "update_reservation_baggages",
+          "send_certificate"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task014/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000775_airline_airline_member_compensation_check",
+      "task_index": 14,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1189,
+        "visible_length_ratio": 1.179
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 9,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 26,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task015/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000879_airline_airline_origin_destination_policy_stop",
+      "task_index": 15,
+      "task_similarity": {
+        "action_len": 2,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "37",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 748,
+        "visible_length_ratio": 2.069
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 20,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 44,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task016/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000889_airline_airline_passenger_name_fix",
+      "task_index": 16,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 112,
+        "nearest_official_id": "40",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1056,
+        "visible_length_ratio": 2.743
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 2,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 16,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "get_user_details"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 1.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task017/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000899_airline_airline_passenger_update",
+      "task_index": 17,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 22,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1053,
+        "visible_length_ratio": 1.145
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task018/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000998_airline_airline_book_reservation",
+      "task_index": 18,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 64,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1407,
+        "visible_length_ratio": 0.993
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task019/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001058_airline_airline_search_onestop_book",
+      "task_index": 19,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 153,
+        "nearest_official_id": "25",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1474,
+        "visible_length_ratio": 1.404
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 22,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task020/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001068_airline_airline_onestop_change",
+      "task_index": 20,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 69,
+        "nearest_official_id": "32",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1038,
+        "visible_length_ratio": 1.332
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task021/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001078_airline_airline_short_change",
+      "task_index": 21,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 45,
+        "nearest_official_id": "44",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 938,
+        "visible_length_ratio": 0.945
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task022/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001100_airline_airline_split_payment_booking",
+      "task_index": 22,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 153,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1605,
+        "visible_length_ratio": 1.171
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task023/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001110_airline_airline_status_then_update",
+      "task_index": 23,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "32",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1106,
+        "visible_length_ratio": 1.341
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task024/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000041_airline_airline_airports_search_book",
+      "task_index": 24,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 153,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1543,
+        "visible_length_ratio": 1.151
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 5,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 22,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task025/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000073_airline_airline_book_insurance_yes",
+      "task_index": 25,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 153,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1550,
+        "visible_length_ratio": 1.158
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 5,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 22,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 1.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task026/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000834_airline_airline_multi_search_update",
+      "task_index": 26,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 153,
+        "nearest_official_id": "44",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1081,
+        "visible_length_ratio": 1.108
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task027/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001049_airline_airline_search_direct_update",
+      "task_index": 27,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 153,
+        "nearest_official_id": "44",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1132,
+        "visible_length_ratio": 1.167
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task028/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001163_airline_airline_update_then_certificate",
+      "task_index": 28,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "32",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1166,
+        "visible_length_ratio": 1.387
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 28,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task029/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001172_airline_airline_user_res_baggage",
+      "task_index": 29,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "2",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1071,
+        "visible_length_ratio": 0.737
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-airline_task030/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000110_airline_airline_calculate_roundtrip",
+      "task_index": 30,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "8",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1414,
+        "visible_length_ratio": 1.001
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 18,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "calculate",
+          "book_reservation"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000498_retail_retail_full_pending_write",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1346,
+        "visible_length_ratio": 2.411
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 9,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 31,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000611_retail_retail_hw_multi_pending",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 153,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1120,
+        "visible_length_ratio": 2.253
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 7,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000810_retail_retail_multi_item_exchange_same_product",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 150,
+        "nearest_official_id": "58",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1399,
+        "visible_length_ratio": 1.7
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 6,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 23,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task004/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000822_retail_retail_multi_read_cancel",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 147,
+        "nearest_official_id": "54",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1026,
+        "visible_length_ratio": 1.451
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task005/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000843_retail_retail_pending_item_and_address_update",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 157,
+        "nearest_official_id": "42",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1463,
+        "visible_length_ratio": 1.841
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task006/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000934_retail_retail_modify_pending_items",
+      "task_index": 6,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1106,
+        "visible_length_ratio": 2.137
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 9,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task007/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000946_retail_retail_pending_items_no_product",
+      "task_index": 7,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1156,
+        "visible_length_ratio": 2.235
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 7,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task008/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000958_retail_retail_pending_items_single",
+      "task_index": 8,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1189,
+        "visible_length_ratio": 2.311
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task009/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000986_retail_retail_product_modify_items",
+      "task_index": 9,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1180,
+        "visible_length_ratio": 2.304
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 7,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task010/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001088_retail_retail_partial_return_and_exchange",
+      "task_index": 10,
+      "task_similarity": {
+        "action_len": 8,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 257,
+        "nearest_official_id": "11",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1719,
+        "visible_length_ratio": 2.966
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 9,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 29,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task011/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000064_retail_retail_blocker_gift_limit",
+      "task_index": 11,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 188,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1039,
+        "visible_length_ratio": 2.334
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task012/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000092_retail_retail_exchange_with_price_difference",
+      "task_index": 12,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 171,
+        "nearest_official_id": "45",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1299,
+        "visible_length_ratio": 1.798
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task013/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000101_retail_retail_calculate_return",
+      "task_index": 13,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 89,
+        "nearest_official_id": "13",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1085,
+        "visible_length_ratio": 2.653
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 6,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 23,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task014/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+      "task_index": 14,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "45",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1271,
+        "visible_length_ratio": 1.765
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 29,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task015/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000476_retail_retail_exchange_no_calculate",
+      "task_index": 15,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "58",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1252,
+        "visible_length_ratio": 1.58
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task016/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000657_retail_retail_hw_transfer_policy",
+      "task_index": 16,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 937,
+        "visible_length_ratio": 2.117
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task017/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000909_retail_retail_modify_pending_payment",
+      "task_index": 17,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 58,
+        "nearest_official_id": "40",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 983,
+        "visible_length_ratio": 1.736
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task018/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000918_retail_retail_payment_then_cancel",
+      "task_index": 18,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 163,
+        "nearest_official_id": "40",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1279,
+        "visible_length_ratio": 2.169
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 6,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 29,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task019/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000970_retail_retail_pending_payment_alt",
+      "task_index": 19,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 163,
+        "nearest_official_id": "40",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1188,
+        "visible_length_ratio": 2.104
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task020/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001010_retail_retail_transfer_policy_blocker",
+      "task_index": 20,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 60,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 925,
+        "visible_length_ratio": 2.091
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 15,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task021/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001031_retail_retail_return_after_calculate",
+      "task_index": 21,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "11",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1113,
+        "visible_length_ratio": 2.156
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 7,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task022/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001040_retail_retail_return_gift_card",
+      "task_index": 22,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 163,
+        "nearest_official_id": "13",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1130,
+        "visible_length_ratio": 2.772
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task023/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001145_retail_retail_transfer_delivered_exception",
+      "task_index": 23,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 102,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 901,
+        "visible_length_ratio": 2.04
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 15,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task024/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_001154_retail_retail_transfer_pending_exception",
+      "task_index": 24,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 102,
+        "nearest_official_id": "10",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 949,
+        "visible_length_ratio": 2.143
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 23,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task025/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000116_retail_retail_cancel_after_product",
+      "task_index": 25,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 89,
+        "nearest_official_id": "54",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1012,
+        "visible_length_ratio": 1.431
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task026/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000458_retail_retail_email_product_return",
+      "task_index": 26,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "35",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1085,
+        "visible_length_ratio": 2.251
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task027/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000487_retail_retail_find_name_zip_cancel",
+      "task_index": 27,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 68,
+        "nearest_official_id": "66",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 978,
+        "visible_length_ratio": 3.762
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task028/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000576_retail_retail_hw_cancel_reason",
+      "task_index": 28,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 101,
+        "nearest_official_id": "55",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 990,
+        "visible_length_ratio": 1.729
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task029/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000583_retail_retail_hw_communicate_facts",
+      "task_index": 29,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 101,
+        "nearest_official_id": "40",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 715,
+        "visible_length_ratio": 1.388
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-retail_task030/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000590_retail_retail_hw_exchange_reason_v1",
+      "task_index": 30,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 167,
+        "nearest_official_id": "1",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1351,
+        "visible_length_ratio": 2.711
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 29,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000011_telecom_telecom_airplane_mode_recovery",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 61,
+        "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1800,
+        "visible_length_ratio": 1.425
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000022_telecom_telecom_roaming_abroad_enable",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 61,
+        "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1886,
+        "visible_length_ratio": 1.458
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 31,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000275_telecom_telecom_combo_mms_apn_easy",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1972,
+        "visible_length_ratio": 1.479
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 41,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task004/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000286_telecom_telecom_combo_mms_apn_hard",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1917,
+        "visible_length_ratio": 1.445
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 45,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task005/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000297_telecom_telecom_combo_mms_apn_none",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1941,
+        "visible_length_ratio": 1.4
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 43,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task006/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000308_telecom_telecom_combo_mms_permission_easy",
+      "task_index": 6,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1981,
+        "visible_length_ratio": 1.485
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 39,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task007/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000319_telecom_telecom_combo_mms_permission_hard",
+      "task_index": 7,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1955,
+        "visible_length_ratio": 1.47
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 1,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 39,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task008/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000330_telecom_telecom_combo_mms_permission_none",
+      "task_index": 8,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1946,
+        "visible_length_ratio": 1.403
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 47,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task009/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000341_telecom_telecom_combo_roaming_easy",
+      "task_index": 9,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2213,
+        "visible_length_ratio": 0.956
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 23,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task010/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000352_telecom_telecom_combo_roaming_hard",
+      "task_index": 10,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2128,
+        "visible_length_ratio": 0.925
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task011/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000423_telecom_telecom_device_data_toggle",
+      "task_index": 11,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 92,
+        "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1840,
+        "visible_length_ratio": 1.066
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task012/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000682_telecom_telecom_hw_mms_apn",
+      "task_index": 12,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 76,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1862,
+        "visible_length_ratio": 0.96
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 49,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task013/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000705_telecom_telecom_hw_roaming_combo",
+      "task_index": 13,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 76,
+        "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2083,
+        "visible_length_ratio": 0.882
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 4,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 54,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task014/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000792_telecom_telecom_device_mms_apn",
+      "task_index": 14,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 71,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1797,
+        "visible_length_ratio": 0.965
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 29,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task015/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000163_telecom_telecom_combo_airplane_easy",
+      "task_index": 15,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1919,
+        "visible_length_ratio": 1.413
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 33,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task016/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000173_telecom_telecom_combo_airplane_hard",
+      "task_index": 16,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2058,
+        "visible_length_ratio": 1.503
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task017/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000199_telecom_telecom_combo_data_cap_easy",
+      "task_index": 17,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2257,
+        "visible_length_ratio": 0.925
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 6,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 33,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task018/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000209_telecom_telecom_combo_data_cap_hard",
+      "task_index": 18,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2328,
+        "visible_length_ratio": 0.952
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 8,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 49,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task019/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000219_telecom_telecom_combo_data_cap_none",
+      "task_index": 19,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2250,
+        "visible_length_ratio": 0.889
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 33,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task020/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000245_telecom_telecom_combo_data_toggle_easy",
+      "task_index": 20,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2015,
+        "visible_length_ratio": 1.144
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 3,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 54,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task021/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000255_telecom_telecom_combo_data_toggle_hard",
+      "task_index": 21,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2001,
+        "visible_length_ratio": 1.139
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 3,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 61,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task022/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000265_telecom_telecom_combo_data_toggle_none",
+      "task_index": 22,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1906,
+        "visible_length_ratio": 1.045
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 5,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 61,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task023/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000363_telecom_telecom_combo_roaming_none",
+      "task_index": 23,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2128,
+        "visible_length_ratio": 0.889
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 19,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task024/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000183_telecom_telecom_combo_apn_easy",
+      "task_index": 24,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2009,
+        "visible_length_ratio": 1.495
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 65,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task025/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000191_telecom_telecom_combo_apn_hard",
+      "task_index": 25,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2049,
+        "visible_length_ratio": 1.522
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 35,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task026/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000229_telecom_telecom_combo_data_saver_easy",
+      "task_index": 26,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_saver_mode_on[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1950,
+        "visible_length_ratio": 0.833
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 51,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task027/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000237_telecom_telecom_combo_data_saver_hard",
+      "task_index": 27,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_saver_mode_on[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1964,
+        "visible_length_ratio": 0.839
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 61,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task028/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000373_telecom_telecom_combo_sim_easy",
+      "task_index": 28,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mms_issue]bad_network_preference|unseat_sim_card[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1910,
+        "visible_length_ratio": 1.454
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 33,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task029/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000381_telecom_telecom_combo_vpn_easy",
+      "task_index": 29,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1965,
+        "visible_length_ratio": 1.122
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 21,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_weighted_localqwen35_agent_qwen36_userjudge_p12_20260527_2350_fategym-telecom_task030/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "coverage90_weighted",
+      "status": "ok",
+      "task_id": "fgiso_v06_000389_telecom_telecom_combo_vpn_hard",
+      "task_index": 30,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1994,
+        "visible_length_ratio": 1.138
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 33,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-airline_task001/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_001181_airline_airline_baggage_update",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 46,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1023,
+        "visible_length_ratio": 1.107
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 3,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 14,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "update_reservation_baggages"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 0.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-airline_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000054_airline_airline_baggage_one_paid",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1003,
+        "visible_length_ratio": 1.082
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 17,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-airline_task003/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000143_airline_airline_certificate_100",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 127,
+        "nearest_official_id": "38",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1119,
+        "visible_length_ratio": 1.201
+      },
+      "termination_reason": "timeout",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 2,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 24,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "runtime_timeout_review",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "timeout/runtime under p12; lower concurrency before task patch",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-airline_task004/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_001127_airline_airline_cancel_reservation",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 22,
+        "nearest_official_id": "39",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 939,
+        "visible_length_ratio": 1.258
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 3,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 15,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-airline",
+      "failure_type": "model_error",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-airline_task005/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000133_airline_airline_cancel_window_policy",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 2,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 112,
+        "nearest_official_id": "2",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 817,
+        "visible_length_ratio": 0.618
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 2,
+        "half_duplex_ok": false,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 12,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "zero reward component without false-fail evidence",
+        "reward_basis": [
+          "DB",
+          "COMMUNICATE"
+        ],
+        "reward_breakdown": {
+          "COMMUNICATE": 0.0,
+          "DB": 1.0
+        },
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-retail_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000843_retail_retail_pending_item_and_address_update",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 6,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 157,
+        "nearest_official_id": "42",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1463,
+        "visible_length_ratio": 1.841
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 8,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 27,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-retail_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000101_retail_retail_calculate_return",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 89,
+        "nearest_official_id": "13",
+        "reasons": [
+          "visible_text_much_longer"
+        ],
+        "task_patch_required": false,
+        "visible_len": 1085,
+        "visible_length_ratio": 2.653
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 7,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-retail_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 5,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 89,
+        "nearest_official_id": "45",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1271,
+        "visible_length_ratio": 1.765
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 10,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 31,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-retail_task004/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000909_retail_retail_modify_pending_payment",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 58,
+        "nearest_official_id": "40",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 983,
+        "visible_length_ratio": 1.736
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 15,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-retail",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-retail_task005/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000979_retail_retail_cancel_pending_order",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "review_or_patch_before_rollout",
+        "known_info_len": 87,
+        "nearest_official_id": "54",
+        "reasons": [
+          "action_length_far_from_nearest"
+        ],
+        "task_patch_required": false,
+        "visible_len": 864,
+        "visible_length_ratio": 1.22
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 6,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "DB",
+          "NL_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-telecom_task001/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000199_telecom_telecom_combo_data_cap_easy",
+      "task_index": 1,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2257,
+        "visible_length_ratio": 0.925
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 25,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-telecom_task002/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000403_telecom_telecom_apn_vpn_network_recovery",
+      "task_index": 2,
+      "task_similarity": {
+        "action_len": 9,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 39,
+        "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission|data_mode_off[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1779,
+        "visible_length_ratio": 1.418
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 5,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 47,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-telecom_task003/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000341_telecom_telecom_combo_roaming_easy",
+      "task_index": 3,
+      "task_similarity": {
+        "action_len": 4,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 100,
+        "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2213,
+        "visible_length_ratio": 0.956
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 4,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 41,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": null,
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-telecom_task004/results.json",
+      "reason": null,
+      "reward": 1.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000404_telecom_telecom_apn_vpn_network_recovery",
+      "task_index": 4,
+      "task_similarity": {
+        "action_len": 9,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 39,
+        "nearest_official_id": "[mobile_data_issue]airplane_mode_on|bad_vpn|data_mode_off[PERSONA:Easy]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 1926,
+        "visible_length_ratio": 0.869
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 2,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 0,
+        "half_duplex_ok": true,
+        "has_stop": true,
+        "hidden_marker_rows": 0,
+        "message_count": 55,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "aligned_pass",
+        "missed_actions": [],
+        "patch_required": false,
+        "rationale": "reward=1 with clean tau2 trajectory/export protocol",
+        "reward_basis": [
+          "ENV_ASSERTION"
+        ],
+        "reward_breakdown": {},
+        "verify_basis_ok": true
+      }
+    },
+    {
+      "domain": "fategym-telecom",
+      "failure_type": "user_sim_prompt_issue",
+      "raw_results_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_tiny_localqwen35_agent_qwen36_userjudge_p6_20260527_2341_fategym-telecom_task005/results.json",
+      "reason": "reward_below_threshold",
+      "reward": 0.0,
+      "run": "tiny_smoke",
+      "status": "ok",
+      "task_id": "fgiso_v06_000724_telecom_telecom_hw_t2_transfer",
+      "task_index": 5,
+      "task_similarity": {
+        "action_len": 3,
+        "anti_leakage_ok": true,
+        "decision": "pass",
+        "known_info_len": 76,
+        "nearest_official_id": "[service_issue]break_apn_settings|lock_sim_card_pin[PERSONA:None]",
+        "reasons": [],
+        "task_patch_required": false,
+        "visible_len": 2143,
+        "visible_length_ratio": 1.498
+      },
+      "termination_reason": "user_stop",
+      "tool_similarity": {
+        "assistant_tool_count": 0,
+        "tool_schema_ok": true,
+        "user_tool_count": 0
+      },
+      "trajectory_similarity": {
+        "agent_llm": "openai/qwen3_5_9b_agent",
+        "assistant_tool_content_rows": 11,
+        "half_duplex_ok": false,
+        "has_stop": false,
+        "hidden_marker_rows": 0,
+        "message_count": 36,
+        "multi_tool_rows": 0,
+        "route_ok": true,
+        "user_llm": "dashscope/qwen3.6-plus"
+      },
+      "verify_reward_boundary": {
+        "decision": "benchmark_signal",
+        "missed_actions": [
+          "get_bills_for_customer",
+          "transfer_to_human_agents"
+        ],
+        "patch_required": false,
+        "rationale": "required action missing; competent tau2 agent would fail",
+        "reward_basis": [
+          "ENV_ASSERTION",
+          "ACTION"
+        ],
+        "reward_breakdown": {
+          "ACTION": 0.0,
+          "ENV_ASSERTION": 1.0
+        },
+        "verify_basis_ok": true
+      }
+    }
+  ],
+  "summary": {
+    "by_domain": {
+      "fategym-airline": 35,
+      "fategym-retail": 35,
+      "fategym-telecom": 35
+    },
+    "by_run": {
+      "coverage90_weighted": 90,
+      "tiny_smoke": 15
+    },
+    "patch_required_count": 0,
+    "protocol_violations": 25,
+    "reward_decisions": {
+      "aligned_pass": 80,
+      "benchmark_signal": 13,
+      "runtime_timeout_review": 12
+    },
+    "route_violations": 0,
+    "task_similarity_decisions": {
+      "pass": 88,
+      "review_or_patch_before_rollout": 17
+    },
+    "tool_schema_violations": 0,
+    "total": 105,
+    "verify_basis_violations": 0
+  }
+}

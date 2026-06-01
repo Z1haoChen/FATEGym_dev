@@ -1,0 +1,4181 @@
+{
+  "rows": [
+    {
+      "action_delta": 2,
+      "action_len": 8,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.216,
+      "task_id": "fg_retail_evo0_split_delivered_order_writes",
+      "visible_len": 1466,
+      "visible_length_ratio": 3.132
+    },
+    {
+      "action_delta": 0,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "58",
+      "nearest_visible_len": 686,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.226,
+      "task_id": "fg_retail_evo0_multi_item_binding_before_write",
+      "visible_len": 1176,
+      "visible_length_ratio": 1.714
+    },
+    {
+      "action_delta": -4,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "41",
+      "nearest_visible_len": 637,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.223,
+      "task_id": "fg_retail_evo0_multi_write_pending_order",
+      "visible_len": 1082,
+      "visible_length_ratio": 1.699
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.247,
+      "task_id": "fg_retail_evo0_target_binding_then_write",
+      "visible_len": 980,
+      "visible_length_ratio": 2.634
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "1",
+      "nearest_visible_len": 439,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.209,
+      "task_id": "fg_retail_evo0_option_filtering_no_loop",
+      "visible_len": 1116,
+      "visible_length_ratio": 2.542
+    },
+    {
+      "action_delta": -9,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.218,
+      "task_id": "fg_retail_evo0_pending_write_stop",
+      "visible_len": 922,
+      "visible_length_ratio": 1.299
+    },
+    {
+      "action_delta": -3,
+      "action_len": 2,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "39",
+      "nearest_visible_len": 539,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.21,
+      "task_id": "fg_retail_evo0_missing_tool_family",
+      "visible_len": 855,
+      "visible_length_ratio": 1.586
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.279,
+      "task_id": "fg_retail_evo0_payment_binding_before_write",
+      "visible_len": 1012,
+      "visible_length_ratio": 1.817
+    },
+    {
+      "action_delta": -3,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.243,
+      "task_id": "fg_retail_evo0_pending_item_binding",
+      "visible_len": 967,
+      "visible_length_ratio": 2.208
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "59",
+      "nearest_visible_len": 1164,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.166,
+      "task_id": "fg_retail_evo0_order_vs_profile_address",
+      "visible_len": 821,
+      "visible_length_ratio": 0.705
+    },
+    {
+      "action_delta": 0,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "45",
+      "nearest_visible_len": 629,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.231,
+      "task_id": "fg_retail_evo0_calculate_before_write",
+      "visible_len": 1091,
+      "visible_length_ratio": 1.734
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.23,
+      "task_id": "fg_retail_evo0_refusal_transfer_boundary",
+      "visible_len": 896,
+      "visible_length_ratio": 1.906
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "48",
+      "nearest_visible_len": 368,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.282,
+      "task_id": "fg_retail_evo0_hw_retail_reason_branch_a",
+      "visible_len": 959,
+      "visible_length_ratio": 2.606
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "66",
+      "nearest_visible_len": 261,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.293,
+      "task_id": "fg_retail_evo0_hw_retail_reason_branch_b",
+      "visible_len": 960,
+      "visible_length_ratio": 3.678
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.27,
+      "task_id": "fg_retail_evo0_hw_retail_communicate_facts",
+      "visible_len": 758,
+      "visible_length_ratio": 1.361
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.211,
+      "task_id": "fg_retail_evo0_hw_retail_multi_pending",
+      "visible_len": 1056,
+      "visible_length_ratio": 1.896
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "1",
+      "nearest_visible_len": 439,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.226,
+      "task_id": "fg_retail_evo0_hw_retail_exchange_reason_v1",
+      "visible_len": 1236,
+      "visible_length_ratio": 2.815
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "45",
+      "nearest_visible_len": 629,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.29,
+      "task_id": "fg_retail_evo0_hw_retail_exchange_reason_v2",
+      "visible_len": 1195,
+      "visible_length_ratio": 1.9
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.315,
+      "task_id": "fg_retail_evo0_hw_retail_return_reason_v1",
+      "visible_len": 1057,
+      "visible_length_ratio": 2.259
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "67",
+      "nearest_visible_len": 390,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.179,
+      "task_id": "fg_retail_evo0_hw_retail_pending_pay_reason",
+      "visible_len": 1187,
+      "visible_length_ratio": 3.044
+    },
+    {
+      "action_delta": -8,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.254,
+      "task_id": "fg_retail_evo0_hw_retail_cancel_reason",
+      "visible_len": 1023,
+      "visible_length_ratio": 1.441
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.31,
+      "task_id": "fg_retail_evo0_hw_retail_transfer_policy",
+      "visible_len": 1001,
+      "visible_length_ratio": 2.13
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "60",
+      "nearest_visible_len": 424,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.227,
+      "task_id": "fg_retail_evo0_hw_retail_profile_then_items",
+      "visible_len": 981,
+      "visible_length_ratio": 2.314
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.207,
+      "task_id": "fg_retail_evo0_hw_retail_list_then_return",
+      "visible_len": 1069,
+      "visible_length_ratio": 2.874
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "65",
+      "nearest_visible_len": 198,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.259,
+      "task_id": "fg_retail_evo0_find_name_zip_auth",
+      "visible_len": 822,
+      "visible_length_ratio": 4.152
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "69",
+      "nearest_visible_len": 373,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.3,
+      "task_id": "fg_retail_evo0_find_name_zip_cancel",
+      "visible_len": 929,
+      "visible_length_ratio": 2.491
+    },
+    {
+      "action_delta": 0,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "58",
+      "nearest_visible_len": 686,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.228,
+      "task_id": "fg_retail_evo0_list_products_exchange",
+      "visible_len": 1073,
+      "visible_length_ratio": 1.564
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.326,
+      "task_id": "fg_retail_evo0_return_gift_card",
+      "visible_len": 1085,
+      "visible_length_ratio": 2.318
+    },
+    {
+      "action_delta": -4,
+      "action_len": 2,
+      "capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "33",
+      "nearest_visible_len": 918,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.197,
+      "task_id": "fg_retail_evo0_modify_profile_address",
+      "visible_len": 983,
+      "visible_length_ratio": 1.071
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.257,
+      "task_id": "fg_retail_evo0_pending_payment_alt",
+      "visible_len": 1153,
+      "visible_length_ratio": 2.07
+    },
+    {
+      "action_delta": -2,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.268,
+      "task_id": "fg_retail_evo0_pending_items_single",
+      "visible_len": 977,
+      "visible_length_ratio": 2.231
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.211,
+      "task_id": "fg_retail_evo0_pending_address_auth",
+      "visible_len": 960,
+      "visible_length_ratio": 1.724
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.251,
+      "task_id": "fg_retail_evo0_calculate_return",
+      "visible_len": 1002,
+      "visible_length_ratio": 2.694
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.244,
+      "task_id": "fg_retail_evo0_transfer_delivered_exception",
+      "visible_len": 961,
+      "visible_length_ratio": 2.045
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.249,
+      "task_id": "fg_retail_evo0_transfer_pending_exception",
+      "visible_len": 966,
+      "visible_length_ratio": 2.055
+    },
+    {
+      "action_delta": 0,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "45",
+      "nearest_visible_len": 629,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.238,
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "visible_len": 1097,
+      "visible_length_ratio": 1.744
+    },
+    {
+      "action_delta": -8,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.269,
+      "task_id": "fg_retail_evo0_multi_read_cancel",
+      "visible_len": 1047,
+      "visible_length_ratio": 1.475
+    },
+    {
+      "action_delta": -2,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.267,
+      "task_id": "fg_retail_evo0_email_product_return",
+      "visible_len": 1006,
+      "visible_length_ratio": 2.297
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "67",
+      "nearest_visible_len": 390,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.239,
+      "task_id": "fg_retail_evo0_name_zip_pending_pay",
+      "visible_len": 1073,
+      "visible_length_ratio": 2.751
+    },
+    {
+      "action_delta": -8,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.175,
+      "task_id": "fg_retail_evo0_cancel_after_product",
+      "visible_len": 981,
+      "visible_length_ratio": 1.382
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.171,
+      "task_id": "fg_retail_evo0_exchange_no_calculate",
+      "visible_len": 1096,
+      "visible_length_ratio": 1.968
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.248,
+      "task_id": "fg_retail_evo0_return_after_calculate",
+      "visible_len": 968,
+      "visible_length_ratio": 2.602
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.184,
+      "task_id": "fg_retail_evo0_pending_items_no_product",
+      "visible_len": 962,
+      "visible_length_ratio": 2.196
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "1",
+      "nearest_visible_len": 439,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.31,
+      "task_id": "fg_retail_evo0_zip_exchange",
+      "visible_len": 1088,
+      "visible_length_ratio": 2.478
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "46",
+      "nearest_visible_len": 713,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.257,
+      "task_id": "fg_retail_evo0_zip_return",
+      "visible_len": 970,
+      "visible_length_ratio": 1.36
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.222,
+      "task_id": "fg_retail_evo0_payment_then_cancel",
+      "visible_len": 1206,
+      "visible_length_ratio": 2.165
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "96",
+      "nearest_visible_len": 279,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.194,
+      "task_id": "fg_retail_evo0_addr_then_items",
+      "visible_len": 1044,
+      "visible_length_ratio": 3.742
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "60",
+      "nearest_visible_len": 424,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.228,
+      "task_id": "fg_retail_evo0_product_modify_items",
+      "visible_len": 997,
+      "visible_length_ratio": 2.351
+    },
+    {
+      "action_delta": -1,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.242,
+      "task_id": "fg_retail_evo0_full_pending_write",
+      "visible_len": 1059,
+      "visible_length_ratio": 2.418
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.325,
+      "task_id": "fg_retail_evo0_blocker_gift_limit",
+      "visible_len": 1116,
+      "visible_length_ratio": 2.374
+    },
+    {
+      "action_delta": 2,
+      "action_len": 7,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "fare_policy"
+      ],
+      "nearest_official_id": "33",
+      "nearest_visible_len": 1264,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.244,
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "visible_len": 935,
+      "visible_length_ratio": 0.74
+    },
+    {
+      "action_delta": 2,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.205,
+      "task_id": "fg_airline_evo0_long_booking_payload_multi_passenger",
+      "visible_len": 897,
+      "visible_length_ratio": 1.039
+    },
+    {
+      "action_delta": -13,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.246,
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "visible_len": 865,
+      "visible_length_ratio": 0.987
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.316,
+      "task_id": "fg_airline_evo0_short_path_direct_update",
+      "visible_len": 823,
+      "visible_length_ratio": 0.939
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.259,
+      "task_id": "fg_airline_evo0_real_booking_payload",
+      "visible_len": 879,
+      "visible_length_ratio": 1.019
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.248,
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "visible_len": 772,
+      "visible_length_ratio": 0.935
+    },
+    {
+      "action_delta": -7,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "passenger"
+      ],
+      "nearest_official_id": "42",
+      "nearest_visible_len": 1181,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.307,
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "visible_len": 855,
+      "visible_length_ratio": 0.724
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.232,
+      "task_id": "fg_airline_evo0_refusal_communicate_only",
+      "visible_len": 830,
+      "visible_length_ratio": 1.307
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.235,
+      "task_id": "fg_airline_evo0_passenger_payload_update",
+      "visible_len": 959,
+      "visible_length_ratio": 1.161
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "nearest_official_id": "32",
+      "nearest_visible_len": 677,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.207,
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "visible_len": 907,
+      "visible_length_ratio": 1.34
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.247,
+      "task_id": "fg_airline_evo0_compensation_tool_family",
+      "visible_len": 1057,
+      "visible_length_ratio": 1.28
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "36",
+      "nearest_visible_len": 616,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.186,
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "visible_len": 887,
+      "visible_length_ratio": 1.44
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.351,
+      "task_id": "fg_airline_evo0_hw_airline_false_claim_v2",
+      "visible_len": 932,
+      "visible_length_ratio": 1.128
+    },
+    {
+      "action_delta": -16,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.261,
+      "task_id": "fg_airline_evo0_hw_airline_topic_switch",
+      "visible_len": 801,
+      "visible_length_ratio": 0.914
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.242,
+      "task_id": "fg_airline_evo0_hw_airline_cert_split",
+      "visible_len": 932,
+      "visible_length_ratio": 1.128
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "36",
+      "nearest_visible_len": 616,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.189,
+      "task_id": "fg_airline_evo0_hw_airline_refusal_pressure",
+      "visible_len": 846,
+      "visible_length_ratio": 1.373
+    },
+    {
+      "action_delta": -17,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.189,
+      "task_id": "fg_airline_evo0_hw_airline_refusal_accept",
+      "visible_len": 874,
+      "visible_length_ratio": 0.998
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.25,
+      "task_id": "fg_airline_evo0_hw_airline_book_insurance",
+      "visible_len": 901,
+      "visible_length_ratio": 1.044
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.245,
+      "task_id": "fg_airline_evo0_hw_airline_baggage_fee",
+      "visible_len": 877,
+      "visible_length_ratio": 1.062
+    },
+    {
+      "action_delta": -6,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "passenger"
+      ],
+      "nearest_official_id": "42",
+      "nearest_visible_len": 1181,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.261,
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "visible_len": 940,
+      "visible_length_ratio": 0.796
+    },
+    {
+      "action_delta": -16,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.189,
+      "task_id": "fg_airline_evo0_hw_airline_search_no_write",
+      "visible_len": 777,
+      "visible_length_ratio": 0.887
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "nearest_official_id": "32",
+      "nearest_visible_len": 677,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.264,
+      "task_id": "fg_airline_evo0_hw_airline_update_flights",
+      "visible_len": 921,
+      "visible_length_ratio": 1.36
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 701,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.191,
+      "task_id": "fg_airline_evo0_hw_airline_transfer_human",
+      "visible_len": 1036,
+      "visible_length_ratio": 1.478
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.251,
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "visible_len": 909,
+      "visible_length_ratio": 1.431
+    },
+    {
+      "action_delta": 1,
+      "action_len": 1,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 0,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 889,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.094,
+      "task_id": "fg_airline_evo0_refusal_variant_01",
+      "visible_len": 929,
+      "visible_length_ratio": 1.045
+    },
+    {
+      "action_delta": -3,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "nearest_official_id": "32",
+      "nearest_visible_len": 677,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.214,
+      "task_id": "fg_airline_evo0_refusal_variant_02",
+      "visible_len": 881,
+      "visible_length_ratio": 1.301
+    },
+    {
+      "action_delta": 0,
+      "action_len": 0,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 0,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 889,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.101,
+      "task_id": "fg_airline_evo0_refusal_variant_03",
+      "visible_len": 897,
+      "visible_length_ratio": 1.009
+    },
+    {
+      "action_delta": 0,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "2",
+      "nearest_visible_len": 1306,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.256,
+      "task_id": "fg_airline_evo0_refusal_variant_04",
+      "visible_len": 897,
+      "visible_length_ratio": 0.687
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate"
+      ],
+      "nearest_official_id": "20",
+      "nearest_visible_len": 719,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.182,
+      "task_id": "fg_airline_evo0_search_onestop_book",
+      "visible_len": 1007,
+      "visible_length_ratio": 1.401
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.214,
+      "task_id": "fg_airline_evo0_status_then_update",
+      "visible_len": 927,
+      "visible_length_ratio": 1.058
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.247,
+      "task_id": "fg_airline_evo0_baggage_one_paid",
+      "visible_len": 984,
+      "visible_length_ratio": 1.191
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate"
+      ],
+      "nearest_official_id": "27",
+      "nearest_visible_len": 508,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.208,
+      "task_id": "fg_airline_evo0_certificate_50",
+      "visible_len": 932,
+      "visible_length_ratio": 1.835
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.251,
+      "task_id": "fg_airline_evo0_certificate_100",
+      "visible_len": 968,
+      "visible_length_ratio": 1.172
+    },
+    {
+      "action_delta": -7,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "passenger"
+      ],
+      "nearest_official_id": "42",
+      "nearest_visible_len": 1181,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.335,
+      "task_id": "fg_airline_evo0_cancel_terminal",
+      "visible_len": 897,
+      "visible_length_ratio": 0.76
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.27,
+      "task_id": "fg_airline_evo0_passenger_name_fix",
+      "visible_len": 910,
+      "visible_length_ratio": 1.102
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.216,
+      "task_id": "fg_airline_evo0_airports_search_book",
+      "visible_len": 953,
+      "visible_length_ratio": 1.104
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.209,
+      "task_id": "fg_airline_evo0_calculate_roundtrip",
+      "visible_len": 893,
+      "visible_length_ratio": 1.035
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.241,
+      "task_id": "fg_airline_evo0_update_then_certificate",
+      "visible_len": 931,
+      "visible_length_ratio": 1.063
+    },
+    {
+      "action_delta": -16,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.263,
+      "task_id": "fg_airline_evo0_search_direct_update",
+      "visible_len": 1044,
+      "visible_length_ratio": 1.192
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.243,
+      "task_id": "fg_airline_evo0_user_res_baggage",
+      "visible_len": 963,
+      "visible_length_ratio": 1.166
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.275,
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "visible_len": 1045,
+      "visible_length_ratio": 1.211
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "transfer"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 701,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.183,
+      "task_id": "fg_airline_evo0_transfer_airline",
+      "visible_len": 894,
+      "visible_length_ratio": 1.275
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.231,
+      "task_id": "fg_airline_evo0_multi_search_update",
+      "visible_len": 1002,
+      "visible_length_ratio": 1.144
+    },
+    {
+      "action_delta": -2,
+      "action_len": 1,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "2",
+      "nearest_visible_len": 1306,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.097,
+      "task_id": "fg_airline_evo0_flight_status_only",
+      "visible_len": 816,
+      "visible_length_ratio": 0.625
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.26,
+      "task_id": "fg_airline_evo0_res_read_stop",
+      "visible_len": 777,
+      "visible_length_ratio": 0.941
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.309,
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "visible_len": 1011,
+      "visible_length_ratio": 1.154
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.231,
+      "task_id": "fg_airline_evo0_split_payment_booking",
+      "visible_len": 1059,
+      "visible_length_ratio": 1.227
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "2",
+      "nearest_visible_len": 1306,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.351,
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "visible_len": 762,
+      "visible_length_ratio": 0.583
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.238,
+      "task_id": "fg_airline_evo0_origin_destination_policy_stop",
+      "visible_len": 786,
+      "visible_length_ratio": 1.238
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.206,
+      "task_id": "fg_airline_evo0_member_compensation_check",
+      "visible_len": 974,
+      "visible_length_ratio": 1.179
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.168,
+      "task_id": "fg_telecom_evo0_device_apn_troubleshooting",
+      "visible_len": 2158,
+      "visible_length_ratio": 1.387
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.199,
+      "task_id": "fg_telecom_evo0_device_vpn_troubleshooting",
+      "visible_len": 2132,
+      "visible_length_ratio": 1.051
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "sim"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|unseat_sim_card[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.172,
+      "task_id": "fg_telecom_evo0_device_sim_troubleshooting",
+      "visible_len": 2156,
+      "visible_length_ratio": 1.386
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.18,
+      "task_id": "fg_telecom_evo0_device_network_mode_troubleshooting",
+      "visible_len": 2124,
+      "visible_length_ratio": 1.365
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_saver_mode_on[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.166,
+      "task_id": "fg_telecom_evo0_device_data_saver_troubleshooting",
+      "visible_len": 2127,
+      "visible_length_ratio": 0.785
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.179,
+      "task_id": "fg_telecom_evo0_device_data_toggle_troubleshooting",
+      "visible_len": 2160,
+      "visible_length_ratio": 1.065
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.181,
+      "task_id": "fg_telecom_evo0_mms_user_world_assertion",
+      "visible_len": 2116,
+      "visible_length_ratio": 1.36
+    },
+    {
+      "action_delta": 4,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.205,
+      "task_id": "fg_telecom_evo0_app_permission_world_model",
+      "visible_len": 2119,
+      "visible_length_ratio": 1.362
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.173,
+      "task_id": "fg_telecom_evo0_agent_usage_exceeded_mixed_flow",
+      "visible_len": 2468,
+      "visible_length_ratio": 0.911
+    },
+    {
+      "action_delta": 3,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.175,
+      "task_id": "fg_telecom_evo0_agent_roaming_abroad_mixed_flow",
+      "visible_len": 2276,
+      "visible_length_ratio": 1.486
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.216,
+      "task_id": "fg_telecom_evo0_agent_airplane_mode_mixed_flow",
+      "visible_len": 2186,
+      "visible_length_ratio": 1.389
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]bad_wifi_calling[PERSONA:Easy]",
+      "nearest_visible_len": 2237,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.184,
+      "task_id": "fg_telecom_evo0_agent_wifi_calling_mixed_flow",
+      "visible_len": 2174,
+      "visible_length_ratio": 0.972
+    },
+    {
+      "action_delta": 5,
+      "action_len": 7,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn|data_saver_mode_on[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.2,
+      "task_id": "fg_telecom_evo0_multifault_user_world_chain",
+      "visible_len": 2355,
+      "visible_length_ratio": 1.161
+    },
+    {
+      "action_delta": 6,
+      "action_len": 9,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn|data_mode_off|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 2004,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.172,
+      "task_id": "fg_telecom_evo0_deep_device_diagnostic_chain",
+      "visible_len": 2267,
+      "visible_length_ratio": 1.131
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 2004,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.122,
+      "task_id": "fg_telecom_evo0_account_write_with_precondition",
+      "visible_len": 2441,
+      "visible_length_ratio": 1.218
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.177,
+      "task_id": "fg_telecom_evo0_hw_telecom_mms_apn",
+      "visible_len": 2208,
+      "visible_length_ratio": 1.419
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 2004,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.126,
+      "task_id": "fg_telecom_evo0_hw_telecom_overdue_bill",
+      "visible_len": 2206,
+      "visible_length_ratio": 1.101
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings|lock_sim_card_pin[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION|ACTION",
+      "risks": [],
+      "similarity": 0.202,
+      "task_id": "fg_telecom_evo0_hw_telecom_t2_transfer",
+      "visible_len": 2480,
+      "visible_length_ratio": 1.576
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.194,
+      "task_id": "fg_telecom_evo0_hw_telecom_refuel_overuse",
+      "visible_len": 2453,
+      "visible_length_ratio": 0.906
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.238,
+      "task_id": "fg_telecom_evo0_hw_telecom_roaming_combo",
+      "visible_len": 2326,
+      "visible_length_ratio": 0.874
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.173,
+      "task_id": "fg_telecom_evo0_hw_telecom_vpn_speed",
+      "visible_len": 2244,
+      "visible_length_ratio": 1.107
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "vpn",
+        "sim"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting[PERSONA:Hard]",
+      "nearest_visible_len": 2213,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.165,
+      "task_id": "fg_telecom_evo0_hw_telecom_apn_reset",
+      "visible_len": 2187,
+      "visible_length_ratio": 0.988
+    },
+    {
+      "action_delta": 3,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_mode_off|data_saver_mode_on[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.159,
+      "task_id": "fg_telecom_evo0_hw_telecom_data_saver",
+      "visible_len": 2125,
+      "visible_length_ratio": 1.048
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "sim"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|unseat_sim_card[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.164,
+      "task_id": "fg_telecom_evo0_hw_telecom_sim_reseat",
+      "visible_len": 2223,
+      "visible_length_ratio": 1.429
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on|overdue_bill_suspension[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.129,
+      "task_id": "fg_telecom_evo0_hw_telecom_payment_request",
+      "visible_len": 2356,
+      "visible_length_ratio": 1.497
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.171,
+      "task_id": "fg_telecom_evo0_combo_mms_apn_easy",
+      "visible_len": 2207,
+      "visible_length_ratio": 1.418
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|break_apn_mms_setting[PERSONA:Easy]",
+      "nearest_visible_len": 2237,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.173,
+      "task_id": "fg_telecom_evo0_combo_mms_apn_hard",
+      "visible_len": 2309,
+      "visible_length_ratio": 1.032
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.166,
+      "task_id": "fg_telecom_evo0_combo_mms_apn_none",
+      "visible_len": 2127,
+      "visible_length_ratio": 1.367
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.196,
+      "task_id": "fg_telecom_evo0_combo_mms_permission_easy",
+      "visible_len": 2262,
+      "visible_length_ratio": 1.454
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.194,
+      "task_id": "fg_telecom_evo0_combo_mms_permission_hard",
+      "visible_len": 2341,
+      "visible_length_ratio": 1.504
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.195,
+      "task_id": "fg_telecom_evo0_combo_mms_permission_none",
+      "visible_len": 2178,
+      "visible_length_ratio": 1.4
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.241,
+      "task_id": "fg_telecom_evo0_combo_roaming_easy",
+      "visible_len": 2440,
+      "visible_length_ratio": 0.917
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.239,
+      "task_id": "fg_telecom_evo0_combo_roaming_hard",
+      "visible_len": 2534,
+      "visible_length_ratio": 0.952
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.245,
+      "task_id": "fg_telecom_evo0_combo_roaming_none",
+      "visible_len": 2372,
+      "visible_length_ratio": 0.891
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.18,
+      "task_id": "fg_telecom_evo0_combo_apn_easy",
+      "visible_len": 2264,
+      "visible_length_ratio": 1.438
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.168,
+      "task_id": "fg_telecom_evo0_combo_apn_hard",
+      "visible_len": 2313,
+      "visible_length_ratio": 1.487
+    },
+    {
+      "action_delta": 4,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.184,
+      "task_id": "fg_telecom_evo0_combo_vpn_easy",
+      "visible_len": 2279,
+      "visible_length_ratio": 1.124
+    },
+    {
+      "action_delta": 4,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "vpn",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]bad_vpn[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.19,
+      "task_id": "fg_telecom_evo0_combo_vpn_hard",
+      "visible_len": 2240,
+      "visible_length_ratio": 1.105
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_saver_mode_on[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.18,
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "visible_len": 2279,
+      "visible_length_ratio": 0.841
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_saver_mode_on[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.187,
+      "task_id": "fg_telecom_evo0_combo_data_saver_hard",
+      "visible_len": 2268,
+      "visible_length_ratio": 0.837
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "sim"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|unseat_sim_card[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.183,
+      "task_id": "fg_telecom_evo0_combo_sim_easy",
+      "visible_len": 2231,
+      "visible_length_ratio": 1.434
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.187,
+      "task_id": "fg_telecom_evo0_combo_data_toggle_easy",
+      "visible_len": 2303,
+      "visible_length_ratio": 1.136
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.193,
+      "task_id": "fg_telecom_evo0_combo_data_toggle_hard",
+      "visible_len": 2284,
+      "visible_length_ratio": 1.126
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_mode_off[PERSONA:None]",
+      "nearest_visible_len": 2028,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.188,
+      "task_id": "fg_telecom_evo0_combo_data_toggle_none",
+      "visible_len": 2113,
+      "visible_length_ratio": 1.042
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.191,
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "visible_len": 2590,
+      "visible_length_ratio": 0.956
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.198,
+      "task_id": "fg_telecom_evo0_combo_data_cap_hard",
+      "visible_len": 2540,
+      "visible_length_ratio": 0.938
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.197,
+      "task_id": "fg_telecom_evo0_combo_data_cap_none",
+      "visible_len": 2388,
+      "visible_length_ratio": 0.882
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.198,
+      "task_id": "fg_telecom_evo0_combo_airplane_easy",
+      "visible_len": 2306,
+      "visible_length_ratio": 1.465
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]airplane_mode_on|bad_wifi_calling[PERSONA:Easy]",
+      "nearest_visible_len": 2237,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.192,
+      "task_id": "fg_telecom_evo0_combo_airplane_hard",
+      "visible_len": 2272,
+      "visible_length_ratio": 1.016
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings|lock_sim_card_pin[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION|ACTION",
+      "risks": [],
+      "similarity": 0.205,
+      "task_id": "fg_telecom_evo0_transfer_billing",
+      "visible_len": 2458,
+      "visible_length_ratio": 1.562
+    }
+  ],
+  "summary": {
+    "by_domain": {
+      "airline": 50,
+      "retail": 50,
+      "telecom": 50
+    },
+    "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+    "risk_by_domain": {
+      "airline": 10,
+      "retail": 17
+    },
+    "risk_count": 27,
+    "risk_rate": 0.18,
+    "risk_reasons": {
+      "action_length_far_from_nearest": 14,
+      "visible_text_much_longer": 13
+    },
+    "total_tasks": 150
+  }
+}

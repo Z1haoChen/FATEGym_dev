@@ -1,0 +1,60 @@
+{
+  "final_decision": "pass_pre1600_gate_start_rollout",
+  "selection1600": {
+    "by_domain": {
+      "fategym-airline": 480,
+      "fategym-retail": 560,
+      "fategym-telecom": 560
+    },
+    "total": 1600
+  },
+  "static1600": {
+    "by_domain": {
+      "fategym-airline": 480,
+      "fategym-retail": 560,
+      "fategym-telecom": 560
+    },
+    "decisions": {
+      "pass": 1351,
+      "review_or_patch_before_rollout": 249
+    },
+    "patch_required": 0,
+    "review_by_reason": {
+      "action_length_far_from_nearest": 131,
+      "visible_text_much_longer": 118
+    },
+    "total": 1600
+  },
+  "targeted_current_assets": {
+    "by_domain": {
+      "fategym-airline": 18,
+      "fategym-telecom": 7
+    },
+    "by_verdict": {
+      "aligned_pass": 13,
+      "benchmark_signal": 8,
+      "runtime_timeout_review": 4
+    },
+    "patch_required": 0,
+    "total": 25
+  },
+  "weighted90_historical_failure_candidates": {
+    "count": 6,
+    "note": "Resolved by current-asset targeted p6 rerun/family review; not reward=1 false pass blockers."
+  },
+  "weighted90_reward1_gate": {
+    "by_domain": {
+      "fategym-airline": {
+        "aligned_pass": 16
+      },
+      "fategym-retail": {
+        "aligned_pass": 30
+      },
+      "fategym-telecom": {
+        "aligned_pass": 23
+      }
+    },
+    "patch_required": 0,
+    "total_reward1": 69
+  }
+}

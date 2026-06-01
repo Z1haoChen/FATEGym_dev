@@ -1,0 +1,257 @@
+{
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_internal_manifest_1200_evo0.jsonl",
+  "mode": "retail_hard30_v06_one_per_family",
+  "total": 30,
+  "by_domain": {
+    "fategym-retail": 30,
+    "fategym-airline": 0,
+    "fategym-telecom": 0
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_retail_hard30_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_retail_hard30_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_v06_retail_hard30_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "id": "fgiso_v06_000092_retail_retail_exchange_with_price_difference",
+      "domain": "retail",
+      "family": "retail_exchange_with_price_difference",
+      "failure_pattern": "evo0_calculate_before_write",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000101_retail_retail_calculate_return",
+      "domain": "retail",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+      "domain": "retail",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000865_retail_retail_exchange_same_product",
+      "domain": "retail",
+      "family": "retail_exchange_same_product",
+      "failure_pattern": "evo0_option_filtering_no_loop",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000498_retail_retail_full_pending_write",
+      "domain": "retail",
+      "family": "retail_full_pending_write",
+      "failure_pattern": "evo0_full_pending_write",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000604_retail_retail_hw_list_then_return",
+      "domain": "retail",
+      "family": "retail_hw_list_then_return",
+      "failure_pattern": "evo0_hw_retail_list_then_return",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000611_retail_retail_hw_multi_pending",
+      "domain": "retail",
+      "family": "retail_hw_multi_pending",
+      "failure_pattern": "evo0_hw_retail_multi_pending",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000629_retail_retail_hw_profile_then_items",
+      "domain": "retail",
+      "family": "retail_hw_profile_then_items",
+      "failure_pattern": "evo0_hw_retail_profile_then_items",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000636_retail_retail_hw_reason_branch_a",
+      "domain": "retail",
+      "family": "retail_hw_reason_branch_a",
+      "failure_pattern": "evo0_hw_retail_reason_branch_a",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000785_retail_retail_modify_user_address",
+      "domain": "retail",
+      "family": "retail_modify_user_address",
+      "failure_pattern": "evo0_missing_tool_family",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000918_retail_retail_payment_then_cancel",
+      "domain": "retail",
+      "family": "retail_payment_then_cancel",
+      "failure_pattern": "evo0_payment_then_cancel",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000986_retail_retail_product_modify_items",
+      "domain": "retail",
+      "family": "retail_product_modify_items",
+      "failure_pattern": "evo0_product_modify_items",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_001040_retail_retail_return_gift_card",
+      "domain": "retail",
+      "family": "retail_return_gift_card",
+      "failure_pattern": "evo0_return_gift_card",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_001194_retail_retail_zip_return",
+      "domain": "retail",
+      "family": "retail_zip_return",
+      "failure_pattern": "evo0_zip_return",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000643_retail_retail_hw_reason_branch_b",
+      "domain": "retail",
+      "family": "retail_hw_reason_branch_b",
+      "failure_pattern": "evo0_hw_retail_reason_branch_b",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000005_retail_retail_addr_then_items",
+      "domain": "retail",
+      "family": "retail_addr_then_items",
+      "failure_pattern": "evo0_addr_then_items",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000064_retail_retail_blocker_gift_limit",
+      "domain": "retail",
+      "family": "retail_blocker_gift_limit",
+      "failure_pattern": "evo0_blocker_gift_limit",
+      "difficulty": "Hard",
+      "eval_variant": "R2_comm"
+    },
+    {
+      "id": "fgiso_v06_000116_retail_retail_cancel_after_product",
+      "domain": "retail",
+      "family": "retail_cancel_after_product",
+      "failure_pattern": "evo0_cancel_after_product",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000458_retail_retail_email_product_return",
+      "domain": "retail",
+      "family": "retail_email_product_return",
+      "failure_pattern": "evo0_email_product_return",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000590_retail_retail_hw_exchange_reason_v1",
+      "domain": "retail",
+      "family": "retail_hw_exchange_reason_v1",
+      "failure_pattern": "evo0_hw_retail_exchange_reason_v1",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000597_retail_retail_hw_exchange_reason_v2",
+      "domain": "retail",
+      "family": "retail_hw_exchange_reason_v2",
+      "failure_pattern": "evo0_hw_retail_exchange_reason_v2",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000623_retail_retail_hw_pending_pay_reason",
+      "domain": "retail",
+      "family": "retail_hw_pending_pay_reason",
+      "failure_pattern": "evo0_hw_retail_pending_pay_reason",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000650_retail_retail_hw_return_reason_v1",
+      "domain": "retail",
+      "family": "retail_hw_return_reason_v1",
+      "failure_pattern": "evo0_hw_retail_return_reason_v1",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000657_retail_retail_hw_transfer_policy",
+      "domain": "retail",
+      "family": "retail_hw_transfer_policy",
+      "failure_pattern": "evo0_hw_retail_transfer_policy",
+      "difficulty": "Hard",
+      "eval_variant": "R2_comm"
+    },
+    {
+      "id": "fgiso_v06_000738_retail_retail_list_products_exchange",
+      "domain": "retail",
+      "family": "retail_list_products_exchange",
+      "failure_pattern": "evo0_list_products_exchange",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000872_retail_retail_modify_pending_address",
+      "domain": "retail",
+      "family": "retail_modify_pending_address",
+      "failure_pattern": "evo0_order_vs_profile_address",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000934_retail_retail_modify_pending_items",
+      "domain": "retail",
+      "family": "retail_modify_pending_items",
+      "failure_pattern": "evo0_pending_item_binding",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_000909_retail_retail_modify_pending_payment",
+      "domain": "retail",
+      "family": "retail_modify_pending_payment",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    },
+    {
+      "id": "fgiso_v06_001010_retail_retail_transfer_policy_blocker",
+      "domain": "retail",
+      "family": "retail_transfer_policy_blocker",
+      "failure_pattern": "evo0_refusal_transfer_boundary",
+      "difficulty": "Hard",
+      "eval_variant": "R2_comm"
+    },
+    {
+      "id": "fgiso_v06_000583_retail_retail_hw_communicate_facts",
+      "domain": "retail",
+      "family": "retail_hw_communicate_facts",
+      "failure_pattern": "evo0_hw_retail_communicate_facts",
+      "difficulty": "Hard",
+      "eval_variant": "R1_db"
+    }
+  ]
+}

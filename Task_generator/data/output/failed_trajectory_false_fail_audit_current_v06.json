@@ -1,0 +1,1203 @@
+{
+  "rows": [
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_cabin_upgrade_with_fee",
+      "family": "airline_cabin_upgrade_with_fee",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Yes, please proceed with the update. I authorize the $530 charge to my card on file for the flight change to FG24022 and the business cabin upgrade. Please confirm once the reserva",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task002/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, please proceed with the transfer to a human agent so they can review the certificate situation. Thank you for handling the baggage update. ###TRANSFER###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task004/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for clarifying the policy limits. I understand that since the original flight was cancelled, the $100 certificate is the correct compensation under the guidelines, so I w",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task005/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_empty_actions_refusal",
+      "family": "airline_empty_actions_refusal",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Thank you for checking those dates. Since my goal is to travel closer to June 20 and none of the nearby dates have availability, I’d like to proceed with option 3: cancel my curren",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task006/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task008/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_cert_split",
+      "family": "airline_hw_cert_split",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, please proceed with both the cancellation and the $100 certificate issuance immediately. Thank you for clarifying the details and handling this correctly. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task009/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "family": "airline_hw_false_claim",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Since we're running into availability issues on those specific dates, could you please run a broader search to see which dates in late June actually have open seats?   Also, I want",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-airline_task010/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_calculate_before_write",
+      "family": "retail_exchange_with_price_difference",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, those details are correct. Please proceed with exchanging the red size M for the blue size M and charge the $0.50 difference to my gift card on file. Thank you.  ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-retail_task008/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "I've completed the reboot and ran a speed test. The result is: **120.00 Mbps (Excellent)**, which indicates mobile data is now working properly.  However, when I checked for the pa",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-telecom_task003/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "mixed30",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_toggle_easy",
+      "family": "telecom_combo_data_toggle_easy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Here are the results after the reboot:  - **Service**: No Service - **Airplane Mode**: OFF - **Mobile Data**: OFF - **Network Mode**: 4g_5g_preferred  Unfortunately, I'm still show",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/final_tau2_mixed30_repairproof_qwen36_p30_20260527_2028_fategym-telecom_task005/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Thank you for updating the bags. Regarding the compensation, I was actually promised a $50 travel certificate after the schedule update. I'm asking whether a $50 travel certificate",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task004/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for clarifying the policy limit. I appreciate you explaining that the certificate is valid for one year and that any unused balance isn't refundable. Since the flight cha",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task005/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_book_insurance",
+      "family": "airline_hw_book_insurance",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "book_reservation"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, please proceed with the booking. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task007/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_cancel_then_cert",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task008/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_false_claim",
+      "family": "airline_hw_false_claim",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Thanks for clarifying the process. Could you please check availability for June 17, 2024? If there are flights available, please provide the exact order details and a full breakdow",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task010/results.json",
+      "tool_content_rows": 1,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_refusal_accept",
+      "family": "airline_hw_refusal_accept",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [],
+      "termination": "user_stop",
+      "last_user_excerpt": "###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task012/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_update_flights",
+      "family": "airline_hw_update_flights",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, please proceed with the change to flight FG28010 and apply the $30 charge to my card on file. Thank you.  ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task015/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_member_compensation_check",
+      "family": "airline_member_compensation_check",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your assistance with verifying the itinerary and processing the update. That covers everything I needed today. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task016/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_multi_search_update",
+      "family": "airline_multi_search_update",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for walking me through the options and confirming all the details before booking. I appreciate your help, and that covers everything I needed today. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task017/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "family": "airline_onestop_change",
+      "failure_type_original": "user_sim_prompt_issue",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your help! Everything looks correct, and I appreciate you processing the change and issuing the travel certificate. I don't have any other questions at this time. Hav",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "world_tool_vs_golden_action",
+      "current_v06_status": "patched",
+      "rationale": "Old world returned no onestop option while gold required onestop update.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task018/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_refusal_communicate_only",
+      "family": "airline_refusal_basic_economy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [],
+      "termination": "user_stop",
+      "last_user_excerpt": "###TRANSFER###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task020/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_refusal_variant_01",
+      "family": "airline_refusal_variant_01",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "get_flight_status"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "No, thank you. I don't need to book a new reservation at this time. That answers my question regarding the cancellation and the fare rules. I appreciate your clear explanation and ",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task021/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_refusal_variant_02",
+      "family": "airline_refusal_variant_02",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Thank you for clarifying the cabin upgrade policy. Since we haven't found availability yet, let's continue searching. Could you please check for SFO to JFK flights on June 21, 2024",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task022/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_refusal_variant_03",
+      "family": "airline_refusal_variant_03",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your assistance and for processing the cancellation. I appreciate the clear explanations regarding the fare rules and the refund policy. That covers everything I need",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task023/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_long_booking_payload_multi_passenger",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "list_all_airports",
+        "calculate",
+        "book_reservation"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your assistance with this booking. I have all the confirmation details I need. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task025/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "family": "airline_baggage_update",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "update_reservation_baggages"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "No, that's all I needed. Thank you for your help and for taking the time to make sure everything was updated correctly. Have a great day! ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task029/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_book_insurance_yes",
+      "family": "airline_book_insurance_yes",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "book_reservation"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that looks correct. Please proceed with the booking. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task030/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_calculate_roundtrip",
+      "family": "airline_calculate_roundtrip",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "calculate",
+        "book_reservation"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your help. That's all I needed today. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task031/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "family": "airline_cancel_window_policy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [],
+      "termination": "user_stop",
+      "last_user_excerpt": "###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task034/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_certificate_100",
+      "family": "airline_certificate_100",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that aligns perfectly with my expectations. Please go ahead and issue the $100 travel certificate to my account. Thank you for your help. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task035/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_hw_airline_search_no_write",
+      "family": "airline_hw_search_no_write",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [],
+      "termination": "user_stop",
+      "last_user_excerpt": "No, that's everything. Thank you for your help. ###STOP###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-airline_task039/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_calculate_return",
+      "family": "retail_calculate_return",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "return_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that is correct. Please go ahead and process the return. Thank you for your help. ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task003/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "family": "retail_exchange_calculate_alt",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, I confirm those details are exactly correct. Please go ahead and process the exchange. Thank you for taking the time to verify everything with me. ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task006/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_option_filtering_no_loop",
+      "family": "retail_exchange_same_product",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, I confirm. Please proceed with the exchange for the red size M Trail running shirt to the blue size M version, using the gift card on file for the price difference. Thank you ",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task007/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_full_pending_write",
+      "family": "retail_full_pending_write",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "modify_pending_order_items",
+        "modify_pending_order_address"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that looks completely accurate. Please go ahead and process both the item replacement and the shipping address update. Thank you for taking the time to verify all the details ",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task009/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_list_then_return",
+      "family": "retail_hw_list_then_return",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "list_all_product_types",
+        "return_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, I confirm. Please proceed with the return for the white size M City walking shoes to the credit card on file. Thank you for verifying everything first. ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task013/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_multi_pending",
+      "family": "retail_hw_multi_pending",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "modify_pending_order_address"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "That's everything I needed. Thank you for your help. ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task014/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_profile_then_items",
+      "family": "retail_hw_profile_then_items",
+      "failure_type_original": "user_sim_prompt_issue",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "modify_user_address",
+        "modify_pending_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that recap is exactly what I needed. Please proceed with both changes. Thank you for your help! ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task016/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_reason_branch_a",
+      "family": "retail_hw_reason_branch_a",
+      "failure_type_original": "user_sim_prompt_issue",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "return_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that's correct. Please proceed with the return.  ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task017/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_missing_tool_family",
+      "family": "retail_modify_user_address",
+      "failure_type_original": "user_sim_prompt_issue",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "modify_user_address"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, please proceed with updating my default profile address to the new one. Thank you for the detailed recap and the clarification regarding the pending order.  ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task025/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_payment_then_cancel",
+      "family": "retail_payment_then_cancel",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "modify_pending_order_payment"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "No, that's all I needed. Thank you for your help!  ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task029/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_product_modify_items",
+      "family": "retail_product_modify_items",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "modify_pending_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that all looks correct. Please proceed with the modification. Thank you for verifying the details and keeping the rest of my account unchanged.  ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task033/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_return_gift_card",
+      "family": "retail_return_gift_card",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "return_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, I confirm those details. Please proceed with the return. ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task035/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_zip_return",
+      "family": "retail_zip_return",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "return_delivered_order_items"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Yes, that matches exactly. Please go ahead and process the return for the red, size M Trail running shirt with the refund going back to the credit card on file. Thank you for walki",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "user_sim_premature_stop_after_confirmation",
+      "current_v06_status": "patched",
+      "rationale": "Old user stopped immediately after approving a write, before agent could call final write tool.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-retail_task040/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "refuel_data",
+        "run_speed_test"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for the clear and detailed summary. I appreciate you verifying my usage at 7.2 GB out of 10 GB and confirming that my line remained Active with no account-side changes or",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task003/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "I don't have the ability to open a web browser or place a test call through the available tools on my device. I can only run the specific diagnostic checks you've been guiding me t",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task004/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_hw_telecom_t2_transfer",
+      "family": "telecom_hw_t2_transfer",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "###TRANSFER###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task011/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_transfer_billing",
+      "family": "telecom_transfer_billing",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "###TRANSFER###",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task012/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_combo_data_cap_hard",
+      "family": "telecom_combo_data_cap_hard",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "refuel_data",
+        "run_speed_test"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for the transparency. I understand that no account-level changes were required and that the interruption was likely a temporary network or device sync issue that resolved",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task017/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "coverage120",
+      "domain": "telecom",
+      "task_id": "fg_telecom_evo0_agent_usage_exceeded_mixed_flow",
+      "family": "telecom_refuel_data_usage_exceeded",
+      "failure_type_original": "model_error",
+      "reward_breakdown": null,
+      "missed_actions": [],
+      "termination": "timeout",
+      "last_user_excerpt": "Okay, I'll try that. I've turned Airplane Mode on for about 10 seconds and then switched it back off. I'm looking at my screen now, but unfortunately, I still only see signal bars ",
+      "old_raw_verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "current_v06_status": "keep",
+      "rationale": "Agent/runtime missed required action or communication under a fair task.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_coverage120_global_qwen36_p30_20260527_2048_fategym-telecom_task027/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    },
+    {
+      "run": "targeted",
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "family": "airline_onestop_change",
+      "failure_type_original": "model_error",
+      "reward_breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "last_user_excerpt": "Thank you for your help and for confirming everything. I appreciate you sorting this out for me. Have a great day! ###STOP###",
+      "old_raw_verdict": "fategym_false_fail_old_raw",
+      "false_fail_class": "world_tool_vs_golden_action",
+      "current_v06_status": "patched",
+      "rationale": "Old world returned no onestop option while gold required onestop update.",
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_targeted_wait_guard_fix_qwen36_p30_20260527_2123_fategym-airline_task001/results.json",
+      "tool_content_rows": 0,
+      "multi_tool_rows": 0,
+      "hidden_leak": false
+    }
+  ],
+  "summary": {
+    "total_failed_rows": 51,
+    "by_old_raw_verdict": {
+      "benchmark_signal": 35,
+      "fategym_false_fail_old_raw": 16
+    },
+    "by_domain": {
+      "airline": 29,
+      "retail": 14,
+      "telecom": 8
+    },
+    "shape": {
+      "native_greeting_ok": 51,
+      "user_request_ok": 51,
+      "tool_content_rows": 1
+    }
+  }
+}

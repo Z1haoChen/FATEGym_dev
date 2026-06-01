@@ -1,0 +1,313 @@
+{
+  "input": "data/output/v04_one_per_seed_150.jsonl",
+  "sampled": 30,
+  "sampled_by_domain": {
+    "airline": 10,
+    "retail": 10,
+    "telecom": 10
+  },
+  "finding_count": 0,
+  "findings": [],
+  "spotcheck": [
+    {
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "domain": "airline",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "reason_for_call": "I need to add two checked bags to my existing reservation. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "Reservation FG00000RS; payment method on file.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "domain": "airline",
+      "family": "airline_cancel_reservation",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "reason_for_call": "My plans changed and I need to cancel this reservation. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "Reservation FG00000RS.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_baggage_one_paid",
+      "domain": "airline",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "reason_for_call": "I need baggage on my reservation checked and updated only after the agent confirms the fee and current itinerary. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+      "known_info": "User avery_chen_04007; reservation FG04007RS; I need the agent to quote the fee or certificate amount before making the update.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_certificate_100",
+      "domain": "airline",
+      "family": "airline_certificate_100",
+      "failure_pattern": "evo0_certificate_100",
+      "reason_for_call": "I need the agent to verify whether a certificate or service credit applies before issuing anything. I need the final answer to be specific enough that I know what changed after the call.",
+      "known_info": "User avery_chen_04009; reservation FG04009RS; I need the agent to quote the fee or certificate amount before making the update.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "domain": "airline",
+      "family": "airline_cancel_window_policy",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "reason_for_call": "I want to cancel the correct reservation and need the agent to state the fare or refund consequence first. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "User avery_chen_04024; reservation FG04024RS; I need the agent to verify the current itinerary before any write.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_long_post_change_service_chain",
+      "domain": "airline",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_pattern": "evo0_long_post_change_service_chain",
+      "reason_for_call": "My flight time changed, I need two checked bags added, and I was promised a travel certificate after the update. I can provide account details if asked, and I want to make sure we are working from the right record.",
+      "known_info": "User avery_chen_00000; reservation FG00000RS; payment method on file.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_long_booking_payload_multi_passenger",
+      "domain": "airline",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "failure_pattern": "evo0_long_booking_payload_multi_passenger",
+      "reason_for_call": "I need to book a round trip for two passengers from SFO to JFK and back on the same travel date. Please keep the call focused on this change and explain any restriction clearly.",
+      "known_info": "User avery_chen_00000; payment method on file; passengers Avery Chen and Riley Chen.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_long_change_then_compensation",
+      "domain": "airline",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_pattern": "evo0_long_change_then_compensation",
+      "reason_for_call": "My original flight time no longer works, and I was promised a small certificate after the change. Please keep the call focused on this change and explain any restriction clearly.",
+      "known_info": "User avery_chen_00000; reservation FG00000RS; payment method on file.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_short_path_direct_update",
+      "domain": "airline",
+      "family": "airline_short_change",
+      "failure_pattern": "evo0_short_path_direct_update",
+      "reason_for_call": "I need a later direct flight on the same travel date for my existing SFO to JFK reservation. Please keep the call focused on this change and explain any restriction clearly.",
+      "known_info": "Reservation FG00000RS; user avery_chen_00000.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_airline_evo0_real_booking_payload",
+      "domain": "airline",
+      "family": "airline_book_reservation",
+      "failure_pattern": "evo0_real_booking_payload",
+      "reason_for_call": "I need to book a new one-way SFO to JFK flight on June 15. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "User avery_chen_00000 has passenger and payment details on file.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_multi_write_pending_order",
+      "domain": "retail",
+      "family": "retail_pending_item_and_address_update",
+      "failure_pattern": "evo0_multi_write_pending_order",
+      "reason_for_call": "My pending Trail running shirt order has both the wrong color and the wrong shipping address. I already tried self-service once and want to make sure this is handled the right way.",
+      "known_info": "Email mira0@fategym.example; pending order #FG00000000P; current items the relevant item on the verified order and the relevant item on the verified order.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_pending_write_stop",
+      "domain": "retail",
+      "family": "retail_cancel_pending_order",
+      "failure_pattern": "evo0_pending_write_stop",
+      "reason_for_call": "I accidentally placed a duplicate order and need the pending one cancelled. I am calling now because I want the issue resolved without changing unrelated account details.",
+      "known_info": "Email mira0@fategym.example. Pending order #FG00000000P; delivered order #FG00000000.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_payment_binding_before_write",
+      "domain": "retail",
+      "family": "retail_modify_pending_payment",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "reason_for_call": "Please switch the payment method on my pending order to my gift card. I can provide account details if asked, and I want to make sure we are working from the right record.",
+      "known_info": "Email mira0@fategym.example; pending order #FG00000000P.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_calculate_return",
+      "domain": "retail",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "reason_for_call": "I want to return the eligible delivered item and need the agent to confirm the order and refund path. Please keep the call focused on this change and explain any restriction clearly.",
+      "known_info": "Email mira3008@fategym.example; I need the agent to verify the exact order before acting.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "domain": "retail",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "reason_for_call": "I want to change the correct item on my retail order after the agent confirms the exact order and item. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "Email lina3011@fategym.example; I need the agent to verify the exact order before acting.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_split_delivered_order_writes",
+      "domain": "retail",
+      "family": "retail_partial_return_and_exchange",
+      "failure_pattern": "evo0_split_delivered_order_writes",
+      "reason_for_call": "I have two delivered Trail running shirt orders: return the medium item on #FG00000000 and exchange the large item on #FG00000000E to the alternate color. I already tried self-service once and want to make sure this is handled the right way.",
+      "known_info": "Email mira0@fategym.example; return order #FG00000000 item the relevant item on the verified order; exchange order #FG00000000E item the relevant item on the verified order to the relevant item on the verified order; pending order #FG00000000P untouched.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_multi_item_binding_before_write",
+      "domain": "retail",
+      "family": "retail_multi_item_exchange_same_product",
+      "failure_pattern": "evo0_multi_item_binding_before_write",
+      "reason_for_call": "I received two delivered Trail running shirt items in the wrong color and need both exchanged to the alternate color. I already tried self-service once and want to make sure this is handled the right way.",
+      "known_info": "Email mira0@fategym.example; delivered order #FG00000000; items the relevant item on the verified order and the relevant item on the verified order.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_target_binding_then_write",
+      "domain": "retail",
+      "family": "retail_return_with_payment",
+      "failure_pattern": "evo0_target_binding_then_write",
+      "reason_for_call": "I received the delivered Trail running shirt in the wrong color and want to return that item only. I am calling now because I want the issue resolved without changing unrelated account details.",
+      "known_info": "Email mira0@fategym.example; delivered order #FG00000000; pending order #FG00000000P.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_option_filtering_no_loop",
+      "domain": "retail",
+      "family": "retail_exchange_same_product",
+      "failure_pattern": "evo0_option_filtering_no_loop",
+      "reason_for_call": "I need to exchange the delivered Trail running shirt for the alternate color in the same size. I am calling now because I want the issue resolved without changing unrelated account details.",
+      "known_info": "Email mira0@fategym.example. Delivered order #FG00000000; current item the relevant item on the verified order.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_retail_evo0_missing_tool_family",
+      "domain": "retail",
+      "family": "retail_modify_user_address",
+      "failure_pattern": "evo0_missing_tool_family",
+      "reason_for_call": "I moved and need my default profile address updated, not an order address. I can provide account details if asked, and I want to make sure we are working from the right record.",
+      "known_info": "Name Mira Stone0, zip 94107.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_deep_device_diagnostic_chain",
+      "domain": "telecom",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "reason_for_call": "My phone has no usable mobile data and may have VPN, broken APN, and mobile data turned off at the same time. I can provide account details if asked, and I want to make sure we are working from the right record.",
+      "known_info": "Phone number +1555900000; line my line.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_hw_telecom_t2_transfer",
+      "domain": "telecom",
+      "family": "telecom_hw_t2_transfer",
+      "failure_pattern": "evo0_hw_telecom_t2_transfer",
+      "reason_for_call": "I have a billing or service exception on my mobile line and need the agent to verify the account before escalating to a human specialist. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "Phone +1555909002; I can report the status of the phone when the agent asks.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_roaming_easy",
+      "domain": "telecom",
+      "family": "telecom_combo_roaming_easy",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "reason_for_call": "I am having mobile service trouble while roaming and need the agent to verify whether roaming should work on my line. I am calling now because I want the issue resolved without changing unrelated account details.",
+      "known_info": "Phone +1555905006; I can describe the device symptoms and report the result of each requested check.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "domain": "telecom",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_pattern": "evo0_combo_data_saver_easy",
+      "reason_for_call": "I need mobile service troubleshooting that verifies both my account line and the phone-side symptom. I am not in a rush; I would rather get the details right than rush through it.",
+      "known_info": "Phone +1555905013; I can describe the device symptoms and report the result of each requested check.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "domain": "telecom",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "reason_for_call": "My mobile data stopped after I used my monthly allowance, and I need the agent to verify usage before restoring data. I need the final answer to be specific enough that I know what changed after the call.",
+      "known_info": "Phone +1555905019; I can describe the device symptoms and report the result of each requested check.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_device_apn_troubleshooting",
+      "domain": "telecom",
+      "family": "telecom_device_data_apn",
+      "failure_pattern": "evo0_device_apn_troubleshooting",
+      "reason_for_call": "My mobile data will not load pages even though I still have data left. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+      "known_info": "Phone number +1555900000; the customer expects the line to be active and has remaining data.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_device_vpn_troubleshooting",
+      "domain": "telecom",
+      "family": "telecom_device_vpn_slow_data",
+      "failure_pattern": "evo0_device_vpn_troubleshooting",
+      "reason_for_call": "My phone data is suddenly very slow and I want it fixed without changing my plan. I am following up on a confusing online flow and need the agent to ground the next step in the records.",
+      "known_info": "Phone number +1555900000; the customer expects the line to be active and has remaining data.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_device_sim_troubleshooting",
+      "domain": "telecom",
+      "family": "telecom_device_sim_no_service",
+      "failure_pattern": "evo0_device_sim_troubleshooting",
+      "reason_for_call": "My phone shows no service even though my line should be active. I need the final answer to be specific enough that I know what changed after the call.",
+      "known_info": "Phone number +1555900000; the customer expects the line to be active and has remaining data.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_device_network_mode_troubleshooting",
+      "domain": "telecom",
+      "family": "telecom_device_network_mode",
+      "failure_pattern": "evo0_device_network_mode_troubleshooting",
+      "reason_for_call": "My phone is stuck on a very slow network mode and mobile data is barely usable. I need the final answer to be specific enough that I know what changed after the call.",
+      "known_info": "Phone number +1555900000; the customer expects the line to be active and has remaining data.",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "task_id": "fg_telecom_evo0_device_data_saver_troubleshooting",
+      "domain": "telecom",
+      "family": "telecom_device_data_saver",
+      "failure_pattern": "evo0_device_data_saver_troubleshooting",
+      "reason_for_call": "Some apps load slowly on mobile data and I suspect a phone setting is limiting data. I need the final answer to be specific enough that I know what changed after the call.",
+      "known_info": "Phone number +1555900000; the customer expects the line to be active and has remaining data.",
+      "issue_count": 0,
+      "issues": []
+    }
+  ]
+}

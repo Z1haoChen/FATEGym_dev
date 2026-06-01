@@ -1,0 +1,98 @@
+{
+  "aligned_reward1_by_domain": {
+    "fategym-airline": 214,
+    "fategym-retail": 515,
+    "fategym-telecom": 466
+  },
+  "aligned_reward1_total": 1195,
+  "batch_summaries": [
+    {
+      "by_domain": {
+        "fategym-airline": 133,
+        "fategym-retail": 134,
+        "fategym-telecom": 133
+      },
+      "by_verdict": {
+        "aligned_pass": 275,
+        "benchmark_signal": 69,
+        "runtime_timeout_review": 56
+      },
+      "patch_required": 0,
+      "prefix": "fategym_v06_all1600_batch1of4_localqwen35_agent_qwen36_userjudge_p10_20260528_0206",
+      "total": 400
+    },
+    {
+      "by_domain": {
+        "fategym-airline": 134,
+        "fategym-retail": 133,
+        "fategym-telecom": 133
+      },
+      "by_verdict": {
+        "aligned_pass": 299,
+        "benchmark_signal": 66,
+        "runtime_timeout_review": 35
+      },
+      "patch_required": 0,
+      "prefix": "fategym_v06_all1600_batch2of4_localqwen35_agent_qwen36_userjudge_p8_20260528_0459",
+      "total": 400
+    },
+    {
+      "by_domain": {
+        "fategym-airline": 133,
+        "fategym-retail": 133,
+        "fategym-telecom": 134
+      },
+      "by_verdict": {
+        "aligned_pass": 307,
+        "benchmark_signal": 70,
+        "runtime_timeout_review": 23
+      },
+      "patch_required": 0,
+      "prefix": "fategym_v06_all1600_batch3of4_localqwen35_agent_qwen36_userjudge_p8_20260528_0744",
+      "total": 400
+    },
+    {
+      "by_domain": {
+        "fategym-airline": 80,
+        "fategym-retail": 160,
+        "fategym-telecom": 160
+      },
+      "by_verdict": {
+        "aligned_pass": 314,
+        "benchmark_signal": 57,
+        "runtime_timeout_review": 29
+      },
+      "patch_required": 0,
+      "prefix": "fategym_v06_all1600_batch4of4_localqwen35_agent_qwen36_userjudge_p8_20260528_1026",
+      "total": 400
+    }
+  ],
+  "by_domain": {
+    "fategym-airline": 480,
+    "fategym-retail": 560,
+    "fategym-telecom": 560
+  },
+  "by_verdict": {
+    "aligned_pass": 1195,
+    "benchmark_signal": 262,
+    "runtime_timeout_review": 143
+  },
+  "decision": "complete_reward1_ready_for_selection",
+  "failure_files_count": 1616,
+  "judgment_files": [
+    "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/fategym_v06_all1600_batch1of4_after_resume_judgment.json",
+    "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/fategym_v06_all1600_batch2of4_judgment.json",
+    "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/fategym_v06_all1600_batch3of4_judgment.json",
+    "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/fategym_v06_all1600_batch4of4_judgment.json"
+  ],
+  "non_reward_protocol_flag_rows": 404,
+  "non_reward_route_violations": 0,
+  "note": "protocol_flag_rows in failed/benchmark/runtime trajectories are agent-error signals, not accepted SFT reward1 rows.",
+  "patch_required": 0,
+  "protocol_flag_rows": 404,
+  "reward1_files_count": 1616,
+  "reward1_protocol_flag_rows": 0,
+  "reward1_route_violations": 0,
+  "route_violations": 0,
+  "total": 1600
+}

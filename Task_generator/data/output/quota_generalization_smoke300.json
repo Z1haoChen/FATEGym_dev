@@ -1,0 +1,11 @@
+{
+  "by_domain": {
+    "airline": 100,
+    "retail": 100,
+    "telecom": 100
+  },
+  "checked_failure_patterns": 150,
+  "findings": [],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v05_smoke_tasks_300.jsonl",
+  "total_tasks": 300
+}

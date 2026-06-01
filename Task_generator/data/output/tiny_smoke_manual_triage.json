@@ -1,0 +1,227 @@
+{
+  "run_prefix": "fategym_tiny_smoke_qwen_20260527_0100",
+  "status": "diagnostic_only_excluded_from_gates_and_sft",
+  "reason": "mixed qwen3.5-flash agent plus polluted SFT export; old run was stopped before completion",
+  "rows": [
+    {
+      "task_id": "fg_retail_evo0_multi_write_pending_order",
+      "domain": "retail",
+      "label": "pending_item_address",
+      "family": "retail_pending_item_and_address_update",
+      "failure_pattern": "evo0_multi_write_pending_order",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "old qwen3.5-flash run timed out before reward components were evaluated",
+      "taxonomy": "model_error_or_provider_runtime_diagnostic",
+      "needs_fix": [
+        "no task/gold/reward change from this diagnostic alone"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_retail_evo0_calculate_return",
+      "domain": "retail",
+      "label": "return",
+      "family": "retail_calculate_return",
+      "failure_pattern": "evo0_calculate_return",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "reward=1, but old reward_info action_checks required a spurious calculate action for a return-only flow; SFT export also leaked raw_data/reasoning_content",
+      "taxonomy": "gold_answer_issue/reward_reporting_issue + trajectory_export_pollution",
+      "needs_fix": [
+        "remove return-only calculate from gold action list",
+        "whitelist SFT export fields"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_retail_evo0_exchange_calculate_alt",
+      "domain": "retail",
+      "label": "exchange",
+      "family": "retail_exchange_calculate_alt",
+      "failure_pattern": "evo0_exchange_calculate_alt",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "old reward=1 row existed but exported row included provider/raw reasoning metadata",
+      "taxonomy": "trajectory_export_pollution",
+      "needs_fix": [
+        "whitelist SFT export fields",
+        "clean gate before aggregate reward1 export"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_retail_evo0_payment_binding_before_write",
+      "domain": "retail",
+      "label": "payment_change",
+      "family": "retail_modify_pending_payment",
+      "failure_pattern": "evo0_payment_binding_before_write",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "agent got confirmation but did not call modify_pending_order_payment before user_stop",
+      "taxonomy": "model_error",
+      "needs_fix": [
+        "no task/gold/reward change indicated by this diagnostic"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_retail_evo0_pending_write_stop",
+      "domain": "retail",
+      "label": "transfer_refusal",
+      "family": "retail_cancel_pending_order",
+      "failure_pattern": "evo0_pending_write_stop",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "user could not provide auth facts, agent transferred instead of cancelling; task/gold lacked retail auth prerequisite",
+      "taxonomy": "task_design_issue/gold_answer_issue",
+      "needs_fix": [
+        "surface natural auth info",
+        "ensure retail gold path starts with auth lookup"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_airline_evo0_write_after_evidence",
+      "domain": "airline",
+      "label": "booking_update",
+      "family": "airline_baggage_update",
+      "failure_pattern": "evo0_write_after_evidence",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "reward=1, but old export leaked provider/raw reasoning metadata",
+      "taxonomy": "trajectory_export_pollution",
+      "needs_fix": [
+        "whitelist SFT export fields",
+        "clean gate before aggregate reward1 export"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_airline_evo0_baggage_one_paid",
+      "domain": "airline",
+      "label": "baggage_fee",
+      "family": "airline_baggage_one_paid",
+      "failure_pattern": "evo0_baggage_one_paid",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "DB passed, COMMUNICATE failed under old judge wording despite agent mentioning $50 fee in natural wording",
+      "taxonomy": "reward_design_issue_or_comm_judge_wording_diagnostic",
+      "needs_fix": [
+        "review COMMUNICATE target wording with qwen3.6-plus recompute after repair"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_airline_evo0_certificate_100",
+      "domain": "airline",
+      "label": "certificate_compensation",
+      "family": "airline_certificate_100",
+      "failure_pattern": "evo0_certificate_100",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "agent did not send the expected certificate and COMMUNICATE failed",
+      "taxonomy": "model_error_pending_manual_review",
+      "needs_fix": [
+        "no task/gold/reward change until qwen3.6-plus rerun/manual transcript review confirms non-model issue"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "domain": "airline",
+      "label": "cancel_refund",
+      "family": "airline_cancel_reservation",
+      "failure_pattern": "evo0_terminal_write_stop",
+      "old_run_status": "completed_or_observed",
+      "observed_failure": "old diagnostic run was interrupted before stable result",
+      "taxonomy": "provider_runtime/infra_diagnostic",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_airline_evo0_cancel_window_policy",
+      "domain": "airline",
+      "label": "refusal_comm",
+      "family": "airline_cancel_window_policy",
+      "failure_pattern": "evo0_cancel_window_policy",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_cap_easy",
+      "domain": "telecom",
+      "label": "refuel",
+      "family": "telecom_combo_data_cap_easy",
+      "failure_pattern": "evo0_combo_data_cap_easy",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_telecom_evo0_deep_device_diagnostic_chain",
+      "domain": "telecom",
+      "label": "mms_apn",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_pattern": "evo0_deep_device_diagnostic_chain",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_roaming_easy",
+      "domain": "telecom",
+      "label": "roaming",
+      "family": "telecom_combo_roaming_easy",
+      "failure_pattern": "evo0_combo_roaming_easy",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_telecom_evo0_combo_data_saver_easy",
+      "domain": "telecom",
+      "label": "vpn_data_saver",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_pattern": "evo0_combo_data_saver_easy",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    },
+    {
+      "task_id": "fg_telecom_evo0_hw_telecom_t2_transfer",
+      "domain": "telecom",
+      "label": "t2_transfer_action",
+      "family": "telecom_hw_t2_transfer",
+      "failure_pattern": "evo0_hw_telecom_t2_transfer",
+      "old_run_status": "not_reached_old_run_stopped",
+      "observed_failure": "old mixed-LLM diagnostic did not reach this task; excluded from gate",
+      "taxonomy": "not_evaluated_old_run_stopped",
+      "needs_fix": [
+        "rerun with qwen3.6-plus only after repairs"
+      ],
+      "sft_candidate": false
+    }
+  ],
+  "summary": {
+    "total_selected": 15,
+    "observed_rows": 9,
+    "not_reached_or_interrupted": 6,
+    "sft_candidates": 0
+  }
+}

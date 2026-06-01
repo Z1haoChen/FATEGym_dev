@@ -1,0 +1,52 @@
+{
+  "purpose": "Minimal tau2-same-rubric acceptance before 1200 trajectory rollout",
+  "non_negotiable_acceptance": [
+    "FATEGym-owned task/tool-response/verifier content may differ from official tau2bench, but tool schemas and tool-call shapes must match native tau2 domains unless routed through the FATEGym world backend.",
+    "Reward=0 is acceptable only when tau2 would also judge the trajectory wrong: missed required write/read, wrong DB state, missing required communication, unsupported policy action, or provider/runtime issue.",
+    "Reward=0 is not acceptable when a semantically correct trajectory is failed because user-sim lacks required facts, surface contradicts golden action, tool response induces impossible search loops, or verifier target is non-tau2-like.",
+    "Trajectory shape must remain native tau2 half-duplex: assistant greeting, user progressive disclosure, one tool call at a time, explicit confirmation before writes, final user stop/transfer or normal task completion."
+  ],
+  "test_items": [
+    {
+      "id": "T1_tool_schema_parity",
+      "method": "inspect native vs fategym tool classes",
+      "accept": "same tool names and signatures for airline/retail/telecom"
+    },
+    {
+      "id": "T2_static_golden",
+      "method": "compile_validate_150 + golden_per_seed + native sanity-no-nl",
+      "accept": "150/150 compile and golden pass"
+    },
+    {
+      "id": "T3_user_surface_closure",
+      "method": "per-task closure audit over 150, with airline deep rules for DOB/cancel reason/target flight/cabin/baggage",
+      "accept": "risk_count=0"
+    },
+    {
+      "id": "T4_predefined_manual_ledger",
+      "method": "one-by-one 150 task ledger using quality/alignment/hygiene/closure outputs",
+      "accept": "blocker=0; only soft length/action-distance risks allowed"
+    },
+    {
+      "id": "T5_trajectory_shape_live",
+      "method": "native tau2 UI targeted rerun on 10 repaired airline high-risk tasks",
+      "accept": "no task_setting_error pattern: no missing DOB loops, no open-ended date-search loops, no tool-contract irrelevant options"
+    },
+    {
+      "id": "T6_clean_export",
+      "method": "reward=1 SFT export audit after targeted run",
+      "accept": "no natural-language internal ID leakage; structured tool IDs allowed only in tool calls"
+    },
+    {
+      "id": "T7_1200_go_no_go",
+      "method": "review failures from targeted run",
+      "accept": "failures are model_error or provider_runtime; any task_setting_error blocks 1200 until fixed"
+    }
+  ],
+  "current_artifacts": {
+    "tool_schema_parity": "Task_generator/data/output/fategym_native_tool_schema_parity.json",
+    "manual_150_ledger": "Task_generator/data/output/predefined_150_tau2_same_rubric_manual_review.json",
+    "airline_closure_audit": "Task_generator/data/output/airline_human_closure_audit.json",
+    "targeted_run_prefix": "fategym_airline_targeted_repair_qwen36_p1_ui_20260527_1415"
+  }
+}

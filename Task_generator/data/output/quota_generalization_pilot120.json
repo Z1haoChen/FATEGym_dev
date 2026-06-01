@@ -1,0 +1,13 @@
+{
+  "by_domain": {
+    "airline": 40,
+    "retail": 40,
+    "telecom": 40
+  },
+  "checked_failure_patterns": 85,
+  "findings": [],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_pilot_tasks_120.jsonl",
+  "known_info_internal_leak_count": 0,
+  "total_tasks": 120,
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "asset_source": "v06_latest_retail_hard30_validation",
+  "by_domain": {
+    "fategym-retail": {
+      "failed": 0,
+      "passed_reward1": 30,
+      "reward1_rate": 1.0,
+      "total": 30
+    }
+  },
+  "failed": 0,
+  "failed_rows": [],
+  "failure_by_family": {},
+  "failure_reasons": {},
+  "failure_types": {},
+  "manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_internal_manifest_1200_evo0.jsonl",
+  "passed_reward1": 30,
+  "predefined_manifest": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "prefix": "fategym_v06_retail_hard30_qwen36_p30_20260527_2239",
+  "reward1_rate": 1.0,
+  "total_rows": 30
+}

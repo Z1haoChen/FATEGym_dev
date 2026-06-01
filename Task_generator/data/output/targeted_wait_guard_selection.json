@@ -1,0 +1,42 @@
+{
+  "input": "Task_generator/data/output/v04_one_per_seed_150.jsonl",
+  "mode": "targeted-wait-guard-regression",
+  "total": 5,
+  "by_domain": {
+    "fategym-retail": 3,
+    "fategym-airline": 2,
+    "fategym-telecom": 0
+  },
+  "task_id_files": {
+    "fategym-retail": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_targeted_wait_guard_fategym-retail_task_ids.txt",
+    "fategym-airline": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_targeted_wait_guard_fategym-airline_task_ids.txt",
+    "fategym-telecom": "/root/autodl-tmp/FATEGym_v1/data/sft/selections/fategym_targeted_wait_guard_fategym-telecom_task_ids.txt"
+  },
+  "selected": [
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_search_onestop_then_update",
+      "reason": "coverage120 user_sim_prompt_issue regression"
+    },
+    {
+      "domain": "airline",
+      "task_id": "fg_airline_evo0_terminal_write_stop",
+      "reason": "clean export hidden-marker false-positive regression"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_profile_then_items",
+      "reason": "coverage120 user_sim_prompt_issue regression"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_hw_retail_reason_branch_a",
+      "reason": "coverage120 user_sim_prompt_issue regression"
+    },
+    {
+      "domain": "retail",
+      "task_id": "fg_retail_evo0_missing_tool_family",
+      "reason": "coverage120 user_sim_prompt_issue regression"
+    }
+  ]
+}

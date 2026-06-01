@@ -1,0 +1,40 @@
+{
+  "by_domain": {
+    "airline": 40,
+    "retail": 40,
+    "telecom": 40
+  },
+  "by_reason": {
+    "telecom_mobile_data_without_speed_assertion": 4
+  },
+  "error_count": 0,
+  "finding_count": 4,
+  "findings": [
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000003_telecom_telecom_roaming_abroad_enable"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000043_telecom_telecom_device_data_toggle"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000002_telecom_telecom_airplane_mode_recovery"
+    },
+    {
+      "domain": "telecom",
+      "reason": "telecom_mobile_data_without_speed_assertion",
+      "severity": "warn",
+      "task_id": "fgiso_v06_000004_telecom_telecom_roaming_abroad_enable"
+    }
+  ],
+  "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_pilot_tasks_120.jsonl",
+  "total_tasks": 120
+}

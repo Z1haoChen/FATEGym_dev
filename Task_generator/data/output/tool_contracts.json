@@ -1,0 +1,62 @@
+{
+  "failures": [],
+  "rows": [
+    {
+      "agent_tools": {
+        "extra": [],
+        "fategym_count": 16,
+        "missing": [],
+        "native_count": 16,
+        "signature_mismatch": [],
+        "type_mismatch": []
+      },
+      "fategym_domain": "fategym-retail",
+      "native_domain": "retail",
+      "user_tools": {
+        "extra": [],
+        "fategym_count": 0,
+        "missing": [],
+        "native_count": 0,
+        "signature_mismatch": []
+      }
+    },
+    {
+      "agent_tools": {
+        "extra": [],
+        "fategym_count": 14,
+        "missing": [],
+        "native_count": 14,
+        "signature_mismatch": [],
+        "type_mismatch": []
+      },
+      "fategym_domain": "fategym-airline",
+      "native_domain": "airline",
+      "user_tools": {
+        "extra": [],
+        "fategym_count": 0,
+        "missing": [],
+        "native_count": 0,
+        "signature_mismatch": []
+      }
+    },
+    {
+      "agent_tools": {
+        "extra": [],
+        "fategym_count": 13,
+        "missing": [],
+        "native_count": 13,
+        "signature_mismatch": [],
+        "type_mismatch": []
+      },
+      "fategym_domain": "fategym-telecom",
+      "native_domain": "telecom",
+      "user_tools": {
+        "extra": [],
+        "fategym_count": 30,
+        "missing": [],
+        "native_count": 30,
+        "signature_mismatch": []
+      }
+    }
+  ]
+}

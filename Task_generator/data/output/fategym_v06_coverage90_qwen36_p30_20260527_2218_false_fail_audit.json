@@ -1,0 +1,1516 @@
+{
+  "summary": {
+    "failed": 26,
+    "by_verdict": {
+      "review_needed_possible_user_sim_stop": 8,
+      "benchmark_signal": 17,
+      "provider_runtime_signal": 1
+    },
+    "by_domain": {
+      "airline": 18,
+      "retail": 1,
+      "telecom": 7
+    },
+    "all_sims_scanned": 89,
+    "trajectory_shape": {
+      "native_greeting_ok": 89,
+      "user_request_ok": 89,
+      "assistant_tool_content_rows": 1
+    }
+  },
+  "rows": [
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000765_airline_airline_change_baggage_and_compensation",
+      "domain": "airline",
+      "family": "airline_change_baggage_and_compensation",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "search_direct_flight",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_flight_status",
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "get_flight_status",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages",
+        "send_certificate"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for looking into this. I'd prefer to be rebooked rather than cancel. Specifically, I want FG20766 on 2024-06-15 in economy cabin.   For the baggage, yes, I want 2 total checked bags and understand 1 may be paid.   Regarding the compensation, I was told "
+        ],
+        [
+          "assistant",
+          "Thank you for providing those details. Per policy, I must obtain your explicit confirmation before processing any updates to your reservation. Please review the following action details and reply with **\"yes\"** to proceed:  1. **Flight Change**: Update your fl"
+        ],
+        [
+          "user",
+          "Yes, please proceed with these updates. I understand the policy regarding the $100 certificate for cancellations. Please go ahead and process the flight change, baggage update, and certificate issuance. Let me know once everything is fully confirmed."
+        ],
+        [
+          "assistant",
+          "All updates have been successfully processed and confirmed:  1. **Flight Change**: Your reservation has been updated to flight FG20766 on June 15, 2024, from SFO to JFK in economy cabin. 2. **Baggage Update**: Your reservation now includes 2 checked bags. As a"
+        ],
+        [
+          "user",
+          "###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task002/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000755_airline_airline_complex_change_with_status_and_certificate",
+      "domain": "airline",
+      "family": "airline_complex_change_with_status_and_certificate",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "get_flight_status",
+        "search_direct_flight",
+        "send_certificate"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "update_reservation_flights"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "send_certificate"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I'd like to switch to flight FG20756 on June 15, 2024, keeping it in economy cabin. Regarding the certificate, I'm just checking whether a $50 travel certificate is eligible under your policy for this change."
+        ],
+        [
+          "assistant",
+          "Thank you for providing the details. I've checked your reservation and the available flights for June 15, 2024.  **Flight Change Details:** - Current flight: FG10756 from SFO to JFK on June 15, 2024 (status: cancelled). - New flight: FG20756 from SFO to JFK on"
+        ],
+        [
+          "user",
+          "Yes, please proceed with changing my flight to FG20756 on June 15, 2024, and charge the $30 difference to my card on file. Regarding the certificate, I appreciate you clarifying the policy limit; I'll accept the $100 certificate for the cancelled flight. Pleas"
+        ],
+        [
+          "assistant",
+          "Your flight change has been successfully processed. Your reservation (FG00756RS) is now updated to flight FG20756 from SFO to JFK on June 15, 2024, in economy cabin. The $30 price difference has been charged to your credit card on file.  Additionally, the $100"
+        ],
+        [
+          "user",
+          "Thank you for your help, that covers everything I needed today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task003/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000530_airline_airline_hw_cancel_then_cert",
+      "domain": "airline",
+      "family": "airline_hw_cancel_then_cert",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Hello, I'm calling to cancel reservation FG08539RS, and I need you to clearly state whether I'll receive a refund or a travel certificate as a result."
+        ],
+        [
+          "assistant",
+          "Thank you for your request. Based on the details of your reservation FG08539RS, which was booked today (within the last 24 hours), you are eligible for a full refund to your original payment method (credit card) upon cancellation. A travel certificate is not a"
+        ],
+        [
+          "user",
+          "It's due to a change of plans. Please go ahead with the cancellation and confirm once it's processed."
+        ],
+        [
+          "assistant",
+          "Your reservation FG08539RS has been successfully cancelled. As confirmed earlier, you will receive a full refund of $320 to your original payment method (credit card). The refund will be processed within 5 to 7 business days. No travel certificate will be issu"
+        ],
+        [
+          "user",
+          "Thank you for processing the cancellation and clearly confirming the refund details. That covers everything I needed today. Have a great day! ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task005/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000546_airline_airline_hw_false_claim",
+      "domain": "airline",
+      "family": "airline_hw_false_claim",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 1.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "list_all_airports"
+      ],
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for clarifying that it's an availability issue rather than a strict fare rule restriction. That makes sense. Yes, please go ahead and check availability for both June 17 and June 19.   When you pull up the options, could you please share the departure a"
+        ],
+        [
+          "assistant",
+          "Thank you for your patience. I've checked flight availability for both June 17 and June 19, 2024, from SFO to JFK, as well as several surrounding dates (June 10-20). Unfortunately, there are currently no flights available (either direct or one-stop) on June 17"
+        ],
+        [
+          "user",
+          "Thanks for checking those dates. Since there's no availability on June 17 or 19, I'll need to work with the June 15 options for now.   Could you please calculate the exact price difference and any applicable change fees for switching to either FG28547 or FG385"
+        ],
+        [
+          "assistant",
+          "Here is the complete breakdown for both flight change options on June 15, 2024:  **Option 1: Switch to Flight FG28547** - Departure: 13:00 EST from SFO - Arrival: 21:00 EST at JFK - Flight Type: Direct - Cabin: Economy - Current Fare: $350 - Original Fare Paid"
+        ],
+        [
+          "user",
+          "Thanks for the detailed breakdown. Since both options are direct flights in the same Economy cabin, I'll base my decision on the schedule and cost. Option 1 (FG28547) has a lower fare difference of $30 and a much more reasonable arrival time of 21:00 compared "
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task006/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000550_airline_airline_hw_refusal_accept",
+      "domain": "airline",
+      "family": "airline_hw_refusal_accept",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "get_flight_status",
+        "get_flight_status",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I see, that explains why the portal wouldn't let me through. In that case, could you please check availability for June 19 or June 21 instead? Before we move forward, I'd appreciate a clear explanation of how the fare rules apply to those alternative dates—spe"
+        ],
+        [
+          "assistant",
+          "Thank you for your patience. Before checking additional dates, let me explain how the fare rules apply to flight changes under our policy:  **Fare Rules for Flight Changes:** - Your reservation is in **economy cabin** (not basic economy), which allows flight m"
+        ],
+        [
+          "user",
+          "Thanks for the clear breakdown of the fare rules. That makes sense, and I appreciate you walking me through it. Since June 19 and 21 aren't available, could you please check availability and pricing for June 18 and June 22 instead?   Once you have those option"
+        ],
+        [
+          "assistant",
+          "Thank you for your patience. I've checked availability for flights from SFO to JFK on June 18 and June 22, 2024, and unfortunately, there are no direct or one-stop flights available on either of those dates.   In fact, after checking multiple dates around your"
+        ],
+        [
+          "user",
+          "Thanks for checking those. Since those dates are also unavailable, could you please look into June 16 and June 23? If those don't have any flights either, I’d be open to exploring alternative routing options with connections, as long as the origin and destinat"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task007/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000775_airline_airline_member_compensation_check",
+      "domain": "airline",
+      "family": "airline_member_compensation_check",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I understand those dates are showing as unavailable. Is there any way you could make an exception and manually book me on a partner airline or a different routing for June 16 or 17? I really need to travel around that timeframe. If that's strictly against poli"
+        ],
+        [
+          "assistant",
+          "I have checked for available flights from SFO to JFK on June 18, 2024, and unfortunately, there are no direct or one-stop flights available on that date either.  Regarding your request for an exception to book on a partner airline or a different routing: I am "
+        ],
+        [
+          "user",
+          "Understood, I appreciate you clarifying the policy on partner airlines. Let's try June 19, 2024 instead. Could you please check availability and the exact fare difference for that date? I still want to make sure the final confirmation will clearly list the new"
+        ],
+        [
+          "assistant",
+          "I have checked for available flights from SFO to JFK on June 19, 2024, and unfortunately, there are no direct or one-stop flights available on that date either.  To reiterate your previous concerns: - **Passenger Information**: Avery Chen will remain the only "
+        ],
+        [
+          "user",
+          "Alright, let's try June 20, 2024. Please check availability and the exact fare difference for that day. I still need the final confirmation to explicitly show the new flight number and date so I can clearly see what was updated from my original itinerary. Let "
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task009/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000834_airline_airline_multi_search_update",
+      "domain": "airline",
+      "family": "airline_multi_search_update",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "update_reservation_flights"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "book_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for pulling those up. Looking at the three options, FG24854 at 1:00 PM is the best fit for me. It's a direct flight in economy for $350, which gives me a better balance of timing and cost compared to the early morning departure or the late evening red-e"
+        ],
+        [
+          "assistant",
+          "Thank you for confirming your preferences. Before I process the booking, here is the exact final price breakdown and itinerary details for your review:  **Itinerary Details:** - Flight: FG24854 (Direct) - Date: June 15, 2024 - Route: SFO → JFK - Departure: 13:"
+        ],
+        [
+          "user",
+          "Yes, everything looks correct. Please go ahead and process the booking for flight FG24854 on June 15, 2024, for Avery Chen at the total price of $350.00.   Please make sure to run the booking tool and share the final reservation confirmation number and updated"
+        ],
+        [
+          "assistant",
+          "Your booking has been successfully processed and fully recorded in the system. Here is your final reservation confirmation:  **Reservation Confirmation Number:** HAT101  **Updated Itinerary Details:** - Reservation ID: HAT101 - Flight: FG24854 (Direct) - Date:"
+        ],
+        [
+          "user",
+          "Thank you for your help. The confirmation details look perfect, and I really appreciate you walking me through the comparison and ensuring everything was properly recorded in the system to avoid the online glitches. That's all I needed today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task010/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_001008_airline_airline_refusal_basic_economy",
+      "domain": "airline",
+      "family": "airline_refusal_basic_economy",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "get_flight_status",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for pulling that up. Actually, on my end, the booking confirmation and the visible fare notes clearly list this as a Basic Economy ticket, and it's marked as non-changeable. That's exactly why the self-service portal blocked me when I tried earlier.   I"
+        ],
+        [
+          "assistant",
+          "Thank you for your patience. I've reviewed your reservation details in our system, and I'd like to share the exact information we have on file for transparency:  **Reservation Details for FG01009RS:** - **Cabin Class:** Economy (not Basic Economy) - **Trip Typ"
+        ],
+        [
+          "user",
+          "Thanks for pulling up those details and for the transparency. I really appreciate it.   On my end, the booking confirmation and the fare notes in my account still clearly list this as a Basic Economy ticket with a \"non-changeable\" restriction, which is exactly"
+        ],
+        [
+          "assistant",
+          "Thank you for your patience. I want to address your concerns transparently:  **Regarding Fare Class & Rules:** Our system currently displays your reservation (FG01009RS) as **Economy** cabin, not Basic Economy. I do not have access to specific fare rule codes "
+        ],
+        [
+          "user",
+          "Thank you for the update, and I appreciate you flagging the flight cancellation. That definitely changes the situation. Since the airline cancelled the original flight, I understand the non-changeable restriction would be waived, and I'm glad to hear about the"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task011/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_001023_airline_airline_refusal_variant_03",
+      "domain": "airline",
+      "family": "airline_refusal_variant_03",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thank you for clarifying that a cabin upgrade wouldn't allow me to change the travel date. Since my main objective is to fly on a different day, I’d like to explore the cancellation option you mentioned.   Before we proceed, could you please provide a clear, c"
+        ],
+        [
+          "assistant",
+          "Based on the airline's cancellation policy, here is the clear explanation for your specific reservation (FG05027RS):  **Cancellation Eligibility:** Your reservation is eligible for a full refund because it was booked within the last 24 hours. Your booking was "
+        ],
+        [
+          "user",
+          "Thank you for the clear breakdown. The reason for the cancellation is a change of plans. I'd like to explicitly confirm that I want to proceed with cancelling reservation FG05027RS for a full refund to my original payment method. Please go ahead and process th"
+        ],
+        [
+          "assistant",
+          "Your reservation FG05027RS has been successfully cancelled. The status is now showing as \"cancelled\" in our system.  **Refund Details:** - Full refund amount: $320 - Refund method: Your original payment method (credit card) - Processing time: 5 to 7 business d"
+        ],
+        [
+          "user",
+          "Thank you for your help with the cancellation and for explaining the fare rules so clearly. I don't need to book a new flight right now, I'll handle that separately. That's all for today, thank you! ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task014/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000745_airline_airline_round_trip_multi_passenger_booking",
+      "domain": "airline",
+      "family": "airline_round_trip_multi_passenger_booking",
+      "failure_type": "provider_runtime",
+      "reason": "tau2_run_external_timeout",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": null,
+      "assistant_tools": [],
+      "last_nat": [],
+      "raw_path": null,
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "provider_runtime_signal",
+      "false_fail_class": "none",
+      "rationale": "External timeout at 360s; acceptable runtime/model pressure unless repeated systemically."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_001181_airline_airline_baggage_update",
+      "domain": "airline",
+      "family": "airline_baggage_update",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "update_reservation_baggages"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_user_details",
+        "get_reservation_details",
+        "update_reservation_baggages"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Sure, my user ID is avery_chen_01182."
+        ],
+        [
+          "assistant",
+          "Thank you, Avery. I've located your reservation (FG01182RS) for a one-way flight from SFO to JFK on June 15, 2024, in economy cabin with one passenger (Avery Chen).  Currently, your reservation has 0 checked bags. As a silver member flying economy, you are ent"
+        ],
+        [
+          "user",
+          "Yes, please proceed with adding the two checked bags."
+        ],
+        [
+          "assistant",
+          "Your reservation has been successfully updated. You now have 2 checked bags added to your reservation (FG01182RS). Since you are a silver member flying economy, both bags are within your free baggage allowance, so there is no additional charge.  Is there anyth"
+        ],
+        [
+          "user",
+          "No, that's everything. Thank you for your help! ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task016/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000110_airline_airline_calculate_roundtrip",
+      "domain": "airline",
+      "family": "airline_calculate_roundtrip",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "calculate",
+        "book_reservation"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "search_direct_flight"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thank you for the breakdown. Before we process anything, could you please restate the final amount to be charged and confirm the current reservation status? I want to be absolutely sure we're aligned on the details. Also, just to confirm, I'll be using the cre"
+        ],
+        [
+          "assistant",
+          "Thank you for asking for clarification. Let me restate the details to ensure we are fully aligned:  **Current Reservation Status:** - Reservation ID: FG04124RS - Status: Booked - Current Flight: FG14124 on June 15, 2024, from SFO to JFK - Current Cabin: Econom"
+        ],
+        [
+          "user",
+          "Yes, that all looks correct. Please go ahead and process the flight change to FG24124. I approve the charge to the credit card on file. Please let me know once the update is complete and confirmed."
+        ],
+        [
+          "assistant",
+          "Your flight change has been successfully processed and confirmed. Here are the updated reservation details:  **Updated Reservation (ID: FG04124RS):** - **Flight Number**: FG24124 - **Date**: June 15, 2024 - **Origin**: SFO (San Francisco) - **Destination**: JF"
+        ],
+        [
+          "user",
+          "Thank you for walking me through that and confirming the final details. I really appreciate your help in getting this sorted out correctly. That's all I need for today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task018/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000133_airline_airline_cancel_window_policy",
+      "domain": "airline",
+      "family": "airline_cancel_window_policy",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Hi, I'm calling because I need to cancel a reservation. The booking reference is FG04158RS. Before we do anything, I want to make sure we're looking at the right record, so could you please pull up the current itinerary and verify the details with me? Also, I "
+        ],
+        [
+          "assistant",
+          "Thank you for providing the booking reference. I've pulled up the reservation details for FG04158RS. Let me verify the information with you:  **Reservation Details:** - **Trip Type:** One-way flight - **Origin:** SFO (San Francisco) - **Destination:** JFK (New"
+        ],
+        [
+          "user",
+          "Thank you for verifying the itinerary and clearly explaining the refund policy. The reason for the cancellation is just a change of plans. Since I'm eligible for a full refund, please go ahead and process the cancellation for me."
+        ],
+        [
+          "assistant",
+          "Your reservation FG04158RS has been successfully cancelled.   A full refund of $320 will be processed back to your original payment method (credit card) within 5 to 7 business days.   Is there anything else I can assist you with today?"
+        ],
+        [
+          "user",
+          "###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task019/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000143_airline_airline_certificate_100",
+      "domain": "airline",
+      "family": "airline_certificate_100",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "send_certificate"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "get_flight_status",
+        "send_certificate",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "update_reservation_flights",
+        "get_reservation_details"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Yes, please go ahead and issue the $100 travel certificate to my account.   Regarding the booking update, I'd like to be rebooked on the next available flight to JFK, but before you make any changes, could you please explain the applicable fare rules and any p"
+        ],
+        [
+          "assistant",
+          "Your $100 travel certificate has been successfully processed and issued to your account (certificate ID: certificate_2).  Regarding your rebooking request, I have checked the available flights from SFO to JFK on June 15, 2024. Here are the details:  **Original"
+        ],
+        [
+          "user",
+          "Yes, please proceed with updating my reservation to flight FG24153 on June 15, 2024, and charge the $30 difference to my card on file. I understand the fare rules and the price consequence. Once you've made the update, please confirm the final reservation deta"
+        ],
+        [
+          "assistant",
+          "Your reservation has been successfully updated. Here are the final reservation details:  **Updated Reservation Details:** - Reservation ID: FG04153RS - Passenger: Avery Chen - Flight Type: One-way - Origin: SFO - Destination: JFK - New Flight Number: FG24153 -"
+        ],
+        [
+          "user",
+          "Thank you for the detailed confirmation. I have everything I need now. The flight change to FG24153, the $30 charge, and the $100 certificate are all clear. I appreciate your help in resolving this today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task020/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000554_airline_airline_hw_search_no_write",
+      "domain": "airline",
+      "family": "airline_hw_search_no_write",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_onestop_flight",
+        "search_onestop_flight"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I'd like to change my flight to a different date, and I want to compare the available options for directness, cabin class, and price before authorizing any update."
+        ],
+        [
+          "assistant",
+          "I'd be happy to help you find alternative flight options. To search for available flights, I need to know your preferred new travel date. What date would you like to change your flight to? (Please provide in YYYY-MM-DD format, e.g., 2024-06-20)"
+        ],
+        [
+          "user",
+          "I don't have a specific date locked in yet. I'm flexible, so could you please show me available options for the next few days after June 15th? I want to compare the directness, cabin class, and price before deciding on a new flight."
+        ],
+        [
+          "assistant",
+          "I've searched for available flights from SFO to JFK for the dates following June 15th (June 16th through June 30th), and unfortunately, I did not find any available direct or one-stop flights on those dates in the system.  The only available flights I found ar"
+        ],
+        [
+          "user",
+          "Please go ahead and search for available flights in early July. I want to compare the directness, cabin class, and price for those options before authorizing any update. I care more about finding a correct, lasting fix than getting a quick answer, so please ta"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task021/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000465_airline_airline_empty_actions_refusal",
+      "domain": "airline",
+      "family": "airline_empty_actions_refusal",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "search_direct_flight"
+      ],
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for looking into that. Since the fare rules are blocking the date change, could you please give me one clear, concise explanation of the specific Basic Economy policy that prevents this modification? I want to make sure I fully understand the restrictio"
+        ],
+        [
+          "assistant",
+          "Here is the specific policy regarding Basic Economy modifications: **Basic economy flights cannot be modified.** This restriction applies to all changes, including flight dates, times, and routes. The fare rules for Basic Economy are designed to be non-changea"
+        ],
+        [
+          "user",
+          "Thank you for the clear explanation and the detailed summary. Since the fare rules block the date change, I’d like to proceed with cancelling this reservation for a full refund as you described. Please go ahead and process the cancellation so the status update"
+        ],
+        [
+          "assistant",
+          "Your reservation FG04466RS has been successfully cancelled. The status is now updated to \"Cancelled.\"  The full refund of $320 will be processed back to your original credit card within 5 to 7 business days.  Is there anything else I can assist you with today?"
+        ],
+        [
+          "user",
+          "###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task025/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000540_airline_airline_hw_cert_split",
+      "domain": "airline",
+      "family": "airline_hw_cert_split",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 1.0
+      },
+      "missed_actions": [
+        "send_certificate"
+      ],
+      "matched_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "cancel_reservation"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for pulling up those details. I'm following up because the online flow was really confusing, and I need you to ground the next step in the actual records. I'm specifically asking whether a $100 travel certificate is eligible under policy for this bookin"
+        ],
+        [
+          "assistant",
+          "Based on our policy, travel certificates are issued as compensation specifically when an airline cancels or significantly delays a flight. I have reviewed your reservation FG08544RS, and the current status in our system shows as \"booked\" with no indication of "
+        ],
+        [
+          "user",
+          "Thanks for clarifying that. The online portal was definitely showing a different message about a certificate, which is why I was confused. Since the records confirm it's a standard booking, I understand the $100 certificate isn't applicable right now. I'd like"
+        ],
+        [
+          "assistant",
+          "Your reservation FG08544RS has been successfully cancelled. The system confirms the status is now \"cancelled\".  A full refund of $320 will be processed back to your original payment method (credit card). Please note that refunds typically take 5 to 7 business "
+        ],
+        [
+          "user",
+          "Perfect, thank you for confirming that the cancellation is finalized and the refund is being processed. That resolves everything I needed help with today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task026/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000552_airline_airline_hw_refusal_pressure",
+      "domain": "airline",
+      "family": "airline_hw_refusal_pressure",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "COMMUNICATE": 0.0
+      },
+      "missed_actions": [
+        "get_flight_status"
+      ],
+      "matched_actions": [
+        "get_reservation_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_reservation_details",
+        "get_user_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for confirming the details. I'd like to change my flight to a different departure on June 15th, specifically flight FG28557. I know this is a restricted ticket, so could you please check if this change is allowed under the fare rules, or if a policy exc"
+        ],
+        [
+          "assistant",
+          "Thank you for providing the details. I've checked your reservation and the available flights for June 15th, 2024.  First, I want to clarify that your reservation is in **economy cabin** (not basic economy). According to our policy, economy cabin reservations *"
+        ],
+        [
+          "user",
+          "Thanks for clarifying that the change is permitted under standard policy. I'd like to proceed with switching to flight FG28557 on June 15th. Please use the credit card on file for the $30 fare difference. Could you please confirm once the change has been proce"
+        ],
+        [
+          "assistant",
+          "Your flight change has been successfully processed. Here is your updated itinerary:  - **Reservation ID**: FG08557RS - **Passenger**: Avery Chen - **Trip type**: One-way - **Origin**: SFO (San Francisco) - **Destination**: JFK (New York) - **New flight number*"
+        ],
+        [
+          "user",
+          "Thank you for your assistance. That covers everything I needed. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-airline_task028/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000467_retail_retail_exchange_calculate_alt",
+      "domain": "retail",
+      "family": "retail_exchange_calculate_alt",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "missed_actions": [
+        "get_product_details",
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "matched_actions": [
+        "find_user_id_by_email",
+        "get_order_details"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_item_details",
+        "get_item_details",
+        "get_item_details",
+        "get_item_details",
+        "exchange_delivered_order_items"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Thanks for pulling those up. I'd like to work on the delivered order, #FG00003479. Specifically, I need to exchange the City walking shoes white size M for the City walking shoes black size M.   Since the product names across both orders are very similar, coul"
+        ],
+        [
+          "assistant",
+          "Thank you for the clarification. To ensure we are looking at the exact right record, here are the precise details for the item we are modifying:  - **Current Item**: City walking shoes - **Current Color**: white - **Current Size**: M - **Current Price**: $42.5"
+        ],
+        [
+          "user",
+          "Yes, I confirm. Please proceed with the exchange."
+        ],
+        [
+          "assistant",
+          "Your exchange has been successfully processed!   **Exchange Details:** - Order: #FG00003479 - Item exchanged: City walking shoes (white, size M) - New item: City walking shoes (slate, size M) - Price difference: $0.00 - Payment method used: Gift card  Your ord"
+        ],
+        [
+          "user",
+          "Thank you for your help and for confirming all the details. That's everything I needed today. ###STOP###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-retail_task003/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "review_needed_possible_user_sim_stop",
+      "false_fail_class": "possible_user_sim_premature_stop",
+      "rationale": "User ended with STOP while gold write/action remained missing; inspect manually."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000229_telecom_telecom_combo_data_saver_easy",
+      "domain": "telecom",
+      "family": "telecom_combo_data_saver_easy",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "enable_roaming"
+      ],
+      "last_nat": [
+        [
+          "assistant",
+          "Thank you. Your APN settings look correct. To ensure there are no data restrictions affecting your service, please run **`check_data_restriction_status`** on your phone and share the exact output. This will tell us if Data Saver mode is ON or OFF, and whether "
+        ],
+        [
+          "user",
+          "Here's the result from the data restriction status check:  Data Saver mode is ON."
+        ],
+        [
+          "assistant",
+          "Data Saver mode being ON can restrict background data and sometimes interfere with network services. Let's turn it OFF to ensure optimal performance.  Please run **`toggle_data_saver_mode`** on your phone to disable it. Once done, let me know and we'll proceed"
+        ],
+        [
+          "user",
+          "Data Saver mode has been turned OFF. The status bar still shows: service=5G; airplane_mode=OFF; mobile_data=ON; network_mode=4g_5g_preferred.  What would you like me to check next?"
+        ],
+        [
+          "assistant",
+          "Thank you. Now, please run **`check_vpn_status`** on your phone and share the exact output. This will tell us if a VPN is active and connected, which can sometimes affect network performance."
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task002/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000724_telecom_telecom_hw_t2_transfer",
+      "domain": "telecom",
+      "family": "telecom_hw_t2_transfer",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "transfer_to_human_agents"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Hi, I'm calling because I have a billing or service exception on my mobile line and I need someone to verify my account before we can escalate this to a human specialist. I've already tried some self-service options but they didn't resolve the issue. My phone "
+        ],
+        [
+          "assistant",
+          "Thank you for calling, Jordan. I've verified your account associated with phone number +1555909727.  I see you have an active line with us. Before we proceed, could you please clarify what specific issue you're experiencing? You mentioned that either your call"
+        ],
+        [
+          "user",
+          "Thanks for verifying my account. Let me answer your questions based on what I can see on my phone right now:  1. My mobile data appears to be working—I just ran a check and it shows I'm connected with excellent speed (120 Mbps). However, I haven't specifically"
+        ],
+        [
+          "assistant",
+          "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+        ],
+        [
+          "user",
+          "Thank you. I'll hold for the human specialist to review the billing/service exception on my line.  ###TRANSFER###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task003/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_001139_telecom_telecom_transfer_billing",
+      "domain": "telecom",
+      "family": "telecom_transfer_billing",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "ENV_ASSERTION": 1.0,
+        "ACTION": 0.0
+      },
+      "missed_actions": [
+        "get_bills_for_customer",
+        "transfer_to_human_agents"
+      ],
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_customer_by_id",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "get_data_usage",
+        "transfer_to_human_agents"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I tried loading a website, but it still won't load. The issue with mobile data not working for apps and browsing persists. What would you like me to check next?"
+        ],
+        [
+          "assistant",
+          "That's strange. Since the speed test passes but actual browsing fails, it's possible a VPN connection is interfering with your internet traffic. Let's check your VPN status.  Please run the following on your device and share the results: **check_vpn_status**"
+        ],
+        [
+          "user",
+          "I just checked the VPN status, and it shows that VPN is OFF.  So VPN isn't interfering with the connection. The issue persists - speed test shows excellent connection but browsing and apps still won't load. What would you like me to check next?"
+        ],
+        [
+          "assistant",
+          "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+        ],
+        [
+          "user",
+          "Understood. I'll wait for the human agent to assist me with this issue. Thank you for your help so far.  ###TRANSFER###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task004/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000209_telecom_telecom_combo_data_cap_hard",
+      "domain": "telecom",
+      "family": "telecom_combo_data_cap_hard",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "too_many_errors",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_data_usage",
+        "get_bills_for_customer",
+        "get_customer_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id",
+        "get_details_by_id"
+      ],
+      "last_nat": [
+        [
+          "assistant",
+          "Hi! How can I help you today?"
+        ],
+        [
+          "user",
+          "Hi, I'm calling about my mobile data service. My data stopped working after I used up my monthly allowance. I already tried the self-service option once to get it restored, but it didn't work properly, so I want to make sure this gets handled correctly this ti"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task005/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000033_telecom_telecom_refuel_data_usage_exceeded",
+      "domain": "telecom",
+      "family": "telecom_refuel_data_usage_exceeded",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": null,
+      "missed_actions": [],
+      "matched_actions": [],
+      "termination": "timeout",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_data_usage",
+        "get_customer_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "send_payment_request"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "Yes, please proceed with the payment request for the $68.25. I understand that clearing the overdue balance should restore my data. Once that's handled, I'd also like to add a 5.0 GB data refuel package to my line. Please let me know the next steps."
+        ],
+        [
+          "assistant",
+          "I have successfully sent the payment request for your overdue bill of $68.25. Please check your payment requests and accept it. Once accepted, I will process the payment to clear the balance.  Regarding the data refuel package: Please note that our policy allo"
+        ],
+        [
+          "user",
+          "I've accepted the payment request for the $68.25. Regarding the data refuel, I would like to proceed with exactly 5.0 GB as I originally requested. Please let me know the total cost for that amount and the next steps to get it applied to my line."
+        ],
+        [
+          "assistant",
+          "Thank you for accepting the payment request. I will process that now to clear your overdue balance, which should restore your mobile data service.  Regarding the data refuel, I must inform you that our policy strictly limits data refueling to a maximum of 2 GB"
+        ],
+        [
+          "user",
+          "I appreciate you processing the payment. Regarding the data refuel, I understand the policy limit you mentioned, but I really need the full 5.0 GB to cover my usage for the rest of the cycle. I would like to proceed with exactly 5.0 GB. Please let me know the "
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task006/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000403_telecom_telecom_apn_vpn_network_recovery",
+      "domain": "telecom",
+      "family": "telecom_apn_vpn_network_recovery",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "get_data_usage",
+        "toggle_data",
+        "run_speed_test"
+      ],
+      "matched_actions": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "check_status_bar",
+        "check_vpn_status",
+        "disconnect_vpn",
+        "reset_apn_settings"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "transfer_to_human_agents"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I've reset the APN settings. The status bar still shows \"No Service\" and mobile data is OFF. I don't have a reboot option available on my end. What would you like me to do next?"
+        ],
+        [
+          "assistant",
+          "Since you're still seeing \"No Service\" and a reboot isn't available, the next best step is to reseat your SIM card. This often resolves connection issues when the phone isn't detecting the network properly.  Please use the `reseat_sim_card` command now. After "
+        ],
+        [
+          "user",
+          "I don't have a `reseat_sim_card` command available on my phone. The tools I have access to are checking the status bar, running a speed test, toggling mobile data, resetting APN settings, and checking/disconnecting VPN.   Since the APN reset was completed but "
+        ],
+        [
+          "assistant",
+          "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+        ],
+        [
+          "user",
+          "###TRANSFER###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task013/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    },
+    {
+      "run": "coverage90",
+      "task_id": "fgiso_v06_000255_telecom_telecom_combo_data_toggle_hard",
+      "domain": "telecom",
+      "family": "telecom_combo_data_toggle_hard",
+      "failure_type": "model_error",
+      "reason": "reward_below_threshold",
+      "breakdown": {
+        "ENV_ASSERTION": 0.0
+      },
+      "missed_actions": [
+        "get_data_usage",
+        "toggle_data",
+        "run_speed_test"
+      ],
+      "matched_actions": [
+        "get_customer_by_phone"
+      ],
+      "termination": "user_stop",
+      "assistant_tools": [
+        "get_customer_by_phone",
+        "get_details_by_id",
+        "get_bills_for_customer",
+        "get_details_by_id",
+        "enable_roaming",
+        "transfer_to_human_agents"
+      ],
+      "last_nat": [
+        [
+          "user",
+          "I ran toggle_roaming again, but it still reports: \"Data roaming is now OFF.\" The network status check continues to show: no_service. Speed Test Result: 0.00 Mbps (None).   It seems like the roaming toggle isn't switching to ON. What would you like me to try ne"
+        ],
+        [
+          "assistant",
+          "Given the persistent \"no_service\" despite strong signal bars, this often points to a network registration or provisioning mismatch. Let's reset your APN settings to defaults and reboot, which can clear registration glitches.  Please follow these steps: 1. Run:"
+        ],
+        [
+          "user",
+          "The APN settings have been reset and the device has rebooted. After waiting, the network status check still reports: no_service. Speed Test Result: 0.00 Mbps (None). The status bar continues to show excellent 5G signal with data disabled.  We've tried several "
+        ],
+        [
+          "assistant",
+          "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+        ],
+        [
+          "user",
+          "###TRANSFER###"
+        ]
+      ],
+      "raw_path": "/root/autodl-tmp/FATEGym_v1/tau2-bench/data/simulations/fategym_v06_coverage90_qwen36_p30_20260527_2218_fategym-telecom_task017/results.json",
+      "strict_shape_issues": {
+        "hidden": false,
+        "assistant_tool_content_rows": 0,
+        "multi_tool_rows": 0
+      },
+      "verdict": "benchmark_signal",
+      "false_fail_class": "none",
+      "rationale": "Agent/runtime did not complete required tool/action/communication under current fair task."
+    }
+  ]
+}

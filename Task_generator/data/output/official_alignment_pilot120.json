@@ -1,0 +1,3182 @@
+{
+  "rows": [
+    {
+      "action_delta": 4,
+      "action_len": 5,
+      "capabilities": [
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.145,
+      "task_id": "fgiso_v06_000001_telecom_telecom_airplane_mode_recovery",
+      "visible_len": 972,
+      "visible_length_ratio": 0.618
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.215,
+      "task_id": "fgiso_v06_000056_retail_retail_hw_multi_pending",
+      "visible_len": 893,
+      "visible_length_ratio": 1.9
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.306,
+      "task_id": "fgiso_v06_000009_airline_airline_cabin_upgrade_with_fee",
+      "visible_len": 774,
+      "visible_length_ratio": 0.884
+    },
+    {
+      "action_delta": 3,
+      "action_len": 5,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.139,
+      "task_id": "fgiso_v06_000003_telecom_telecom_roaming_abroad_enable",
+      "visible_len": 1015,
+      "visible_length_ratio": 0.663
+    },
+    {
+      "action_delta": -4,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "49",
+      "nearest_visible_len": 427,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.232,
+      "task_id": "fgiso_v06_000076_retail_retail_multi_item_exchange_same_product",
+      "visible_len": 973,
+      "visible_length_ratio": 2.279
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "cancel",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "cancel"
+      ],
+      "nearest_official_id": "1",
+      "nearest_visible_len": 667,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.327,
+      "task_id": "fgiso_v06_000013_airline_airline_cancel_window_policy",
+      "visible_len": 756,
+      "visible_length_ratio": 1.133
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.157,
+      "task_id": "fgiso_v06_000025_telecom_telecom_combo_mms_apn_easy",
+      "visible_len": 1120,
+      "visible_length_ratio": 0.72
+    },
+    {
+      "action_delta": -8,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.256,
+      "task_id": "fgiso_v06_000078_retail_retail_multi_read_cancel",
+      "visible_len": 879,
+      "visible_length_ratio": 1.238
+    },
+    {
+      "action_delta": 2,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.196,
+      "task_id": "fgiso_v06_000066_airline_airline_round_trip_multi_passenger_booking",
+      "visible_len": 764,
+      "visible_length_ratio": 0.885
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|break_apn_mms_setting[PERSONA:Easy]",
+      "nearest_visible_len": 2237,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.135,
+      "task_id": "fgiso_v06_000027_telecom_telecom_combo_mms_apn_hard",
+      "visible_len": 1203,
+      "visible_length_ratio": 0.538
+    },
+    {
+      "action_delta": -1,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.225,
+      "task_id": "fgiso_v06_000081_retail_retail_pending_item_and_address_update",
+      "visible_len": 944,
+      "visible_length_ratio": 2.155
+    },
+    {
+      "action_delta": -13,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.24,
+      "task_id": "fgiso_v06_000068_airline_airline_complex_change_with_status_and_certificate",
+      "visible_len": 808,
+      "visible_length_ratio": 0.922
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.154,
+      "task_id": "fgiso_v06_000029_telecom_telecom_combo_mms_apn_none",
+      "visible_len": 1099,
+      "visible_length_ratio": 0.698
+    },
+    {
+      "action_delta": -3,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.233,
+      "task_id": "fgiso_v06_000090_retail_retail_modify_pending_items",
+      "visible_len": 838,
+      "visible_length_ratio": 1.913
+    },
+    {
+      "action_delta": 2,
+      "action_len": 7,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "fare_policy"
+      ],
+      "nearest_official_id": "33",
+      "nearest_visible_len": 1264,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.215,
+      "task_id": "fgiso_v06_000070_airline_airline_change_baggage_and_compensation",
+      "visible_len": 783,
+      "visible_length_ratio": 0.619
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.162,
+      "task_id": "fgiso_v06_000031_telecom_telecom_combo_mms_permission_easy",
+      "visible_len": 1144,
+      "visible_length_ratio": 0.735
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.181,
+      "task_id": "fgiso_v06_000092_retail_retail_pending_items_no_product",
+      "visible_len": 797,
+      "visible_length_ratio": 1.82
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.193,
+      "task_id": "fgiso_v06_000072_airline_airline_member_compensation_check",
+      "visible_len": 773,
+      "visible_length_ratio": 0.936
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.169,
+      "task_id": "fgiso_v06_000033_telecom_telecom_combo_mms_permission_hard",
+      "visible_len": 1189,
+      "visible_length_ratio": 0.764
+    },
+    {
+      "action_delta": -2,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.264,
+      "task_id": "fgiso_v06_000094_retail_retail_pending_items_single",
+      "visible_len": 810,
+      "visible_length_ratio": 1.849
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.223,
+      "task_id": "fgiso_v06_000083_airline_airline_origin_destination_policy_stop",
+      "visible_len": 768,
+      "visible_length_ratio": 1.209
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.151,
+      "task_id": "fgiso_v06_000035_telecom_telecom_combo_mms_permission_none",
+      "visible_len": 1112,
+      "visible_length_ratio": 0.715
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "60",
+      "nearest_visible_len": 424,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.252,
+      "task_id": "fgiso_v06_000097_retail_retail_product_modify_items",
+      "visible_len": 839,
+      "visible_length_ratio": 1.979
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 346,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.324,
+      "task_id": "fgiso_v06_000086_airline_airline_passenger_update",
+      "visible_len": 746,
+      "visible_length_ratio": 2.156
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [
+        "visible_text_much_shorter"
+      ],
+      "similarity": 0.2,
+      "task_id": "fgiso_v06_000037_telecom_telecom_combo_roaming_easy",
+      "visible_len": 1132,
+      "visible_length_ratio": 0.425
+    },
+    {
+      "action_delta": 2,
+      "action_len": 8,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.23,
+      "task_id": "fgiso_v06_000109_retail_retail_partial_return_and_exchange",
+      "visible_len": 1215,
+      "visible_length_ratio": 2.596
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.264,
+      "task_id": "fgiso_v06_000099_airline_airline_book_reservation",
+      "visible_len": 704,
+      "visible_length_ratio": 0.816
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.193,
+      "task_id": "fgiso_v06_000039_telecom_telecom_combo_roaming_hard",
+      "visible_len": 1224,
+      "visible_length_ratio": 0.799
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.295,
+      "task_id": "fgiso_v06_000007_retail_retail_blocker_gift_limit",
+      "visible_len": 912,
+      "visible_length_ratio": 1.94
+    },
+    {
+      "action_delta": 0,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.318,
+      "task_id": "fgiso_v06_000107_airline_airline_short_change",
+      "visible_len": 706,
+      "visible_length_ratio": 1.112
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.202,
+      "task_id": "fgiso_v06_000041_telecom_telecom_combo_roaming_none",
+      "visible_len": 1109,
+      "visible_length_ratio": 0.724
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.217,
+      "task_id": "fgiso_v06_000011_retail_retail_calculate_return",
+      "visible_len": 820,
+      "visible_length_ratio": 2.204
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.236,
+      "task_id": "fgiso_v06_000111_airline_airline_split_payment_booking",
+      "visible_len": 860,
+      "visible_length_ratio": 0.997
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.085,
+      "task_id": "fgiso_v06_000043_telecom_telecom_device_data_toggle",
+      "visible_len": 976,
+      "visible_length_ratio": 0.637
+    },
+    {
+      "action_delta": -2,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.274,
+      "task_id": "fgiso_v06_000045_retail_retail_email_product_return",
+      "visible_len": 835,
+      "visible_length_ratio": 1.906
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.186,
+      "task_id": "fgiso_v06_000005_airline_airline_airports_search_book",
+      "visible_len": 820,
+      "visible_length_ratio": 0.95
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.126,
+      "task_id": "fgiso_v06_000060_telecom_telecom_hw_mms_apn",
+      "visible_len": 874,
+      "visible_length_ratio": 0.562
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "45",
+      "nearest_visible_len": 629,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.255,
+      "task_id": "fgiso_v06_000046_retail_retail_exchange_calculate_alt",
+      "visible_len": 828,
+      "visible_length_ratio": 1.316
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "fare_policy"
+      ],
+      "nearest_official_id": "33",
+      "nearest_visible_len": 1264,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.181,
+      "task_id": "fgiso_v06_000006_airline_airline_baggage_one_paid",
+      "visible_len": 747,
+      "visible_length_ratio": 0.591
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [
+        "visible_text_much_shorter"
+      ],
+      "similarity": 0.191,
+      "task_id": "fgiso_v06_000062_telecom_telecom_hw_roaming_combo",
+      "visible_len": 917,
+      "visible_length_ratio": 0.345
+    },
+    {
+      "action_delta": -3,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "27",
+      "nearest_visible_len": 391,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.165,
+      "task_id": "fgiso_v06_000047_retail_retail_exchange_no_calculate",
+      "visible_len": 826,
+      "visible_length_ratio": 2.113
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.27,
+      "task_id": "fgiso_v06_000008_airline_airline_book_insurance_yes",
+      "visible_len": 814,
+      "visible_length_ratio": 0.943
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.19,
+      "task_id": "fgiso_v06_000074_telecom_telecom_device_mms_apn",
+      "visible_len": 1078,
+      "visible_length_ratio": 0.693
+    },
+    {
+      "action_delta": -1,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.242,
+      "task_id": "fgiso_v06_000048_retail_retail_full_pending_write",
+      "visible_len": 811,
+      "visible_length_ratio": 1.852
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.314,
+      "task_id": "fgiso_v06_000010_airline_airline_cabin_upgrade_with_fee",
+      "visible_len": 729,
+      "visible_length_ratio": 0.832
+    },
+    {
+      "action_delta": 3,
+      "action_len": 5,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]airplane_mode_on|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 2004,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.161,
+      "task_id": "fgiso_v06_000002_telecom_telecom_airplane_mode_recovery",
+      "visible_len": 1064,
+      "visible_length_ratio": 0.531
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "58",
+      "nearest_visible_len": 686,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.22,
+      "task_id": "fgiso_v06_000053_retail_retail_hw_exchange_reason_v1",
+      "visible_len": 901,
+      "visible_length_ratio": 1.313
+    },
+    {
+      "action_delta": -8,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "cancel",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "passenger"
+      ],
+      "nearest_official_id": "42",
+      "nearest_visible_len": 1181,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.241,
+      "task_id": "fgiso_v06_000012_airline_airline_cancel_terminal",
+      "visible_len": 727,
+      "visible_length_ratio": 0.616
+    },
+    {
+      "action_delta": 3,
+      "action_len": 5,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_on[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.149,
+      "task_id": "fgiso_v06_000004_telecom_telecom_roaming_abroad_enable",
+      "visible_len": 976,
+      "visible_length_ratio": 0.637
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "45",
+      "nearest_visible_len": 629,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.273,
+      "task_id": "fgiso_v06_000054_retail_retail_hw_exchange_reason_v2",
+      "visible_len": 897,
+      "visible_length_ratio": 1.426
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.324,
+      "task_id": "fgiso_v06_000014_airline_airline_cancel_window_policy",
+      "visible_len": 758,
+      "visible_length_ratio": 0.918
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.151,
+      "task_id": "fgiso_v06_000017_telecom_telecom_combo_airplane_easy",
+      "visible_len": 1201,
+      "visible_length_ratio": 0.763
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "13",
+      "nearest_visible_len": 372,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.217,
+      "task_id": "fgiso_v06_000055_retail_retail_hw_list_then_return",
+      "visible_len": 932,
+      "visible_length_ratio": 2.505
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "36",
+      "nearest_visible_len": 616,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.167,
+      "task_id": "fgiso_v06_000015_airline_airline_certificate_100",
+      "visible_len": 820,
+      "visible_length_ratio": 1.331
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]airplane_mode_on|bad_network_preference[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.161,
+      "task_id": "fgiso_v06_000018_telecom_telecom_combo_airplane_hard",
+      "visible_len": 1208,
+      "visible_length_ratio": 0.776
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.221,
+      "task_id": "fgiso_v06_000057_retail_retail_hw_multi_pending",
+      "visible_len": 912,
+      "visible_length_ratio": 1.94
+    },
+    {
+      "action_delta": 1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate"
+      ],
+      "nearest_official_id": "27",
+      "nearest_visible_len": 508,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.184,
+      "task_id": "fgiso_v06_000016_airline_airline_certificate_50",
+      "visible_len": 776,
+      "visible_length_ratio": 1.528
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|data_usage_exceeded[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.141,
+      "task_id": "fgiso_v06_000019_telecom_telecom_combo_data_cap_easy",
+      "visible_len": 1129,
+      "visible_length_ratio": 0.726
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "14",
+      "nearest_visible_len": 313,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.312,
+      "task_id": "fgiso_v06_000058_retail_retail_hw_return_reason_v1",
+      "visible_len": 935,
+      "visible_length_ratio": 2.987
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.23,
+      "task_id": "fgiso_v06_000049_airline_airline_hw_baggage_fee",
+      "visible_len": 760,
+      "visible_length_ratio": 0.92
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]data_usage_exceeded[PERSONA:Easy]",
+      "nearest_visible_len": 2709,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.16,
+      "task_id": "fgiso_v06_000020_telecom_telecom_combo_data_cap_hard",
+      "visible_len": 1244,
+      "visible_length_ratio": 0.459
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "12",
+      "nearest_visible_len": 392,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.303,
+      "task_id": "fgiso_v06_000059_retail_retail_hw_transfer_policy",
+      "visible_len": 852,
+      "visible_length_ratio": 2.173
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.262,
+      "task_id": "fgiso_v06_000050_airline_airline_hw_book_insurance",
+      "visible_len": 776,
+      "visible_length_ratio": 0.899
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|data_usage_exceeded[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.134,
+      "task_id": "fgiso_v06_000021_telecom_telecom_combo_data_cap_none",
+      "visible_len": 1072,
+      "visible_length_ratio": 0.689
+    },
+    {
+      "action_delta": 0,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "29",
+      "nearest_visible_len": 714,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.212,
+      "task_id": "fgiso_v06_000065_retail_retail_list_products_exchange",
+      "visible_len": 812,
+      "visible_length_ratio": 1.137
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "7",
+      "nearest_visible_len": 597,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.204,
+      "task_id": "fgiso_v06_000051_airline_airline_hw_cancel_then_cert",
+      "visible_len": 740,
+      "visible_length_ratio": 1.24
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.089,
+      "task_id": "fgiso_v06_000022_telecom_telecom_combo_data_toggle_easy",
+      "visible_len": 1110,
+      "visible_length_ratio": 0.725
+    },
+    {
+      "action_delta": -4,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 10,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "49",
+      "nearest_visible_len": 427,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.227,
+      "task_id": "fgiso_v06_000077_retail_retail_multi_item_exchange_same_product",
+      "visible_len": 972,
+      "visible_length_ratio": 2.276
+    },
+    {
+      "action_delta": -3,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "7",
+      "nearest_visible_len": 597,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.227,
+      "task_id": "fgiso_v06_000052_airline_airline_hw_update_flights",
+      "visible_len": 767,
+      "visible_length_ratio": 1.285
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.101,
+      "task_id": "fgiso_v06_000023_telecom_telecom_combo_data_toggle_hard",
+      "visible_len": 1266,
+      "visible_length_ratio": 0.826
+    },
+    {
+      "action_delta": -8,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 12,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "nearest_official_id": "54",
+      "nearest_visible_len": 710,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.271,
+      "task_id": "fgiso_v06_000079_retail_retail_multi_read_cancel",
+      "visible_len": 895,
+      "visible_length_ratio": 1.261
+    },
+    {
+      "action_delta": 2,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.189,
+      "task_id": "fgiso_v06_000067_airline_airline_round_trip_multi_passenger_booking",
+      "visible_len": 784,
+      "visible_length_ratio": 0.908
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_enabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.097,
+      "task_id": "fgiso_v06_000024_telecom_telecom_combo_data_toggle_none",
+      "visible_len": 1063,
+      "visible_length_ratio": 0.694
+    },
+    {
+      "action_delta": -1,
+      "action_len": 6,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.225,
+      "task_id": "fgiso_v06_000082_retail_retail_pending_item_and_address_update",
+      "visible_len": 963,
+      "visible_length_ratio": 2.199
+    },
+    {
+      "action_delta": -13,
+      "action_len": 6,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.238,
+      "task_id": "fgiso_v06_000069_airline_airline_complex_change_with_status_and_certificate",
+      "visible_len": 800,
+      "visible_length_ratio": 0.913
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.157,
+      "task_id": "fgiso_v06_000026_telecom_telecom_combo_mms_apn_easy",
+      "visible_len": 1219,
+      "visible_length_ratio": 0.774
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.279,
+      "task_id": "fgiso_v06_000088_retail_retail_modify_pending_payment",
+      "visible_len": 760,
+      "visible_length_ratio": 1.364
+    },
+    {
+      "action_delta": 2,
+      "action_len": 7,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "fare_policy"
+      ],
+      "nearest_official_id": "33",
+      "nearest_visible_len": 1264,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.236,
+      "task_id": "fgiso_v06_000071_airline_airline_change_baggage_and_compensation",
+      "visible_len": 869,
+      "visible_length_ratio": 0.688
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.144,
+      "task_id": "fgiso_v06_000028_telecom_telecom_combo_mms_apn_hard",
+      "visible_len": 1164,
+      "visible_length_ratio": 0.748
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.224,
+      "task_id": "fgiso_v06_000089_retail_retail_payment_then_cancel",
+      "visible_len": 906,
+      "visible_length_ratio": 1.627
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.186,
+      "task_id": "fgiso_v06_000073_airline_airline_member_compensation_check",
+      "visible_len": 800,
+      "visible_length_ratio": 0.969
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.128,
+      "task_id": "fgiso_v06_000030_telecom_telecom_combo_mms_apn_none",
+      "visible_len": 1029,
+      "visible_length_ratio": 0.661
+    },
+    {
+      "action_delta": -3,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.232,
+      "task_id": "fgiso_v06_000091_retail_retail_modify_pending_items",
+      "visible_len": 824,
+      "visible_length_ratio": 1.881
+    },
+    {
+      "action_delta": -15,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 19,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel"
+      ],
+      "nearest_official_id": "44",
+      "nearest_visible_len": 876,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [
+        "action_length_far_from_nearest"
+      ],
+      "similarity": 0.25,
+      "task_id": "fgiso_v06_000080_airline_airline_multi_search_update",
+      "visible_len": 844,
+      "visible_length_ratio": 0.963
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.16,
+      "task_id": "fgiso_v06_000032_telecom_telecom_combo_mms_permission_easy",
+      "visible_len": 1203,
+      "visible_length_ratio": 0.773
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.183,
+      "task_id": "fgiso_v06_000093_retail_retail_pending_items_no_product",
+      "visible_len": 792,
+      "visible_length_ratio": 1.808
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.21,
+      "task_id": "fgiso_v06_000084_airline_airline_origin_destination_policy_stop",
+      "visible_len": 734,
+      "visible_length_ratio": 1.156
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.185,
+      "task_id": "fgiso_v06_000034_telecom_telecom_combo_mms_permission_hard",
+      "visible_len": 1170,
+      "visible_length_ratio": 0.752
+    },
+    {
+      "action_delta": -2,
+      "action_len": 5,
+      "capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "35",
+      "nearest_visible_len": 438,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.285,
+      "task_id": "fgiso_v06_000095_retail_retail_pending_items_single",
+      "visible_len": 857,
+      "visible_length_ratio": 1.957
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 346,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.324,
+      "task_id": "fgiso_v06_000085_airline_airline_passenger_name_fix",
+      "visible_len": 758,
+      "visible_length_ratio": 2.191
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data"
+      ],
+      "nearest_official_id": "[mms_issue]break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.149,
+      "task_id": "fgiso_v06_000036_telecom_telecom_combo_mms_permission_none",
+      "visible_len": 1062,
+      "visible_length_ratio": 0.683
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 557,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.255,
+      "task_id": "fgiso_v06_000096_retail_retail_pending_payment_alt",
+      "visible_len": 882,
+      "visible_length_ratio": 1.583
+    },
+    {
+      "action_delta": 0,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "passenger"
+      ],
+      "nearest_official_id": "40",
+      "nearest_visible_len": 346,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.299,
+      "task_id": "fgiso_v06_000087_airline_airline_passenger_update",
+      "visible_len": 758,
+      "visible_length_ratio": 2.191
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [
+        "visible_text_much_shorter"
+      ],
+      "similarity": 0.199,
+      "task_id": "fgiso_v06_000038_telecom_telecom_combo_roaming_easy",
+      "visible_len": 1166,
+      "visible_length_ratio": 0.438
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "auth",
+        "multi_order"
+      ],
+      "nearest_official_id": "60",
+      "nearest_visible_len": 424,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.246,
+      "task_id": "fgiso_v06_000098_retail_retail_product_modify_items",
+      "visible_len": 866,
+      "visible_length_ratio": 2.042
+    },
+    {
+      "action_delta": -1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.272,
+      "task_id": "fgiso_v06_000100_airline_airline_book_reservation",
+      "visible_len": 708,
+      "visible_length_ratio": 0.82
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.195,
+      "task_id": "fgiso_v06_000040_telecom_telecom_combo_roaming_hard",
+      "visible_len": 1166,
+      "visible_length_ratio": 0.761
+    },
+    {
+      "action_delta": -3,
+      "action_len": 2,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "cancel",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "12",
+      "nearest_visible_len": 392,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.184,
+      "task_id": "fgiso_v06_000101_retail_retail_transfer_policy_blocker",
+      "visible_len": 751,
+      "visible_length_ratio": 1.916
+    },
+    {
+      "action_delta": -1,
+      "action_len": 2,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.209,
+      "task_id": "fgiso_v06_000104_airline_airline_search_direct_update",
+      "visible_len": 796,
+      "visible_length_ratio": 1.254
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming"
+      ],
+      "nearest_official_id": "[mms_issue]bad_network_preference|user_abroad_roaming_disabled_off[PERSONA:None]",
+      "nearest_visible_len": 1532,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.212,
+      "task_id": "fgiso_v06_000042_telecom_telecom_combo_roaming_none",
+      "visible_len": 1079,
+      "visible_length_ratio": 0.704
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "46",
+      "nearest_visible_len": 713,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.245,
+      "task_id": "fgiso_v06_000102_retail_retail_return_after_calculate",
+      "visible_len": 823,
+      "visible_length_ratio": 1.154
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "25",
+      "nearest_visible_len": 658,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.175,
+      "task_id": "fgiso_v06_000105_airline_airline_search_onestop_book",
+      "visible_len": 805,
+      "visible_length_ratio": 1.223
+    },
+    {
+      "action_delta": 3,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]airplane_mode_on[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.107,
+      "task_id": "fgiso_v06_000044_telecom_telecom_device_data_toggle",
+      "visible_len": 1048,
+      "visible_length_ratio": 0.666
+    },
+    {
+      "action_delta": -2,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.322,
+      "task_id": "fgiso_v06_000103_retail_retail_return_gift_card",
+      "visible_len": 909,
+      "visible_length_ratio": 1.942
+    },
+    {
+      "action_delta": 0,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.183,
+      "task_id": "fgiso_v06_000106_airline_airline_onestop_change",
+      "visible_len": 723,
+      "visible_length_ratio": 1.139
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "apn",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "apn",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.13,
+      "task_id": "fgiso_v06_000061_telecom_telecom_hw_mms_apn",
+      "visible_len": 847,
+      "visible_length_ratio": 0.538
+    },
+    {
+      "action_delta": 2,
+      "action_len": 8,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 6,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order"
+      ],
+      "nearest_official_id": "11",
+      "nearest_visible_len": 468,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [
+        "visible_text_much_longer"
+      ],
+      "similarity": 0.216,
+      "task_id": "fgiso_v06_000110_retail_retail_partial_return_and_exchange",
+      "visible_len": 1219,
+      "visible_length_ratio": 2.605
+    },
+    {
+      "action_delta": 0,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy",
+        "passenger"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.305,
+      "task_id": "fgiso_v06_000108_airline_airline_short_change",
+      "visible_len": 672,
+      "visible_length_ratio": 1.058
+    },
+    {
+      "action_delta": 2,
+      "action_len": 4,
+      "capabilities": [
+        "mobile_data",
+        "roaming",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "service"
+      ],
+      "nearest_official_id": "[mobile_data_issue]user_abroad_roaming_disabled_off[PERSONA:Hard]",
+      "nearest_visible_len": 2661,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [
+        "visible_text_much_shorter"
+      ],
+      "similarity": 0.179,
+      "task_id": "fgiso_v06_000063_telecom_telecom_hw_roaming_combo",
+      "visible_len": 910,
+      "visible_length_ratio": 0.342
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "cancel",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "12",
+      "nearest_visible_len": 392,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.242,
+      "task_id": "fgiso_v06_000115_retail_retail_transfer_delivered_exception",
+      "visible_len": 846,
+      "visible_length_ratio": 2.158
+    },
+    {
+      "action_delta": 0,
+      "action_len": 4,
+      "capabilities": [
+        "booking",
+        "change",
+        "fare_policy",
+        "passenger",
+        "transfer"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 4,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "8",
+      "nearest_visible_len": 863,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.243,
+      "task_id": "fgiso_v06_000112_airline_airline_split_payment_booking",
+      "visible_len": 836,
+      "visible_length_ratio": 0.969
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings|lock_sim_card_pin[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION|ACTION",
+      "risks": [],
+      "similarity": 0.159,
+      "task_id": "fgiso_v06_000064_telecom_telecom_hw_t2_transfer",
+      "visible_len": 883,
+      "visible_length_ratio": 0.561
+    },
+    {
+      "action_delta": -3,
+      "action_len": 2,
+      "capabilities": [
+        "auth",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "payment",
+        "multi_order",
+        "transfer"
+      ],
+      "nearest_official_id": "10",
+      "nearest_visible_len": 470,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.169,
+      "task_id": "fgiso_v06_000116_retail_retail_transfer_pending_exception",
+      "visible_len": 854,
+      "visible_length_ratio": 1.817
+    },
+    {
+      "action_delta": 0,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "baggage"
+      ],
+      "nearest_official_id": "30",
+      "nearest_visible_len": 635,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.201,
+      "task_id": "fgiso_v06_000113_airline_airline_status_then_update",
+      "visible_len": 766,
+      "visible_length_ratio": 1.206
+    },
+    {
+      "action_delta": 1,
+      "action_len": 4,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "roaming",
+        "apn",
+        "vpn",
+        "sim",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 3,
+      "nearest_capabilities": [
+        "mms",
+        "mobile_data",
+        "apn"
+      ],
+      "nearest_official_id": "[mms_issue]break_apn_mms_setting|break_app_sms_permission[PERSONA:None]",
+      "nearest_visible_len": 1556,
+      "reward_basis": "ENV_ASSERTION",
+      "risks": [],
+      "similarity": 0.156,
+      "task_id": "fgiso_v06_000075_telecom_telecom_device_mms_apn",
+      "visible_len": 1025,
+      "visible_length_ratio": 0.659
+    },
+    {
+      "action_delta": -1,
+      "action_len": 4,
+      "capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "auth",
+        "exchange",
+        "multi_order"
+      ],
+      "nearest_official_id": "1",
+      "nearest_visible_len": 439,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.309,
+      "task_id": "fgiso_v06_000119_retail_retail_zip_exchange",
+      "visible_len": 825,
+      "visible_length_ratio": 1.879
+    },
+    {
+      "action_delta": -2,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 5,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "fare_policy"
+      ],
+      "nearest_official_id": "7",
+      "nearest_visible_len": 597,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.214,
+      "task_id": "fgiso_v06_000117_airline_airline_update_then_certificate",
+      "visible_len": 791,
+      "visible_length_ratio": 1.325
+    },
+    {
+      "action_delta": 2,
+      "action_len": 3,
+      "capabilities": [
+        "mms",
+        "mobile_data",
+        "billing",
+        "service"
+      ],
+      "domain": "telecom",
+      "nearest_action_len": 1,
+      "nearest_capabilities": [
+        "mms",
+        "billing",
+        "service"
+      ],
+      "nearest_official_id": "[service_issue]break_apn_settings|lock_sim_card_pin[PERSONA:None]",
+      "nearest_visible_len": 1574,
+      "reward_basis": "ENV_ASSERTION|ACTION",
+      "risks": [],
+      "similarity": 0.164,
+      "task_id": "fgiso_v06_000114_telecom_telecom_transfer_billing",
+      "visible_len": 1159,
+      "visible_length_ratio": 0.736
+    },
+    {
+      "action_delta": -4,
+      "action_len": 3,
+      "capabilities": [
+        "auth",
+        "return",
+        "multi_order",
+        "transfer"
+      ],
+      "domain": "retail",
+      "nearest_action_len": 7,
+      "nearest_capabilities": [
+        "auth",
+        "return",
+        "multi_order"
+      ],
+      "nearest_official_id": "46",
+      "nearest_visible_len": 713,
+      "reward_basis": "DB|NL_ASSERTION",
+      "risks": [],
+      "similarity": 0.241,
+      "task_id": "fgiso_v06_000120_retail_retail_zip_return",
+      "visible_len": 784,
+      "visible_length_ratio": 1.1
+    },
+    {
+      "action_delta": 1,
+      "action_len": 3,
+      "capabilities": [
+        "booking",
+        "change",
+        "baggage",
+        "certificate",
+        "fare_policy"
+      ],
+      "domain": "airline",
+      "nearest_action_len": 2,
+      "nearest_capabilities": [
+        "booking",
+        "change",
+        "cancel",
+        "certificate",
+        "passenger"
+      ],
+      "nearest_official_id": "38",
+      "nearest_visible_len": 826,
+      "reward_basis": "DB|COMMUNICATE",
+      "risks": [],
+      "similarity": 0.242,
+      "task_id": "fgiso_v06_000118_airline_airline_user_res_baggage",
+      "visible_len": 758,
+      "visible_length_ratio": 0.918
+    }
+  ],
+  "summary": {
+    "by_domain": {
+      "airline": 40,
+      "retail": 40,
+      "telecom": 40
+    },
+    "input": "/root/autodl-tmp/FATEGym_v1/Task_generator/data/output/v06_pilot_tasks_120.jsonl",
+    "risk_by_domain": {
+      "airline": 6,
+      "retail": 6,
+      "telecom": 4
+    },
+    "risk_count": 16,
+    "risk_rate": 0.133,
+    "risk_reasons": {
+      "action_length_far_from_nearest": 8,
+      "visible_text_much_longer": 4,
+      "visible_text_much_shorter": 4
+    },
+    "total_tasks": 120
+  }
+}
